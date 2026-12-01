@@ -1,10 +1,138 @@
 {
-  "updated_at": "2026-11-25 19:18:33",
+  "updated_at": "2026-12-01 19:24:26",
   "period": "2 trading days",
   "filter": {
     "min_market_cap_usd": 20000000000,
     "min_pct_2d": 5.0,
-    "universe": "119 US large-cap stocks (S&P500+NDX100 core)"
+    "universe": "124 US large-cap stocks (S&P500+NDX100 core)"
   },
-  "hotspots": []
+  "hotspots": [
+    {
+      "symbol": "BE",
+      "name": "Bloom Energy",
+      "close": 192.42,
+      "pct_2d": 25.86,
+      "date_range": "2026-11-25 ~ 2026-11-30",
+      "market_cap_usd": 56890260000,
+      "reason": "本轮报道SpaceX德州4.3GW燃料电池项目，AI数据中心供电题材升温；订单落实与交付需继续核实，最新消息不等于已证实全部两日涨幅来源",
+      "news_id": "SN2026120118304297500b3b",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026120118304297500b3b&s=b"
+    },
+    {
+      "symbol": "COHR",
+      "name": "Coherent Corp.",
+      "close": 242.64,
+      "pct_2d": 23.68,
+      "date_range": "2026-11-25 ~ 2026-11-30",
+      "market_cap_usd": 47790051000,
+      "reason": "CPO/OCS及AI基础设施题材受关注；最新报道英伟达拟与Coherent等合作伙伴扩大美国AI基础设施生产，不能将计划全部视为已确认收入",
+      "news_id": "SN20261201191055a7178d0a",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261201191055a7178d0a&s=b"
+    },
+    {
+      "symbol": "NET",
+      "name": "科赋锐",
+      "close": 331.75,
+      "pct_2d": 17.1,
+      "date_range": "2026-11-25 ~ 2026-11-30",
+      "market_cap_usd": 118896631000,
+      "reason": "11月30日新闻明确报道超跌修复叠加板块联动；暂未核实独立新增财务催化，不因两日强势直接追高",
+      "news_id": "SN20261201002158b6a2ef08",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261201002158b6a2ef08&s=b"
+    },
+    {
+      "symbol": "MU",
+      "name": "美光科技",
+      "close": 690.46,
+      "pct_2d": 14.84,
+      "date_range": "2026-11-25 ~ 2026-11-30",
+      "market_cap_usd": 783626746000,
+      "reason": "存储板块反弹；本轮报道长期大规模扩产，同时出现2028年后存储价格压力警告，产业长期投入不等于短期盈利已兑现",
+      "news_id": "SN2026120118351797500cf3",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026120118351797500cf3&s=b"
+    },
+    {
+      "symbol": "PANW",
+      "name": "派拓网络",
+      "close": 403.96,
+      "pct_2d": 13.43,
+      "date_range": "2026-11-25 ~ 2026-11-30",
+      "market_cap_usd": 331651160000,
+      "reason": "网络安全候选板块反弹；本轮未确认独立上涨利好，最新新闻反而提示董事拟出售47500股与空头风险观点",
+      "news_id": "SN20261201071019a4c11e98",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261201071019a4c11e98&s=b"
+    },
+    {
+      "symbol": "ZS",
+      "name": "Zscaler, Inc.",
+      "close": 260.46,
+      "pct_2d": 12.82,
+      "date_range": "2026-11-25 ~ 2026-11-30",
+      "market_cap_usd": 42748889000,
+      "reason": "11月27日UBS维持买入并上调目标价至284美元；CrowdStrike收购相关报道仍需区分交易计划与完成事实",
+      "news_id": "SN20261127204648b69ed0ff",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261127204648b69ed0ff&s=b"
+    },
+    {
+      "symbol": "CRWV",
+      "name": "CoreWeave",
+      "close": 47.96,
+      "pct_2d": 12.66,
+      "date_range": "2026-11-25 ~ 2026-11-30",
+      "market_cap_usd": 26671790000,
+      "reason": "AI云板块修复；最新高盛看多至101美元并预测2027年营收增长107%，属于预测，不能抵消实际净亏与信用风险",
+      "news_id": "SN20261201142943a71720e9",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261201142943a71720e9&s=b"
+    },
+    {
+      "symbol": "CRWD",
+      "name": "CrowdStrike",
+      "close": 235.24,
+      "pct_2d": 12.39,
+      "date_range": "2026-11-25 ~ 2026-11-30",
+      "market_cap_usd": 242437526000,
+      "reason": "网络安全板块修复；本轮最新新闻未证明新的财务利好，管理层减持和空头风险观点需关注，不将上涨机械解释为盈利改善",
+      "news_id": "SN20261201104510974f661e",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261201104510974f661e&s=b"
+    },
+    {
+      "symbol": "NBIS",
+      "name": "Nebius集团",
+      "close": 95.33,
+      "pct_2d": 12.17,
+      "date_range": "2026-11-25 ~ 2026-11-30",
+      "market_cap_usd": 27922386000,
+      "reason": "11月30日新闻报道AI云服务板块共振；公司净亏、负净利率与中期跌势未被一次反弹消除",
+      "news_id": "SN20261130224725b6a2d7bf",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261130224725b6a2d7bf&s=b"
+    },
+    {
+      "symbol": "MRVL",
+      "name": "迈威尔科技",
+      "close": 144.93,
+      "pct_2d": 10.69,
+      "date_range": "2026-11-25 ~ 2026-11-30",
+      "market_cap_usd": 130403069000,
+      "reason": "芯片反弹叠加财报窗口；最新Stonex目标价由375美元降至300美元，FY2027Q3仍待美东12月1日盘后正式发布",
+      "news_id": "SN20261130204426b6a2ae05",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261130204426b6a2ae05&s=b"
+    }
+  ],
+  "latest_completed_session_et": "2026-11-30",
+  "base_session_et": "2026-11-25",
+  "coverage": [
+    {
+      "date": "2026-11-30",
+      "requested": 124,
+      "received": 124,
+      "missing": []
+    },
+    {
+      "date": "2026-11-25",
+      "requested": 124,
+      "received": 124,
+      "missing": []
+    }
+  ],
+  "note": "原大市值候选池补齐17只自选股后共124只样本排行，2026-11-25至2026-11-30两个已完成交易日；11月26日感恩节休市，11月27日及11月30日为两交易日。不是全市场穷尽；实际市值另行核验后筛掉低于200亿美元的候选。ROKU历史无接口记录，旧SQ改为XYZ。 市值按本轮westock quote --date 2026-11-30原字段美元值核验，榜单10只均超过200亿美元；原因是本轮新闻线索，不等于证明全部历史涨幅因果。"
 }
