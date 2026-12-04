@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 19:22:03",
+  "updated_at": "2026-12-04 19:16:07",
   "period": "2 trading days",
   "filter": {
     "min_market_cap_usd": 20000000000,
@@ -8,129 +8,145 @@
   },
   "hotspots": [
     {
-      "symbol": "BE",
-      "name": "Bloom Energy",
-      "close": 225.79,
-      "pct_2d": 17.34,
-      "date_range": "2026-11-30 ~ 2026-12-02",
-      "market_cap_usd": 66756324000,
-      "market_cap_quote_raw": 667.56324,
-      "reason": "SpaceX拟采用Bloom Energy4.3GW电池推动AI供电相关题材；拟采用或规划不等于所有订单已落实。",
-      "news_id": "SN20261203110620a4c4e69a",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261203110620a4c4e69a&s=b"
+      "symbol": "ZS",
+      "name": "Zscaler, Inc.",
+      "close": 302.75,
+      "pct_2d": 17.4,
+      "date_range": "2026-12-01 ~ 2026-12-03",
+      "market_cap_usd": 49689967000,
+      "market_cap_quote_raw": 496.89967,
+      "reason": "本轮已读详情：与Anthropic、Mistral合作安全AI方案，并预告12月9日创新；旧财季经营现金流及收购预期是辅助背景，收购尚未核实交割，不当作已完成。",
+      "brief_reason": "安全AI合作及12月9日创新预告，关注交付兑现",
+      "news_id": "SN2026120322312394eebcb2",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026120322312394eebcb2&s=b"
     },
     {
-      "symbol": "DDOG",
-      "name": "Datadog, Inc.",
-      "close": 188.0,
-      "pct_2d": 10.03,
-      "date_range": "2026-11-30 ~ 2026-12-02",
-      "market_cap_usd": 67875998000,
-      "market_cap_quote_raw": 678.75998,
-      "reason": "已查本轮10条新闻，最近仅有成交额播报，11月旧稿同时提示云软件增长放缓与AWS需求风险；未确认本次两日上涨的独立催化，不编造财报超预期。",
-      "news_id": "SN202611242237089745842e",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202611242237089745842e&s=b"
+      "symbol": "CRWD",
+      "name": "CrowdStrike",
+      "close": 271.62,
+      "pct_2d": 16.59,
+      "date_range": "2026-12-01 ~ 2026-12-03",
+      "market_cap_usd": 279930627000,
+      "market_cap_quote_raw": 2799.30627,
+      "reason": "本轮已读详情：NSA及科技企业推动后量子密码迁移，CrowdStrike与PANW同属安全板块共振；技术迁移需求不等于订单已经兑现，更不等于BTC或RSA已被实用破解。",
+      "brief_reason": "后量子密码迁移推动安全股共振，不代表密码已破解",
+      "news_id": "SN2026120418193497551181",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026120418193497551181&s=b"
     },
     {
-      "symbol": "PLTR",
-      "name": "Palantir",
-      "close": 183.84,
-      "pct_2d": 9.18,
-      "date_range": "2026-11-30 ~ 2026-12-02",
-      "market_cap_usd": 442962016000,
-      "market_cap_quote_raw": 4429.62016,
-      "reason": "本轮新闻详情确认12月1日与FIS签订5年合作，部署Foundry与AIP，金额未披露；企业AI落地构成相关催化，不能认定是上涨唯一原因。",
-      "news_id": "SN20261203173509a4c5682c",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261203173509a4c5682c&s=b"
+      "symbol": "PANW",
+      "name": "派拓网络",
+      "close": 461.91,
+      "pct_2d": 16.18,
+      "date_range": "2026-12-01 ~ 2026-12-03",
+      "market_cap_usd": 379228110000,
+      "market_cap_quote_raw": 3792.2811,
+      "reason": "本轮已读详情：NSA敦促安全系统升级，多家科技企业支持，PANW与CRWD等安全股同步走强；报道认为可能形成多年升级周期，该观点不是已实现收入。",
+      "brief_reason": "NSA加密升级倡议，网络安全板块共振",
+      "news_id": "SN20261204014317b6a822d4",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261204014317b6a822d4&s=b"
     },
     {
-      "symbol": "CRWV",
-      "name": "CoreWeave",
-      "close": 52.11,
-      "pct_2d": 8.65,
-      "date_range": "2026-11-30 ~ 2026-12-02",
-      "market_cap_usd": 28979711000,
-      "market_cap_quote_raw": 289.79711,
-      "reason": "AI云需求与CFO旧GPU续约价上涨30%至50%的表态相关；资金预测不是已实现利润，净亏硬伤仍在。",
-      "news_id": "SN202612031530439753307e",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612031530439753307e&s=b"
+      "symbol": "NET",
+      "name": "科赋锐",
+      "close": 373.65,
+      "pct_2d": 12.38,
+      "date_range": "2026-12-01 ~ 2026-12-03",
+      "market_cap_usd": 133913266000,
+      "market_cap_quote_raw": 1339.13266,
+      "reason": "新闻原表：Cloudflare将后量子加密迁移提前至2027年底，安全标准升级相关；未逐项核实执行进度，不把路线图当作已完成收入。",
+      "brief_reason": "后量子迁移时间表提前，仍需执行验证",
+      "news_id": "SN202612032251349753cab2",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612032251349753cab2&s=b"
     },
     {
-      "symbol": "COHR",
-      "name": "Coherent Corp.",
-      "close": 260.64,
-      "pct_2d": 7.42,
-      "date_range": "2026-11-30 ~ 2026-12-02",
-      "market_cap_usd": 51335307000,
-      "market_cap_quote_raw": 513.35307,
-      "reason": "AI基建、光互连及CPO需求相关报道，原始新闻板块共振；距52W高只采用统一行情，不用旧稿创高标题替代价格事实。",
-      "news_id": "SN20261202033137b6a4cfee",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261202033137b6a4cfee&s=b"
+      "symbol": "IBM",
+      "name": "IBM",
+      "close": 274.67,
+      "pct_2d": 11.41,
+      "date_range": "2026-12-01 ~ 2026-12-03",
+      "market_cap_usd": 259596332000,
+      "market_cap_quote_raw": 2595.96332,
+      "reason": "本轮安全迁移报道提及IBM在后量子标准及量子研发的相关积累，属于主题共振；硬盘防护新技术是产品消息，未确认独立新增订单实绩。",
+      "brief_reason": "后量子标准与量子研发主题共振",
+      "news_id": "SN2026120418193497551181",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026120418193497551181&s=b"
     },
     {
       "symbol": "NBIS",
       "name": "Nebius集团",
-      "close": 102.32,
-      "pct_2d": 7.33,
-      "date_range": "2026-11-30 ~ 2026-12-02",
-      "market_cap_usd": 29969774000,
-      "market_cap_quote_raw": 299.69774,
-      "reason": "本轮AI云专题与CoreWeave需求报道相关；媒体称错杀不是基本面结论，未确认Nebius新的独立盈利催化。",
-      "news_id": "SN2026120316473098d72ce7",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026120316473098d72ce7&s=b"
+      "close": 114.85,
+      "pct_2d": 10.82,
+      "date_range": "2026-12-01 ~ 2026-12-03",
+      "market_cap_usd": 33639841000,
+      "market_cap_quote_raw": 336.39841,
+      "reason": "本轮已读详情：新增CDW和TD SYNNEX分销伙伴，报道称多年算力协议预付款覆盖合同Capex；合同及到账仍需官方确认，季度亏损和负净利率风险未消失。",
+      "brief_reason": "渠道算力协议与预付款报道，季度亏损仍在",
+      "news_id": "SN20261203235819a4c5ea9d",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261203235819a4c5ea9d&s=b"
+    },
+    {
+      "symbol": "CSCO",
+      "name": "思科",
+      "close": 109.06,
+      "pct_2d": 7.26,
+      "date_range": "2026-12-01 ~ 2026-12-03",
+      "market_cap_usd": 429963399000,
+      "market_cap_quote_raw": 4299.63399,
+      "reason": "本轮新闻原表：抗量子密码催化安全板块共振，另有轨道计算基础设施合作消息；未核实合同金额，不认定已实现营收增长。",
+      "brief_reason": "抗量子密码安全板块共振",
+      "news_id": "SN20261204015003a71b6e4a",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261204015003a71b6e4a&s=b"
+    },
+    {
+      "symbol": "CRWV",
+      "name": "CoreWeave",
+      "close": 54.62,
+      "pct_2d": 7.04,
+      "date_range": "2026-12-01 ~ 2026-12-03",
+      "market_cap_usd": 30375587000,
+      "market_cap_quote_raw": 303.75587,
+      "reason": "AI板块回暖与Token工厂需求叙事相关；本轮盘前回吐、季度净亏与资金压力仍在，不能把两日上涨认定为盈利拐点。",
+      "brief_reason": "AI算力主题修复，亏损和融资风险仍在",
+      "news_id": "SN20261204075430975447e3",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261204075430975447e3&s=b"
     },
     {
       "symbol": "AMD",
       "name": "超威半导体",
-      "close": 457.75,
-      "pct_2d": 7.01,
-      "date_range": "2026-11-30 ~ 2026-12-02",
-      "market_cap_usd": 757606266000,
-      "market_cap_quote_raw": 7576.06266,
-      "reason": "AgenticAI服务器CPU需求与Zen6升级相关报道支持产业叙事；并有英伟达自研CPU竞争风险，不能仅因两日上涨追高。",
-      "news_id": "SN2026120309422994edb985",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026120309422994edb985&s=b"
-    },
-    {
-      "symbol": "MRVL",
-      "name": "迈威尔科技",
-      "close": 153.92,
-      "pct_2d": 6.2,
-      "date_range": "2026-11-30 ~ 2026-12-02",
-      "market_cap_usd": 138524614000,
-      "market_cap_quote_raw": 1385.24614,
-      "reason": "FY2027Q3营收同比52%、数据中心75%增长以及Lumentum并购前瞻相关；GAAP净利同比约-64%高基数风险仍保留，当前信号按引擎呈现。",
-      "news_id": "SN2026120312112598d6d277",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026120312112598d6d277&s=b"
+      "close": 490.43,
+      "pct_2d": 5.76,
+      "date_range": "2026-12-01 ~ 2026-12-03",
+      "market_cap_usd": 811693809000,
+      "market_cap_quote_raw": 8116.93809,
+      "reason": "本轮复盘新闻确认半导体板块整体走强；内存短缺延至2030年的报道是产业供给预期，非AMD已实现收益。本轮盘前回吐，不追涨。",
+      "brief_reason": "半导体板块共振与供给紧张预期",
+      "news_id": "SN20261204092713a4c673a5",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261204092713a4c673a5&s=b"
     }
   ],
-  "latest_completed_session_et": "2026-12-02",
-  "base_session_et": "2026-11-30",
+  "latest_completed_session_et": "2026-12-03",
+  "base_session_et": "2026-12-01",
   "coverage": [
     {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "requested": 124,
       "received": 124,
       "missing": []
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "requested": 124,
       "received": 124,
       "missing": []
     }
   ],
-  "note": "124只候选池样本；11月30日至12月2日两个已完成交易日（12月1日、12月2日），不含当前盘前波动。不是全市场穷尽；实际市值另行核验，低于200亿美元的剔除。旧SQ按当前XYZ映射，ROKU历史接口无记录未纳入。 市值原表数值按亿美元转换，已核实剔除QUBT和SMCI，保留8只；DDOG独立上涨原因未确认，相关新闻不当作严格因果证明。",
+  "note": "124只候选池样本；12月1日至12月3日两个已完成交易日（12月2日、12月3日），不含当前盘前波动。不是全市场穷尽；实际市值另行核验，低于200亿美元的剔除。旧SQ按当前XYZ映射，ROKU历史接口无记录未纳入。 市值原表数值按亿美元转换；QUBT低于200亿美元剔除，保留9只。热点原因是已阅读报道中的关联催化，不宣称严格因果；后量子升级倡议不代表实用密码已被破解。",
   "removed_by_market_cap": [
     {
       "symbol": "QUBT",
-      "market_cap_usd": 1259471000,
-      "reason": "实际市值低于200亿美元，剔除热点候选；不改变自选股清单或信号"
-    },
-    {
-      "symbol": "SMCI",
-      "market_cap_usd": 16863036000,
-      "reason": "实际市值低于200亿美元，剔除热点候选；不改变自选股清单或信号"
+      "market_cap_usd": 1409246000,
+      "reason": "实际市值低于200亿美元，剔除热点候选；不修改自选清单或信号"
     }
   ]
 }
