@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-04T19:17:25",
+  "updated_at": "2026-12-05T20:11:59",
   "dailies": [
+    {
+      "slug": "weekly_20261205",
+      "date": "2026-12-05",
+      "generated_at": "2026-12-05 20:11",
+      "title": "📊 自选股周报 | 11-30 ~ 12-04",
+      "summary": "11-30~12-04，17只13涨4跌，自选等权+4.09%；冠军BE +32.20%, 末位MSTR -21.10%。四份日报去重异常61条，缺11-30日报；周五补充另13条。下周VIX12-09/周度期权12-11。BTC可得快照12-01~12-04 -16.35%，恐贪12→4，非完整周。",
+      "tickers": [
+        "MU",
+        "AMD",
+        "INTC",
+        "GOOG",
+        "NVDA",
+        "NBIS",
+        "CRWV",
+        "CRCL",
+        "MSTR",
+        "TSLA",
+        "XPEV",
+        "MRVL",
+        "NOK",
+        "COHR",
+        "QUBT",
+        "BE",
+        "TSM"
+      ],
+      "image": "images/weekly_20261205.png",
+      "has_stock": true,
+      "has_web3": true
+    },
     {
       "slug": "daily_20261204_1915",
       "date": "2026-12-04",
