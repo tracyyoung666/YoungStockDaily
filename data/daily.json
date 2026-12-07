@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-05T20:11:59",
+  "updated_at": "2026-12-07T19:23:27",
   "dailies": [
+    {
+      "slug": "daily_20261207_1920",
+      "date": "2026-12-07",
+      "generated_at": "2026-12-07 19:20",
+      "title": "📈 自选股盘前分析 + Web3 日报 | 2026-12-07 19:20",
+      "summary": "自选股表现分化，盘前普遍回吐，不能视为右侧确认：Strong Buy 0只，Buy 5只，机械定投4只，观望0只，Sell 8只；引擎净份额-4.4份。基本面恶化档仅显示0.3份风险上限，不是抄底推荐；优先防信用风险和财报事件，等待右侧确认。",
+      "tickers": [
+        "MU",
+        "AMD",
+        "INTC",
+        "GOOG",
+        "NVDA",
+        "NBIS",
+        "CRWV",
+        "CRCL",
+        "MSTR",
+        "TSLA",
+        "XPEV",
+        "MRVL",
+        "NOK",
+        "COHR",
+        "QUBT",
+        "BE",
+        "TSM"
+      ],
+      "image": "images/daily_20261207_1920.png",
+      "has_stock": true,
+      "has_web3": true
+    },
     {
       "slug": "weekly_20261205",
       "date": "2026-12-05",
