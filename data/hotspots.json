@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 19:22:20",
+  "updated_at": "2026-12-08 19:19:09",
   "period": "2 trading days",
   "filter": {
     "min_market_cap_usd": 20000000000,
@@ -8,99 +8,35 @@
   },
   "hotspots": [
     {
-      "symbol": "NET",
-      "name": "科赋锐",
-      "close": 384.01,
-      "pct_2d": 16.37,
-      "date_range": "2026-12-02 ~ 2026-12-04",
-      "market_cap_usd": 137626210000,
-      "market_cap_quote_raw": 1376.2621,
-      "reason": "本轮已读网安股报道明确Cloudflare随抗量子迁移主题走强；伯恩斯坦指出迁移已有数年、开源算法难收费，未必形成显著增量收入。报道关联不等于严格因果，更不意味着BTC密码已被实用破解。",
-      "brief_reason": "抗量子迁移主题走强，增量收入仍待验证",
-      "news_id": "SN2026120605334094f1b9f2",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026120605334094f1b9f2&s=b"
-    },
-    {
-      "symbol": "PANW",
-      "name": "派拓网络",
-      "close": 466.61,
-      "pct_2d": 15.33,
-      "date_range": "2026-12-02 ~ 2026-12-04",
-      "market_cap_usd": 383086810000,
-      "market_cap_quote_raw": 3830.8681,
-      "reason": "本轮已读报道将Palo Alto与Cloudflare、CrowdStrike并列为后量子迁移主题走强标的，扫描过时加密工具可能受益；已有能力不等于新增收入兑现，不追两日急涨。",
-      "brief_reason": "抗量子升级与扫描工具预期，非收入已兑现",
-      "news_id": "SN2026120605334094f1b9f2",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026120605334094f1b9f2&s=b"
-    },
-    {
-      "symbol": "ZS",
-      "name": "Zscaler, Inc.",
-      "close": 296.94,
-      "pct_2d": 12.08,
-      "date_range": "2026-12-02 ~ 2026-12-04",
-      "market_cap_usd": 48736379000,
-      "market_cap_quote_raw": 487.36379,
-      "reason": "本轮已读详情为Anthropic/Mistral安全AI合作及12月9日创新预告，营收9.49亿美元属财季背景；收购相关内容仅按报道标注，不认定交易已经交割。",
-      "brief_reason": "安全AI合作及12月9日预告，收购交割未核实",
-      "news_id": "SN2026120322312394eebcb2",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026120322312394eebcb2&s=b"
-    },
-    {
-      "symbol": "CRWD",
-      "name": "CrowdStrike",
-      "close": 267.31,
-      "pct_2d": 11.73,
-      "date_range": "2026-12-02 ~ 2026-12-04",
-      "market_cap_usd": 275488756000,
-      "market_cap_quote_raw": 2754.88756,
-      "reason": "本轮已读网安主题报道明确CrowdStrike随抗量子迁移走强，并提示加密扫描工具的潜在机会；季度收入增量仍需验证，不能因主题涨幅忽略估值与高管减持消息。",
-      "brief_reason": "抗量子迁移主题共振，关注估值与收入兑现",
-      "news_id": "SN2026120605334094f1b9f2",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026120605334094f1b9f2&s=b"
-    },
-    {
-      "symbol": "CSCO",
-      "name": "思科",
-      "close": 109.46,
-      "pct_2d": 7.91,
-      "date_range": "2026-12-02 ~ 2026-12-04",
-      "market_cap_usd": 431540378000,
-      "market_cap_quote_raw": 4315.40378,
-      "reason": "本轮新闻标题为与泰雷兹阿莱尼亚宇航共建轨道计算基础设施，属于合作消息；合同金额、交付与收入未逐项核实，安全升级亦为主题背景，未确认独立两日上涨因果。",
-      "brief_reason": "太空计算合作消息，合同收入尚待核实",
-      "news_id": "SN2026120419435798d90aa8",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026120419435798d90aa8&s=b"
-    },
-    {
-      "symbol": "IBM",
-      "name": "IBM",
-      "close": 270.61,
-      "pct_2d": 7.1,
-      "date_range": "2026-12-02 ~ 2026-12-04",
-      "market_cap_usd": 255759141000,
-      "market_cap_quote_raw": 2557.59141,
-      "reason": "本轮最新新闻为12月7日盘前量子股走强，IBM在主题中被提及；该消息晚于两日统计窗口，不能倒推12月3日至4日上涨原因。未确认独立公司催化，保留已核实的涨幅排行。",
-      "brief_reason": "量子安全主题相关，独立上涨催化未确认",
-      "news_id": "SN20261207170434b6ac86e0",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261207170434b6ac86e0&s=b"
+      "symbol": "RBLX",
+      "name": "罗布乐思",
+      "close": 64.5,
+      "pct_2d": 12.96,
+      "date_range": "2026-12-03 ~ 2026-12-07",
+      "market_cap_usd": 46163511000,
+      "market_cap_quote_raw": 461.63511,
+      "reason": "本轮news detail确认：大摩12月7日维持增持，目标价由50升至68美元（+36%），观点基于用户活跃度回暖、AI降低游戏创作门槛及成年玩家/新分发渠道。涨幅窗口包含该报道，但机构2027年预测非已兑现业绩；新闻同时提示Q4预订额同比下降10%至15%及GAAP持续净亏，不将热点排行当买入建议。",
+      "brief_reason": "大摩目标价上调36%至68美元，用户回暖与AI创作预期",
+      "news_id": "SN20261207233005975904c4",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261207233005975904c4&s=b"
     }
   ],
-  "latest_completed_session_et": "2026-12-04",
-  "base_session_et": "2026-12-02",
+  "latest_completed_session_et": "2026-12-07",
+  "base_session_et": "2026-12-03",
   "coverage": [
     {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "requested": 124,
       "received": 124,
       "missing": []
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "requested": 124,
       "received": 124,
       "missing": []
     }
   ],
-  "note": "124只固定候选池样本，12月2日至12月4日两个已完成常规交易日（12月3日、12月4日），不是全市场穷尽。先恢复完整历史查询，再核验实际市值并补充新闻依据，不包含当前盘前分钟涨幅。 本轮市值原表按亿美元转换，6只均符合200亿美元门槛。热点原因是已阅读新闻中的关联催化，并非严格因果；迁移预期不代表加密已被实用破解，主题急涨不等于新收入兑现。"
+  "note": "124只固定候选池样本，12月3日至12月7日两个已完成常规交易日（12月4日、12月7日），不是全市场穷尽。先恢复完整历史查询，再核验实际市值并补充新闻依据，不包含当前盘前分钟涨幅。 本轮124只候选两端行情覆盖完整，按近2日涨幅≥5%及实际市值≥200亿美元筛选，仅RBLX满足。Top3不足3只，不降低筛选标准或编造其他名次。RBLX实际市值约461.64亿美元；热点原因是新闻关联催化，不是严格因果，更不是买入推荐。",
+  "eligible_count": 1
 }
