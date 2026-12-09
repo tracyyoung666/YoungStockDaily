@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 19:19:09",
+  "updated_at": "2026-12-09 19:23:47",
   "period": "2 trading days",
   "filter": {
     "min_market_cap_usd": 20000000000,
@@ -10,33 +10,124 @@
     {
       "symbol": "RBLX",
       "name": "罗布乐思",
-      "close": 64.5,
-      "pct_2d": 12.96,
-      "date_range": "2026-12-03 ~ 2026-12-07",
-      "market_cap_usd": 46163511000,
-      "market_cap_quote_raw": 461.63511,
-      "reason": "本轮news detail确认：大摩12月7日维持增持，目标价由50升至68美元（+36%），观点基于用户活跃度回暖、AI降低游戏创作门槛及成年玩家/新分发渠道。涨幅窗口包含该报道，但机构2027年预测非已兑现业绩；新闻同时提示Q4预订额同比下降10%至15%及GAAP持续净亏，不将热点排行当买入建议。",
-      "brief_reason": "大摩目标价上调36%至68美元，用户回暖与AI创作预期",
-      "news_id": "SN20261207233005975904c4",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261207233005975904c4&s=b"
+      "close": 68.43,
+      "pct_2d": 14.55,
+      "date_range": "2026-12-04 ~ 2026-12-08",
+      "market_cap_usd": 48976264000,
+      "market_cap_quote_raw": 489.76264,
+      "news_id": "SN20261209112341a4cd17ea",
+      "brief_reason": "AI游戏创作工具Build在美国扩展",
+      "reason": "本轮news detail确认Build开始向美国符合条件的玩家扩展，公开测试参与者超过130万、已发布游戏超过30万；发布时间美东12月8日14:22在涨幅窗口内。属于可验证新闻关联，不宣称严格上涨因果；AI成本下降为公司陈述，全球扩展及3D支持仍为计划。",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261209112341a4cd17ea&s=b"
+    },
+    {
+      "symbol": "CMCSA",
+      "name": "康卡斯特",
+      "close": 27.31,
+      "pct_2d": 11.7,
+      "date_range": "2026-12-04 ~ 2026-12-08",
+      "market_cap_usd": 96977983000,
+      "market_cap_quote_raw": 969.77983,
+      "news_id": "SN20261208203530a4cc3cfd",
+      "brief_reason": "Wolfe上调评级，拆分价值重估主题",
+      "reason": "窗口前美东12月8日05:36新闻全文确认Wolfe上调评级；12月9日后续研报将观点关联NBC环球拆分和价值释放，后续报道不倒置为窗口内新事实。宽带竞争、整合及交易批准仍有风险。",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261208203530a4cc3cfd&s=b"
+    },
+    {
+      "symbol": "COIN",
+      "name": "Coinbase",
+      "close": 98.67,
+      "pct_2d": 8.05,
+      "date_range": "2026-12-04 ~ 2026-12-08",
+      "market_cap_usd": 26124206000,
+      "market_cap_quote_raw": 261.24206,
+      "news_id": "SN2026120903031698debe01",
+      "brief_reason": "Base代币化股票DEX交易量扩张",
+      "reason": "美东12月8日13:59新闻全文援引Token Terminal称过去90天Base代币化股票周度DEX量由约4亿美元增至超过12亿美元；是链上业务扩展消息，不等于Coinbase实际营收或严格上涨因果。盘后反弹不保证见底。",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026120903031698debe01&s=b"
+    },
+    {
+      "symbol": "CSCO",
+      "name": "思科",
+      "close": 117.01,
+      "pct_2d": 6.9,
+      "date_range": "2026-12-04 ~ 2026-12-08",
+      "market_cap_usd": 461305862000,
+      "market_cap_quote_raw": 4613.05862,
+      "news_id": "SN20261209165351b6af9166",
+      "brief_reason": "后量子网络安全升级议题",
+      "reason": "近2交易日上涨排名已核实；本轮媒体讨论后量子密码与网安升级，但所取报道晚于涨幅窗口，尚未独立确认窗口内上涨催化，不将事后消息解释为已证实因果。",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261209165351b6af9166&s=b"
+    },
+    {
+      "symbol": "SHOP",
+      "name": "Shopify Inc.",
+      "close": 150.85,
+      "pct_2d": 6.48,
+      "date_range": "2026-12-04 ~ 2026-12-08",
+      "market_cap_usd": 194071846000,
+      "market_cap_quote_raw": 1940.71846,
+      "news_id": "SN20261208143944b6adde74",
+      "brief_reason": "AI购物与电商重估主题",
+      "reason": "12月8日盘前媒体讨论AI购物与Shopify重估预期，时间落在窗口内；属于媒体主题，不视为已兑现新增收入或确定上涨因果。",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261208143944b6adde74&s=b"
+    },
+    {
+      "symbol": "MSFT",
+      "name": "微软",
+      "close": 476.88,
+      "pct_2d": 5.97,
+      "date_range": "2026-12-04 ~ 2026-12-08",
+      "market_cap_usd": 3541403658000,
+      "market_cap_quote_raw": 35414.03658,
+      "news_id": "SN2026120918034598dfc3a6",
+      "brief_reason": "AI平台与Agent议题，窗口内催化未确认",
+      "reason": "近2交易日涨幅已核实；本轮CEO AI经济体文章及Agent讨论晚于窗口，不用它们倒推先前涨幅。尚未独立确认窗口内公司特有催化。",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026120918034598dfc3a6&s=b"
+    },
+    {
+      "symbol": "IBM",
+      "name": "IBM",
+      "close": 286.19,
+      "pct_2d": 5.76,
+      "date_range": "2026-12-04 ~ 2026-12-08",
+      "market_cap_usd": 270484123000,
+      "market_cap_quote_raw": 2704.84123,
+      "news_id": "SN20261209185909975bf3a8",
+      "brief_reason": "量子安全及量子日预期",
+      "reason": "本轮媒体称量子日前获投行上调目标价，所取报道晚于本次窗口；不将后续目标价上调当已证实窗口内原因，量子商业化与安全需求仍需兑现。",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261209185909975bf3a8&s=b"
+    },
+    {
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "close": 660.62,
+      "pct_2d": 5.58,
+      "date_range": "2026-12-04 ~ 2026-12-08",
+      "market_cap_usd": 1688704097000,
+      "market_cap_quote_raw": 16887.04097,
+      "news_id": "SN20261209183553a4cd996c",
+      "brief_reason": "窗口内催化未确认，关注欧盟监管风险",
+      "reason": "近2交易日上涨已核实；最新媒体为欧盟定向广告禁令诉讼败诉报道，晚于窗口且属风险事件，不能用作前两日上涨原因。未独立确认窗口内公司特有催化。",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261209183553a4cd996c&s=b"
     }
   ],
-  "latest_completed_session_et": "2026-12-07",
-  "base_session_et": "2026-12-03",
+  "latest_completed_session_et": "2026-12-08",
+  "base_session_et": "2026-12-04",
   "coverage": [
     {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "requested": 124,
       "received": 124,
       "missing": []
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "requested": 124,
       "received": 124,
       "missing": []
     }
   ],
-  "note": "124只固定候选池样本，12月3日至12月7日两个已完成常规交易日（12月4日、12月7日），不是全市场穷尽。先恢复完整历史查询，再核验实际市值并补充新闻依据，不包含当前盘前分钟涨幅。 本轮124只候选两端行情覆盖完整，按近2日涨幅≥5%及实际市值≥200亿美元筛选，仅RBLX满足。Top3不足3只，不降低筛选标准或编造其他名次。RBLX实际市值约461.64亿美元；热点原因是新闻关联催化，不是严格因果，更不是买入推荐。",
-  "eligible_count": 1
+  "note": "124只候选池样本；12月4日至12月8日两个已完成交易日（12月7日、12月8日），不含当前盘前波动。不是全市场穷尽；实际市值另行核验，低于200亿美元的剔除。旧SQ按当前XYZ映射，ROKU历史接口无记录未纳入。 124只候选池两端行情覆盖完整，8只满足近2日涨幅≥5%及核验市值≥200亿美元；Top3为RBLX/CMCSA/COIN。新闻关联不等于严格因果或买入推荐，晚于窗口的消息不倒置解释上涨。",
+  "eligible_count": 8
 }
