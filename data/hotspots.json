@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 19:23:47",
+  "updated_at": "2026-12-10 19:12:17",
   "period": "2 trading days",
   "filter": {
     "min_market_cap_usd": 20000000000,
@@ -8,126 +8,130 @@
   },
   "hotspots": [
     {
-      "symbol": "RBLX",
-      "name": "罗布乐思",
-      "close": 68.43,
-      "pct_2d": 14.55,
-      "date_range": "2026-12-04 ~ 2026-12-08",
-      "market_cap_usd": 48976264000,
-      "market_cap_quote_raw": 489.76264,
-      "news_id": "SN20261209112341a4cd17ea",
-      "brief_reason": "AI游戏创作工具Build在美国扩展",
-      "reason": "本轮news detail确认Build开始向美国符合条件的玩家扩展，公开测试参与者超过130万、已发布游戏超过30万；发布时间美东12月8日14:22在涨幅窗口内。属于可验证新闻关联，不宣称严格上涨因果；AI成本下降为公司陈述，全球扩展及3D支持仍为计划。",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261209112341a4cd17ea&s=b"
-    },
-    {
-      "symbol": "CMCSA",
-      "name": "康卡斯特",
-      "close": 27.31,
-      "pct_2d": 11.7,
-      "date_range": "2026-12-04 ~ 2026-12-08",
-      "market_cap_usd": 96977983000,
-      "market_cap_quote_raw": 969.77983,
-      "news_id": "SN20261208203530a4cc3cfd",
-      "brief_reason": "Wolfe上调评级，拆分价值重估主题",
-      "reason": "窗口前美东12月8日05:36新闻全文确认Wolfe上调评级；12月9日后续研报将观点关联NBC环球拆分和价值释放，后续报道不倒置为窗口内新事实。宽带竞争、整合及交易批准仍有风险。",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261208203530a4cc3cfd&s=b"
-    },
-    {
-      "symbol": "COIN",
-      "name": "Coinbase",
-      "close": 98.67,
-      "pct_2d": 8.05,
-      "date_range": "2026-12-04 ~ 2026-12-08",
-      "market_cap_usd": 26124206000,
-      "market_cap_quote_raw": 261.24206,
-      "news_id": "SN2026120903031698debe01",
-      "brief_reason": "Base代币化股票DEX交易量扩张",
-      "reason": "美东12月8日13:59新闻全文援引Token Terminal称过去90天Base代币化股票周度DEX量由约4亿美元增至超过12亿美元；是链上业务扩展消息，不等于Coinbase实际营收或严格上涨因果。盘后反弹不保证见底。",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026120903031698debe01&s=b"
+      "symbol": "MU",
+      "name": "美光科技",
+      "close": 739.08,
+      "pct_2d": 8.99,
+      "date_range": "2026-12-07 ~ 2026-12-09",
+      "market_cap_usd": 838807252000,
+      "market_cap_quote_raw": 8388.07252,
+      "news_id": "SN2026121018150794f88ca3",
+      "brief_reason": "存储股反弹，窗口内独立催化未确认",
+      "reason": "近2日涨幅已核实。最新全球DRAM营收统计与花旗评级报道晚于12月9日收盘窗口，不能倒推为前两日上涨原因；仅列为后续行业观察，不把行业营收当美光新财报。",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026121018150794f88ca3&s=b"
     },
     {
       "symbol": "CSCO",
       "name": "思科",
-      "close": 117.01,
-      "pct_2d": 6.9,
-      "date_range": "2026-12-04 ~ 2026-12-08",
-      "market_cap_usd": 461305862000,
-      "market_cap_quote_raw": 4613.05862,
-      "news_id": "SN20261209165351b6af9166",
-      "brief_reason": "后量子网络安全升级议题",
-      "reason": "近2交易日上涨排名已核实；本轮媒体讨论后量子密码与网安升级，但所取报道晚于涨幅窗口，尚未独立确认窗口内上涨催化，不将事后消息解释为已证实因果。",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261209165351b6af9166&s=b"
+      "close": 120.57,
+      "pct_2d": 8.98,
+      "date_range": "2026-12-07 ~ 2026-12-09",
+      "market_cap_usd": 475340978000,
+      "market_cap_quote_raw": 4753.40978,
+      "news_id": "SN20261210014949a7236edf",
+      "brief_reason": "Evercore维持买入及130美元目标价",
+      "reason": "本轮news detail确认美东12月9日11:31 Evercore维持买入及130美元目标价，时点落在涨幅窗口；临近收盘上涨报道也已核实。是可验证新闻关联，不声称评级必然导致上涨或目标价保证收益。",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261210014949a7236edf&s=b"
     },
     {
-      "symbol": "SHOP",
-      "name": "Shopify Inc.",
-      "close": 150.85,
-      "pct_2d": 6.48,
-      "date_range": "2026-12-04 ~ 2026-12-08",
-      "market_cap_usd": 194071846000,
-      "market_cap_quote_raw": 1940.71846,
-      "news_id": "SN20261208143944b6adde74",
-      "brief_reason": "AI购物与电商重估主题",
-      "reason": "12月8日盘前媒体讨论AI购物与Shopify重估预期，时间落在窗口内；属于媒体主题，不视为已兑现新增收入或确定上涨因果。",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261208143944b6adde74&s=b"
+      "symbol": "COIN",
+      "name": "Coinbase",
+      "close": 107.39,
+      "pct_2d": 8.97,
+      "date_range": "2026-12-07 ~ 2026-12-09",
+      "market_cap_usd": 28432943000,
+      "market_cap_quote_raw": 284.32943,
+      "news_id": "SN20261210010559b6b01d6d",
+      "brief_reason": "比特币反弹带动加密概念股",
+      "reason": "美东12月9日11:56新闻全文报道比特币向5万美元反弹、Coinbase与Strategy等加密概念股领涨，时间在本次窗口内。是板块关联而非确定投资回报，量子安全设备尚未实现文中假设能力。",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261210010559b6b01d6d&s=b"
     },
     {
-      "symbol": "MSFT",
-      "name": "微软",
-      "close": 476.88,
-      "pct_2d": 5.97,
-      "date_range": "2026-12-04 ~ 2026-12-08",
-      "market_cap_usd": 3541403658000,
-      "market_cap_quote_raw": 35414.03658,
-      "news_id": "SN2026120918034598dfc3a6",
-      "brief_reason": "AI平台与Agent议题，窗口内催化未确认",
-      "reason": "近2交易日涨幅已核实；本轮CEO AI经济体文章及Agent讨论晚于窗口，不用它们倒推先前涨幅。尚未独立确认窗口内公司特有催化。",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026120918034598dfc3a6&s=b"
+      "symbol": "RBLX",
+      "name": "罗布乐思",
+      "close": 70.04,
+      "pct_2d": 8.59,
+      "date_range": "2026-12-07 ~ 2026-12-09",
+      "market_cap_usd": 50128563000,
+      "market_cap_quote_raw": 501.28563,
+      "news_id": "SN20261209224631a723464e",
+      "brief_reason": "AI游戏与机构目标价重估主题",
+      "reason": "美东12月9日盘前媒体报道AI游戏落地与机构目标价重估，时间处于窗口。属于媒体主题，未将报道估值空间当作保证收益或AI新增实际收入。",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261209224631a723464e&s=b"
     },
     {
-      "symbol": "IBM",
-      "name": "IBM",
-      "close": 286.19,
-      "pct_2d": 5.76,
-      "date_range": "2026-12-04 ~ 2026-12-08",
-      "market_cap_usd": 270484123000,
-      "market_cap_quote_raw": 2704.84123,
-      "news_id": "SN20261209185909975bf3a8",
-      "brief_reason": "量子安全及量子日预期",
-      "reason": "本轮媒体称量子日前获投行上调目标价，所取报道晚于本次窗口；不将后续目标价上调当已证实窗口内原因，量子商业化与安全需求仍需兑现。",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261209185909975bf3a8&s=b"
+      "symbol": "CMCSA",
+      "name": "康卡斯特",
+      "close": 27.17,
+      "pct_2d": 7.99,
+      "date_range": "2026-12-07 ~ 2026-12-09",
+      "market_cap_usd": 96480842000,
+      "market_cap_quote_raw": 964.80842,
+      "news_id": "SN20261209145311a4cd4e44",
+      "brief_reason": "分拆价值重估与Wolfe上调评级",
+      "reason": "12月9日盘前新闻称Wolfe上调至跑赢大盘并讨论一拆为二价值释放，时点在窗口。分拆仍有执行及批准风险，不保证估值空间兑现。",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261209145311a4cd4e44&s=b"
     },
     {
-      "symbol": "META",
-      "name": "Meta Platforms",
-      "close": 660.62,
-      "pct_2d": 5.58,
-      "date_range": "2026-12-04 ~ 2026-12-08",
-      "market_cap_usd": 1688704097000,
-      "market_cap_quote_raw": 16887.04097,
-      "news_id": "SN20261209183553a4cd996c",
-      "brief_reason": "窗口内催化未确认，关注欧盟监管风险",
-      "reason": "近2交易日上涨已核实；最新媒体为欧盟定向广告禁令诉讼败诉报道，晚于窗口且属风险事件，不能用作前两日上涨原因。未独立确认窗口内公司特有催化。",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261209183553a4cd996c&s=b"
+      "symbol": "MSTR",
+      "name": "Strategy",
+      "close": 70.1,
+      "pct_2d": 7.73,
+      "date_range": "2026-12-07 ~ 2026-12-09",
+      "market_cap_usd": 30148913000,
+      "market_cap_quote_raw": 301.48913,
+      "news_id": "SN20261210010559b6b01d6d",
+      "brief_reason": "比特币反弹与加密概念股联动",
+      "reason": "本轮news detail确认12月9日美东11:56比特币反弹与Strategy领涨报道，处于窗口。报道同时称低币价阶段融资更多流向优先类资产，反弹不等于持续增持BTC或盈利逻辑修复。",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261210010559b6b01d6d&s=b"
+    },
+    {
+      "symbol": "U",
+      "name": "Unity Software Inc.",
+      "close": 54.15,
+      "pct_2d": 7.33,
+      "date_range": "2026-12-07 ~ 2026-12-09",
+      "market_cap_usd": 24033325000,
+      "market_cap_quote_raw": 240.33325,
+      "news_id": "SN20261210050105b6b04841",
+      "brief_reason": "Unity 6.7与AI座舱合作主题",
+      "reason": "媒体于美东12月9日15:59报道Unity 6.7发布与吉利AI座舱合作，处于窗口；未独立核验新增收入，题材不保证经营兑现。",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261210050105b6b04841&s=b"
     }
   ],
-  "latest_completed_session_et": "2026-12-08",
-  "base_session_et": "2026-12-04",
+  "latest_completed_session_et": "2026-12-09",
+  "base_session_et": "2026-12-07",
   "coverage": [
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "requested": 124,
       "received": 124,
       "missing": []
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "requested": 124,
       "received": 124,
       "missing": []
     }
   ],
-  "note": "124只候选池样本；12月4日至12月8日两个已完成交易日（12月7日、12月8日），不含当前盘前波动。不是全市场穷尽；实际市值另行核验，低于200亿美元的剔除。旧SQ按当前XYZ映射，ROKU历史接口无记录未纳入。 124只候选池两端行情覆盖完整，8只满足近2日涨幅≥5%及核验市值≥200亿美元；Top3为RBLX/CMCSA/COIN。新闻关联不等于严格因果或买入推荐，晚于窗口的消息不倒置解释上涨。",
-  "eligible_count": 8
+  "note": "124只候选池样本；12月7日至12月9日两个已完成交易日（12月8日、12月9日），不含当前盘前波动。不是全市场穷尽；实际市值另行核验，低于200亿美元的剔除。旧SQ按当前XYZ映射，ROKU历史接口无记录未纳入。 本轮两端行情124只均已完整覆盖；原始涨幅前10只经实际市值核验后7只符合门槛，TTD/LCID/CRCL剔除。合格Top3为MU/CSCO/COIN。固定候选池样本，不声称穷尽全市场；新闻关联不等于严格因果，窗口之后新闻不倒置解释先前上涨。",
+  "excluded_by_market_cap": [
+    {
+      "symbol": "TTD",
+      "market_cap_usd": 7353405000,
+      "reason": "实际市值不足200亿美元"
+    },
+    {
+      "symbol": "LCID",
+      "market_cap_usd": 1018370000,
+      "reason": "实际市值不足200亿美元"
+    },
+    {
+      "symbol": "CRCL",
+      "market_cap_usd": 12514660000,
+      "reason": "实际市值不足200亿美元"
+    }
+  ],
+  "eligible_count": 7
 }
