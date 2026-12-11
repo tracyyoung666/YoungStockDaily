@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 19:12:17",
+  "updated_at": "2026-12-11 19:11:48",
   "period": "2 trading days",
   "filter": {
     "min_market_cap_usd": 20000000000,
@@ -10,128 +10,50 @@
     {
       "symbol": "MU",
       "name": "美光科技",
-      "close": 739.08,
-      "pct_2d": 8.99,
-      "date_range": "2026-12-07 ~ 2026-12-09",
-      "market_cap_usd": 838807252000,
-      "market_cap_quote_raw": 8388.07252,
-      "news_id": "SN2026121018150794f88ca3",
-      "brief_reason": "存储股反弹，窗口内独立催化未确认",
-      "reason": "近2日涨幅已核实。最新全球DRAM营收统计与花旗评级报道晚于12月9日收盘窗口，不能倒推为前两日上涨原因；仅列为后续行业观察，不把行业营收当美光新财报。",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026121018150794f88ca3&s=b"
-    },
-    {
-      "symbol": "CSCO",
-      "name": "思科",
-      "close": 120.57,
-      "pct_2d": 8.98,
-      "date_range": "2026-12-07 ~ 2026-12-09",
-      "market_cap_usd": 475340978000,
-      "market_cap_quote_raw": 4753.40978,
-      "news_id": "SN20261210014949a7236edf",
-      "brief_reason": "Evercore维持买入及130美元目标价",
-      "reason": "本轮news detail确认美东12月9日11:31 Evercore维持买入及130美元目标价，时点落在涨幅窗口；临近收盘上涨报道也已核实。是可验证新闻关联，不声称评级必然导致上涨或目标价保证收益。",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261210014949a7236edf&s=b"
-    },
-    {
-      "symbol": "COIN",
-      "name": "Coinbase",
-      "close": 107.39,
-      "pct_2d": 8.97,
-      "date_range": "2026-12-07 ~ 2026-12-09",
-      "market_cap_usd": 28432943000,
-      "market_cap_quote_raw": 284.32943,
-      "news_id": "SN20261210010559b6b01d6d",
-      "brief_reason": "比特币反弹带动加密概念股",
-      "reason": "美东12月9日11:56新闻全文报道比特币向5万美元反弹、Coinbase与Strategy等加密概念股领涨，时间在本次窗口内。是板块关联而非确定投资回报，量子安全设备尚未实现文中假设能力。",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261210010559b6b01d6d&s=b"
-    },
-    {
-      "symbol": "RBLX",
-      "name": "罗布乐思",
-      "close": 70.04,
-      "pct_2d": 8.59,
-      "date_range": "2026-12-07 ~ 2026-12-09",
-      "market_cap_usd": 50128563000,
-      "market_cap_quote_raw": 501.28563,
-      "news_id": "SN20261209224631a723464e",
-      "brief_reason": "AI游戏与机构目标价重估主题",
-      "reason": "美东12月9日盘前媒体报道AI游戏落地与机构目标价重估，时间处于窗口。属于媒体主题，未将报道估值空间当作保证收益或AI新增实际收入。",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261209224631a723464e&s=b"
-    },
-    {
-      "symbol": "CMCSA",
-      "name": "康卡斯特",
-      "close": 27.17,
-      "pct_2d": 7.99,
-      "date_range": "2026-12-07 ~ 2026-12-09",
-      "market_cap_usd": 96480842000,
-      "market_cap_quote_raw": 964.80842,
-      "news_id": "SN20261209145311a4cd4e44",
-      "brief_reason": "分拆价值重估与Wolfe上调评级",
-      "reason": "12月9日盘前新闻称Wolfe上调至跑赢大盘并讨论一拆为二价值释放，时点在窗口。分拆仍有执行及批准风险，不保证估值空间兑现。",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261209145311a4cd4e44&s=b"
-    },
-    {
-      "symbol": "MSTR",
-      "name": "Strategy",
-      "close": 70.1,
-      "pct_2d": 7.73,
-      "date_range": "2026-12-07 ~ 2026-12-09",
-      "market_cap_usd": 30148913000,
-      "market_cap_quote_raw": 301.48913,
-      "news_id": "SN20261210010559b6b01d6d",
-      "brief_reason": "比特币反弹与加密概念股联动",
-      "reason": "本轮news detail确认12月9日美东11:56比特币反弹与Strategy领涨报道，处于窗口。报道同时称低币价阶段融资更多流向优先类资产，反弹不等于持续增持BTC或盈利逻辑修复。",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261210010559b6b01d6d&s=b"
-    },
-    {
-      "symbol": "U",
-      "name": "Unity Software Inc.",
-      "close": 54.15,
-      "pct_2d": 7.33,
-      "date_range": "2026-12-07 ~ 2026-12-09",
-      "market_cap_usd": 24033325000,
-      "market_cap_quote_raw": 240.33325,
-      "news_id": "SN20261210050105b6b04841",
-      "brief_reason": "Unity 6.7与AI座舱合作主题",
-      "reason": "媒体于美东12月9日15:59报道Unity 6.7发布与吉利AI座舱合作，处于窗口；未独立核验新增收入，题材不保证经营兑现。",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261210050105b6b04841&s=b"
+      "close": 709.77,
+      "pct_2d": 6.71,
+      "date_range": "2026-12-08 ~ 2026-12-10",
+      "market_cap_usd": 805542327000,
+      "brief_reason": "存储股两日反弹；窗口内独立催化未确认",
+      "reason": "12月8日至12月10日两日涨幅+6.71%已核实。12月11日LPCAMM2及LPDDR6样品报道晚于收盘涨幅窗口，不倒推为此前上涨原因；当前存储需求、价格与财报预告仅作后续观察，不把行业营收当作美光新财报。",
+      "news_id": "SN20261211172910a725ee4a",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261211172910a725ee4a&s=b"
     }
   ],
-  "latest_completed_session_et": "2026-12-09",
-  "base_session_et": "2026-12-07",
+  "latest_completed_session_et": "2026-12-10",
+  "base_session_et": "2026-12-08",
   "coverage": [
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "requested": 124,
       "received": 124,
       "missing": []
     },
     {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "requested": 124,
       "received": 124,
-      "missing": []
+      "missing": [],
+      "recovery": "40只基准来自本轮westock原表；同日收盘经原fetch_quote_batch重试补齐"
     }
   ],
-  "note": "124只候选池样本；12月7日至12月9日两个已完成交易日（12月8日、12月9日），不含当前盘前波动。不是全市场穷尽；实际市值另行核验，低于200亿美元的剔除。旧SQ按当前XYZ映射，ROKU历史接口无记录未纳入。 本轮两端行情124只均已完整覆盖；原始涨幅前10只经实际市值核验后7只符合门槛，TTD/LCID/CRCL剔除。合格Top3为MU/CSCO/COIN。固定候选池样本，不声称穷尽全市场；新闻关联不等于严格因果，窗口之后新闻不倒置解释先前上涨。",
+  "note": "固定124只候选池样本，2026年12月8日收盘至12月10日收盘两个已完成交易日（12月9日、12月10日）；不是全市场穷尽。两端行情完整覆盖。候选仍须按实际市值≥200亿美元核验，不凑满Top3；新闻关联不等于严格因果。 完整候选池只有LCID/XPEV/NIO/MU达到5%涨幅，前三只实际市值低于200亿美元，最终合格仅MU 1只，不凑满Top3。",
   "excluded_by_market_cap": [
     {
-      "symbol": "TTD",
-      "market_cap_usd": 7353405000,
-      "reason": "实际市值不足200亿美元"
-    },
-    {
       "symbol": "LCID",
-      "market_cap_usd": 1018370000,
+      "market_cap_usd": 1176871000,
       "reason": "实际市值不足200亿美元"
     },
     {
-      "symbol": "CRCL",
-      "market_cap_usd": 12514660000,
+      "symbol": "XPEV",
+      "market_cap_usd": 8181121000,
+      "reason": "实际市值不足200亿美元"
+    },
+    {
+      "symbol": "NIO",
+      "market_cap_usd": 6214054000,
       "reason": "实际市值不足200亿美元"
     }
   ],
-  "eligible_count": 7
+  "eligible_count": 1
 }
