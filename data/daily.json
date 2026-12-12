@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-11T19:18:13",
+  "updated_at": "2026-12-12T20:16:32",
   "dailies": [
+    {
+      "slug": "weekly_20261212",
+      "date": "2026-12-12",
+      "generated_at": "2026-12-12 20:15",
+      "title": "📊 自选股周报 | 12-07 ~ 12-11",
+      "summary": "12-07~12-11，17只3涨14跌，等权-5.89%；冠军XPEV +10.41%，末位BE -18.36%。本周实际交易异常42条，五日报去重49条含上周五13条，周五补6条。下周MU12-17财报/12-18季度期权到期。BTC周快照-9.60%，ETH-8.49%，恐贪4→4。",
+      "tickers": [
+        "XPEV",
+        "COHR",
+        "MU",
+        "CRCL",
+        "MRVL",
+        "QUBT",
+        "NOK",
+        "GOOG",
+        "MSTR",
+        "INTC",
+        "AMD",
+        "TSM",
+        "NVDA",
+        "TSLA",
+        "CRWV",
+        "NBIS",
+        "BE"
+      ],
+      "image": "images/weekly_20261212.png",
+      "has_stock": true,
+      "has_web3": true
+    },
     {
       "slug": "daily_20261211_1917",
       "date": "2026-12-11",
