@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 19:11:48",
+  "updated_at": "2026-12-14 19:29:31",
   "period": "2 trading days",
   "filter": {
     "min_market_cap_usd": 20000000000,
@@ -8,52 +8,80 @@
   },
   "hotspots": [
     {
-      "symbol": "MU",
-      "name": "美光科技",
-      "close": 709.77,
-      "pct_2d": 6.71,
-      "date_range": "2026-12-08 ~ 2026-12-10",
-      "market_cap_usd": 805542327000,
-      "brief_reason": "存储股两日反弹；窗口内独立催化未确认",
-      "reason": "12月8日至12月10日两日涨幅+6.71%已核实。12月11日LPCAMM2及LPDDR6样品报道晚于收盘涨幅窗口，不倒推为此前上涨原因；当前存储需求、价格与财报预告仅作后续观察，不把行业营收当作美光新财报。",
-      "news_id": "SN20261211172910a725ee4a",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261211172910a725ee4a&s=b"
+      "symbol": "AVGO",
+      "name": "博通",
+      "close": 350.8,
+      "pct_2d": 10.88,
+      "date_range": "2026-12-09 ~ 2026-12-11",
+      "market_cap_usd": 1643200000000,
+      "brief_reason": "上调AI收入指引，市场预期强劲；玻璃基板试产布局芯片升级新瓶颈",
+      "reason": "上调AI收入指引，市场预期强劲；玻璃基板试产布局芯片升级新瓶颈；2日涨幅已按12月9日至12月11日两个已完成交易日核实，盘前分钟涨幅不计入。",
+      "news_id": "SN20261214114230b61d28f8",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261214114230b61d28f8&s=b"
+    },
+    {
+      "symbol": "COHR",
+      "name": "Coherent Corp.",
+      "close": 255.83,
+      "pct_2d": 6.26,
+      "date_range": "2026-12-09 ~ 2026-12-11",
+      "market_cap_usd": 50200000000,
+      "brief_reason": "AI光模块需求与长期供货意向，科技大会聚焦光通信",
+      "reason": "AI光模块需求与长期供货意向，科技大会聚焦光通信；2日涨幅已按12月9日至12月11日两个已完成交易日核实，盘前分钟涨幅不计入。",
+      "news_id": "SN20261211131739975ebef8",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261211131739975ebef8&s=b"
+    },
+    {
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "close": 687.34,
+      "pct_2d": 5.55,
+      "date_range": "2026-12-09 ~ 2026-12-11",
+      "market_cap_usd": 1521000000000,
+      "brief_reason": "AI算力投入与广告业务企稳；服务中断披露前成涨势，故障已解决",
+      "reason": "AI算力投入与广告业务企稳；服务中断披露前成涨势，故障已解决；2日涨幅已按12月9日至12月11日两个已完成交易日核实，盘前分钟涨幅不计入。",
+      "news_id": "SN20261214161006984dfaae",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261214161006984dfaae&s=b"
     }
   ],
-  "latest_completed_session_et": "2026-12-10",
-  "base_session_et": "2026-12-08",
+  "latest_completed_session_et": "2026-12-11",
+  "base_session_et": "2026-12-09",
   "coverage": [
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "requested": 124,
       "received": 124,
       "missing": []
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "requested": 124,
       "received": 124,
-      "missing": [],
-      "recovery": "40只基准来自本轮westock原表；同日收盘经原fetch_quote_batch重试补齐"
+      "missing": []
     }
   ],
-  "note": "固定124只候选池样本，2026年12月8日收盘至12月10日收盘两个已完成交易日（12月9日、12月10日）；不是全市场穷尽。两端行情完整覆盖。候选仍须按实际市值≥200亿美元核验，不凑满Top3；新闻关联不等于严格因果。 完整候选池只有LCID/XPEV/NIO/MU达到5%涨幅，前三只实际市值低于200亿美元，最终合格仅MU 1只，不凑满Top3。",
+  "note": "124只候选池样本；12月9日至12月11日两个已完成交易日（12月9日、12月11日），不含当前盘前波动。不是全市场穷尽；实际市值另行核验，低于200亿美元的剔除。 完整候选池仅LCID/NIO/XPEV/AVGO/RIVN/COHR/META达5%涨幅，前三只及RIVN实际市值低于200亿美元，最终合格AVGO/COHR/META共3只。",
   "excluded_by_market_cap": [
     {
       "symbol": "LCID",
-      "market_cap_usd": 1176871000,
-      "reason": "实际市值不足200亿美元"
-    },
-    {
-      "symbol": "XPEV",
-      "market_cap_usd": 8181121000,
+      "market_cap_usd": 4990000000,
       "reason": "实际市值不足200亿美元"
     },
     {
       "symbol": "NIO",
-      "market_cap_usd": 6214054000,
+      "market_cap_usd": 6500000000,
+      "reason": "实际市值不足200亿美元"
+    },
+    {
+      "symbol": "XPEV",
+      "market_cap_usd": 8180000000,
+      "reason": "实际市值不足200亿美元"
+    },
+    {
+      "symbol": "RIVN",
+      "market_cap_usd": 14026000000,
       "reason": "实际市值不足200亿美元"
     }
   ],
-  "eligible_count": 1
+  "eligible_count": 3
 }

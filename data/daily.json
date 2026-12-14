@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-12T20:16:32",
+  "updated_at": "2026-12-14T19:31:07",
   "dailies": [
+    {
+      "slug": "daily_20261214_1927",
+      "date": "2026-12-14",
+      "generated_at": "2026-12-14 19:27",
+      "title": "📈 自选股盘前分析 + Web3 日报 | 2026-12-14 19:27",
+      "summary": "自选股盘前分化，半导体与汽车链反弹、AI云与Crypto调整：Strong Buy 0只，Buy 12只，机械定投3只，观望2只，Sell 0只；引擎净份额+8.9份。基本面恶化档仅显示0.3份风险上限，不是抄底推荐；优先防AI云信用风险和财报事件，等待右侧确认。",
+      "tickers": [
+        "MU",
+        "AMD",
+        "INTC",
+        "GOOG",
+        "NVDA",
+        "NBIS",
+        "CRWV",
+        "CRCL",
+        "MSTR",
+        "TSLA",
+        "XPEV",
+        "MRVL",
+        "NOK",
+        "COHR",
+        "QUBT",
+        "BE",
+        "TSM"
+      ],
+      "image": "images/daily_20261214_1927.png",
+      "has_stock": true,
+      "has_web3": true
+    },
     {
       "slug": "weekly_20261212",
       "date": "2026-12-12",
