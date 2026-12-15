@@ -1,87 +1,135 @@
 {
-  "updated_at": "2026-12-14 19:29:31",
+  "updated_at": "2026-12-15 19:19:21",
   "period": "2 trading days",
   "filter": {
     "min_market_cap_usd": 20000000000,
     "min_pct_2d": 5.0,
-    "universe": "124 US large-cap stocks (S&P500+NDX100 core)"
+    "universe": "125 US large-cap stocks (S&P500+NDX100 core)"
   },
   "hotspots": [
     {
+      "symbol": "SHOP",
+      "name": "Shopify Inc.",
+      "close": 164.23,
+      "pct_2d": 12.33,
+      "date_range": "2026-12-10 ~ 2026-12-14",
+      "market_cap_usd": 211285510000,
+      "brief_reason": "AI电商与大促GMV主题，12月12日报道GMV181亿美元；上涨因果未独立验证",
+      "reason": "AI电商与大促GMV主题，12月12日报道GMV181亿美元；上涨因果未独立验证",
+      "news_id": "SN2026121204551594faceab",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026121204551594faceab&s=b"
+    },
+    {
       "symbol": "AVGO",
       "name": "博通",
-      "close": 350.8,
-      "pct_2d": 10.88,
-      "date_range": "2026-12-09 ~ 2026-12-11",
-      "market_cap_usd": 1643200000000,
-      "brief_reason": "上调AI收入指引，市场预期强劲；玻璃基板试产布局芯片升级新瓶颈",
-      "reason": "上调AI收入指引，市场预期强劲；玻璃基板试产布局芯片升级新瓶颈；2日涨幅已按12月9日至12月11日两个已完成交易日核实，盘前分钟涨幅不计入。",
-      "news_id": "SN20261214114230b61d28f8",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261214114230b61d28f8&s=b"
+      "close": 348.12,
+      "pct_2d": 7.89,
+      "date_range": "2026-12-10 ~ 2026-12-14",
+      "market_cap_usd": 1661796029000,
+      "brief_reason": "AI定制XPU与玻璃基板主题；12月15日新闻晚于涨幅窗口，不能倒推两日上涨因果",
+      "reason": "AI定制XPU与玻璃基板主题；12月15日新闻晚于涨幅窗口，不能倒推两日上涨因果",
+      "news_id": "SN20261215115335a72a8beb",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261215115335a72a8beb&s=b"
     },
     {
       "symbol": "COHR",
       "name": "Coherent Corp.",
-      "close": 255.83,
-      "pct_2d": 6.26,
-      "date_range": "2026-12-09 ~ 2026-12-11",
-      "market_cap_usd": 50200000000,
-      "brief_reason": "AI光模块需求与长期供货意向，科技大会聚焦光通信",
-      "reason": "AI光模块需求与长期供货意向，科技大会聚焦光通信；2日涨幅已按12月9日至12月11日两个已完成交易日核实，盘前分钟涨幅不计入。",
-      "news_id": "SN20261211131739975ebef8",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261211131739975ebef8&s=b"
-    },
-    {
-      "symbol": "META",
-      "name": "Meta Platforms",
-      "close": 687.34,
-      "pct_2d": 5.55,
-      "date_range": "2026-12-09 ~ 2026-12-11",
-      "market_cap_usd": 1521000000000,
-      "brief_reason": "AI算力投入与广告业务企稳；服务中断披露前成涨势，故障已解决",
-      "reason": "AI算力投入与广告业务企稳；服务中断披露前成涨势，故障已解决；2日涨幅已按12月9日至12月11日两个已完成交易日核实，盘前分钟涨幅不计入。",
-      "news_id": "SN20261214161006984dfaae",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261214161006984dfaae&s=b"
+      "close": 252.12,
+      "pct_2d": 5.41,
+      "date_range": "2026-12-10 ~ 2026-12-14",
+      "base_close": 239.19,
+      "recovery_source": "本轮westock quote --date原表直接核验",
+      "market_cap_usd": 49657220000,
+      "brief_reason": "美银上调评级、摩根大通维持买入，AI光通信为关注主题；非确定因果",
+      "reason": "美银上调评级、摩根大通维持买入，AI光通信为关注主题；非确定因果",
+      "news_id": "SN2026121419521994fdfde4",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026121419521994fdfde4&s=b"
     }
   ],
-  "latest_completed_session_et": "2026-12-11",
-  "base_session_et": "2026-12-09",
+  "latest_completed_session_et": "2026-12-14",
+  "base_session_et": "2026-12-10",
   "coverage": [
     {
-      "date": "2026-12-11",
-      "requested": 124,
-      "received": 124,
+      "date": "2026-12-14",
+      "requested": 125,
+      "received": 125,
       "missing": []
     },
     {
-      "date": "2026-12-09",
-      "requested": 124,
-      "received": 124,
-      "missing": []
+      "date": "2026-12-10",
+      "requested": 125,
+      "received": 84,
+      "missing": [
+        "usCOF.N",
+        "usCOHR.N",
+        "usCOIN.OQ",
+        "usCOST.OQ",
+        "usCRCL.N",
+        "usCRM.N",
+        "usCRWD.OQ",
+        "usCRWV.OQ",
+        "usCSCO.OQ",
+        "usDDOG.OQ",
+        "usENPH.OQ",
+        "usFSLR.OQ",
+        "usGILD.OQ",
+        "usGOOG.OQ",
+        "usGOOGL.OQ",
+        "usGS.N",
+        "usHD.N",
+        "usIBM.N",
+        "usINTC.OQ",
+        "usISRG.OQ",
+        "usJNJ.N",
+        "usJPM.N",
+        "usKLAC.OQ",
+        "usKO.N",
+        "usLCID.OQ",
+        "usLLY.N",
+        "usLRCX.OQ",
+        "usMA.N",
+        "usMCD.N",
+        "usMCHP.OQ",
+        "usMETA.OQ",
+        "usMRK.N",
+        "usMRVL.OQ",
+        "usMS.N",
+        "usMSFT.OQ",
+        "usMSTR.OQ",
+        "usMU.OQ",
+        "usNBIS.OQ",
+        "usNET.N",
+        "usNFLX.OQ",
+        "usROKU.OQ"
+      ]
     }
   ],
-  "note": "124只候选池样本；12月9日至12月11日两个已完成交易日（12月9日、12月11日），不含当前盘前波动。不是全市场穷尽；实际市值另行核验，低于200亿美元的剔除。 完整候选池仅LCID/NIO/XPEV/AVGO/RIVN/COHR/META达5%涨幅，前三只及RIVN实际市值低于200亿美元，最终合格AVGO/COHR/META共3只。",
+  "note": "125只固定候选池中124只基准报价已覆盖；40只批量缺失已由官方历史行情原表补齐，仅ROKU基准缺失。12月10日收盘至12月14日收盘对应12月11日和12月14日两个已完成交易日，不含盘前涨幅。非全市场穷尽；按实际市值>200亿美元及2日涨幅≥5%筛选，NIO/RIVN/XPEV市值不达标剔除。热点原因是相关新闻主题，不冒充已验证上涨因果。",
+  "eligible_count": 3,
   "excluded_by_market_cap": [
     {
-      "symbol": "LCID",
-      "market_cap_usd": 4990000000,
-      "reason": "实际市值不足200亿美元"
-    },
-    {
       "symbol": "NIO",
-      "market_cap_usd": 6500000000,
-      "reason": "实际市值不足200亿美元"
-    },
-    {
-      "symbol": "XPEV",
-      "market_cap_usd": 8180000000,
-      "reason": "实际市值不足200亿美元"
+      "market_cap_usd": 6915641000,
+      "reason": "实际市值低于200亿美元"
     },
     {
       "symbol": "RIVN",
-      "market_cap_usd": 14026000000,
-      "reason": "实际市值不足200亿美元"
+      "market_cap_usd": 17640311000,
+      "reason": "实际市值低于200亿美元"
+    },
+    {
+      "symbol": "XPEV",
+      "market_cap_usd": 8832545000,
+      "reason": "实际市值低于200亿美元"
     }
   ],
-  "eligible_count": 3
+  "recovery": {
+    "base_recovered_count": 40,
+    "covered": 124,
+    "requested": 125,
+    "remaining_missing": [
+      "usROKU.OQ"
+    ],
+    "detail": "ROKU搜索无匹配且基准日未返回，排除，不编造。"
+  }
 }
