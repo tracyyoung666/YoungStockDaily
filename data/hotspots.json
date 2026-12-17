@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 19:31:03",
+  "updated_at": "2026-12-17 19:07:52",
   "period": "2 trading days",
   "filter": {
     "min_market_cap_usd": 20000000000,
@@ -8,71 +8,136 @@
   },
   "hotspots": [
     {
-      "symbol": "DDOG",
-      "name": "Datadog, Inc.",
-      "close": 187.03,
-      "pct_2d": 13.11,
-      "date_range": "2026-12-11 ~ 2026-12-15",
-      "market_cap_usd": 67525787000,
-      "brief_reason": "12月10至13日AI产品密集发布，超跌反弹与产品落地为报道主题",
-      "reason": "12月10至13日AI产品密集发布，超跌反弹与产品落地为报道主题。以上是相关新闻主题，并非已独立验证的完整上涨因果；新闻标题中的价格和新高以官方行情为准。",
-      "news_id": "SN20261214224934984e7f9d",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261214224934984e7f9d&s=b"
+      "symbol": "CRWV",
+      "name": "CoreWeave",
+      "close": 47.16,
+      "pct_2d": 19.24,
+      "date_range": "2026-12-14 ~ 2026-12-16",
+      "market_cap_usd": 26557009000,
+      "reason": "AI芯片融资与Baird相对看好CoreWeave；季度亏损及债务风险仍在，不把上涨当盈利修复",
+      "brief_reason": "AI芯片融资与Baird相对看好CoreWeave；季度亏损及债务风险仍在，不把上涨当盈利修复",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026121714065395024ae9&s=b",
+      "causality": "对应新闻主题，非独立确认的涨幅因果"
     },
     {
       "symbol": "ORCL",
       "name": "甲骨文",
-      "close": 108.32,
-      "pct_2d": 11.46,
-      "date_range": "2026-12-11 ~ 2026-12-15",
-      "market_cap_usd": 337710136000,
-      "brief_reason": "报道FY2027Q2云基建收入同比+146%、营收超预期；研究文晚于涨幅窗口",
-      "reason": "报道FY2027Q2云基建收入同比+146%、营收超预期；研究文晚于涨幅窗口。以上是相关新闻主题，并非已独立验证的完整上涨因果；新闻标题中的价格和新高以官方行情为准。",
-      "news_id": "SN2026121617422898515534",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026121617422898515534&s=b"
+      "close": 112.42,
+      "pct_2d": 14.02,
+      "date_range": "2026-12-14 ~ 2026-12-16",
+      "market_cap_usd": 352936632000,
+      "reason": "媒体称甲骨文加入Anthropic与Arm模型硬件标准生态；AI算力融资提振主题，具体两日上涨因果未独立验证",
+      "brief_reason": "媒体称甲骨文加入Anthropic与Arm模型硬件标准生态；AI算力融资提振主题，具体两日上涨因果未独立验证",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612171725389852d835&s=b",
+      "causality": "对应新闻主题，非独立确认的涨幅因果"
+    },
+    {
+      "symbol": "ARM",
+      "name": "安谋",
+      "close": 170.79,
+      "pct_2d": 12.44,
+      "date_range": "2026-12-14 ~ 2026-12-16",
+      "market_cap_usd": 182745300000,
+      "reason": "媒体称联手Anthropic推出模型硬件标准，机器人等设备集成成为AI新主题；非新增利润实绩",
+      "brief_reason": "媒体称联手Anthropic推出模型硬件标准，机器人等设备集成成为AI新主题；非新增利润实绩",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612171725389852d835&s=b",
+      "causality": "对应新闻主题，非独立确认的涨幅因果"
     },
     {
       "symbol": "NET",
       "name": "科赋锐",
-      "close": 343.54,
-      "pct_2d": 11.02,
-      "date_range": "2026-12-11 ~ 2026-12-15",
-      "market_cap_usd": 123122075000,
-      "brief_reason": "报道86亿美元合同、Cloudflare Everywhere与上调指引；高估值风险仍存",
-      "reason": "报道86亿美元合同、Cloudflare Everywhere与上调指引；高估值风险仍存。以上是相关新闻主题，并非已独立验证的完整上涨因果；新闻标题中的价格和新高以官方行情为准。",
-      "news_id": "SN2026121600532994fff588",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026121600532994fff588&s=b"
+      "close": 348.51,
+      "pct_2d": 11.87,
+      "date_range": "2026-12-14 ~ 2026-12-16",
+      "market_cap_usd": 124903285000,
+      "reason": "AI智能体大单与机构上调目标价；Stifel列为网络安全首选，新闻主题不保证持续上涨",
+      "brief_reason": "AI智能体大单与机构上调目标价；Stifel列为网络安全首选，新闻主题不保证持续上涨",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261216213909b620dc75&s=b",
+      "causality": "对应新闻主题，非独立确认的涨幅因果"
     },
     {
-      "symbol": "SNOW",
-      "name": "Snowflake Inc.",
-      "close": 281.93,
-      "pct_2d": 6.39,
-      "date_range": "2026-12-11 ~ 2026-12-15",
-      "market_cap_usd": 100423466000,
-      "brief_reason": "反弹伴随云服务主题；Azure故障影响报道为风险，未独立确认上涨驱动",
-      "reason": "反弹伴随云服务主题；Azure故障影响报道为风险，未独立确认上涨驱动。以上是相关新闻主题，并非已独立验证的完整上涨因果；新闻标题中的价格和新高以官方行情为准。",
-      "news_id": "SN2026121511104294fef634",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026121511104294fef634&s=b"
+      "symbol": "AMD",
+      "name": "超威半导体",
+      "close": 454.45,
+      "pct_2d": 11.25,
+      "date_range": "2026-12-14 ~ 2026-12-16",
+      "market_cap_usd": 752144550000,
+      "reason": "半导体反弹、Cantor列2027首选以及CES产品预热；不是新季度实绩",
+      "brief_reason": "半导体反弹、Cantor列2027首选以及CES产品预热；不是新季度实绩",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612170932389766f0fc&s=b",
+      "causality": "对应新闻主题，非独立确认的涨幅因果"
+    },
+    {
+      "symbol": "NBIS",
+      "name": "Nebius集团",
+      "close": 93.4,
+      "pct_2d": 10.66,
+      "date_range": "2026-12-14 ~ 2026-12-16",
+      "market_cap_usd": 27357085000,
+      "reason": "英伟达框架合作报道，但Baird最新降至中性；股价反弹不取消亏损风险",
+      "brief_reason": "英伟达框架合作报道，但Baird最新降至中性；股价反弹不取消亏损风险",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612171251429852807e&s=b",
+      "causality": "对应新闻主题，非独立确认的涨幅因果"
+    },
+    {
+      "symbol": "BE",
+      "name": "Bloom Energy",
+      "close": 192.02,
+      "pct_2d": 8.7,
+      "date_range": "2026-12-14 ~ 2026-12-16",
+      "market_cap_usd": 56771997000,
+      "reason": "AI数据中心供电为板块主题；最新样本多成交额报道，未取得可确认的独立两日上涨催化",
+      "brief_reason": "AI数据中心供电为板块主题；最新样本多成交额报道，未取得可确认的独立两日上涨催化",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261214223609984e7bb3&s=b",
+      "causality": "对应新闻主题，非独立确认的涨幅因果"
+    },
+    {
+      "symbol": "MU",
+      "name": "美光科技",
+      "close": 801.79,
+      "pct_2d": 8.4,
+      "date_range": "2026-12-14 ~ 2026-12-16",
+      "market_cap_usd": 909978983000,
+      "reason": "苹果85亿美元采购合作报道，今晚盘后财报仍待发布，目标价下调风险并存",
+      "brief_reason": "苹果85亿美元采购合作报道，今晚盘后财报仍待发布，目标价下调风险并存",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612171809559852e5a6&s=b",
+      "causality": "对应新闻主题，非独立确认的涨幅因果"
+    },
+    {
+      "symbol": "MRVL",
+      "name": "迈威尔科技",
+      "close": 159.15,
+      "pct_2d": 7.89,
+      "date_range": "2026-12-14 ~ 2026-12-16",
+      "market_cap_usd": 143231499000,
+      "reason": "半导体板块共振与美银精选主题；既有财务同比下滑，不把反弹当基本面无风险",
+      "brief_reason": "半导体板块共振与美银精选主题；既有财务同比下滑，不把反弹当基本面无风险",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026121614044398510b70&s=b",
+      "causality": "对应新闻主题，非独立确认的涨幅因果"
     }
   ],
-  "latest_completed_session_et": "2026-12-15",
-  "base_session_et": "2026-12-11",
+  "latest_completed_session_et": "2026-12-16",
+  "base_session_et": "2026-12-14",
   "coverage": [
     {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "requested": 125,
       "received": 125,
       "missing": []
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "requested": 125,
       "received": 125,
       "missing": []
     }
   ],
-  "note": "125只固定候选池两个交易日均覆盖125/125；12月11日收盘至12月15日收盘，对应12月14、15日两个已完成交易日。非全市场穷尽；实际市值均已核验超过200亿美元，2日涨幅≥5%。新闻主题不冒充确定因果。",
-  "eligible_count": 4,
-  "excluded_by_market_cap": []
+  "note": "固定125只候选池样本排行，非全市场穷尽；两个交易日为12月15日及12月16日，以12月14日与12月16日收盘比较，不含12月17日盘前。两个日期均125/125覆盖。实际市值已核验，SMCI约151.9亿美元不达200亿美元门槛剔除。热点原因仅对应新闻主题，不保证上涨因果；BE独立催化未确认。",
+  "excluded": [
+    {
+      "symbol": "SMCI",
+      "market_cap_usd": 15188599000,
+      "reason": "市值不超过200亿美元"
+    }
+  ]
 }

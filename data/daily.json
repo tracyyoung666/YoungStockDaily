@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-16T19:31:03",
+  "updated_at": "2026-12-17T19:27:03",
   "dailies": [
+    {
+      "slug": "daily_20261217_1919",
+      "date": "2026-12-17",
+      "generated_at": "2026-12-17 19:19",
+      "title": "📈 自选股盘前分析 + Web3 日报 | 2026-12-17 19:19",
+      "summary": "机械Strong Buy 3只，但加倍执行校验仅BE、AMD通过，NOK存疑且规则冲突，不建议加倍买入；Buy 7只，机械定投4只，观望3只，Sell 0只。净份额+11.1份含NOK及机械档，非实际下注。盘前普遍反弹，但Crypto最近常规走势仍弱，单次反弹不等于右侧确认。恶化档0.3份不是抄底推荐；遵守三条铁律，财报前不赌单边，不开启传统自动扣款。",
+      "tickers": [
+        "MU",
+        "AMD",
+        "INTC",
+        "GOOG",
+        "NVDA",
+        "NBIS",
+        "CRWV",
+        "CRCL",
+        "MSTR",
+        "TSLA",
+        "XPEV",
+        "MRVL",
+        "NOK",
+        "COHR",
+        "QUBT",
+        "BE",
+        "TSM"
+      ],
+      "image": "images/daily_20261217_1919.png",
+      "has_stock": true,
+      "has_web3": true
+    },
     {
       "slug": "daily_20261216_1928",
       "date": "2026-12-16",
