@@ -1,5 +1,30 @@
 [
   {
+    "symbol": "MU",
+    "name": "Micron 美光科技",
+    "period": "2027Q1",
+    "period_label": "FY2027 第一财季（截至2026-12-03）",
+    "fiscal_end": "2026-12-03",
+    "report_date": "2026-12-17",
+    "verdict": "beat",
+    "verdict_label": "营收/EPS超预期，但盘前回落、毛利率高位平台",
+    "eps_actual": 39.93,
+    "eps_estimate": 38.44,
+    "revenue_actual": 63613,
+    "revenue_estimate": 62160,
+    "revenue_unit": "百万美元",
+    "url": "earnings/MU-2027Q1.html",
+    "generated_at": "2026-12-18 19:20",
+    "sec_filing": {
+      "form": "10-Q",
+      "filing_date": "2026-12-18",
+      "period_ending": "2026-12-03",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+      "sec_index_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/",
+      "local_file": "earnings-filings/MU-2027Q1-sec-filing.htm"
+    }
+  },
+  {
     "name": "Coherent 相干公司",
     "fiscal_end": "2026-09-30",
     "report_date": "2026-11-04",

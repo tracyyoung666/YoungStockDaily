@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-17T19:27:03",
+  "updated_at": "2026-12-18T19:23:17",
   "dailies": [
+    {
+      "slug": "daily_20261218_1919",
+      "date": "2026-12-18",
+      "generated_at": "2026-12-18 19:19",
+      "title": "📈 自选股盘前分析 + Web3 日报 | 2026-12-18 19:19",
+      "summary": "原引擎Strong Buy 5只、Buy 1只、机械定投6只、观望2只、Sell 3只；净份额+10.3份。通过加倍基本面校验的Strong Buy：NVDA > TSM > CRCL > GOOG。最近常规大幅反弹与今日盘前回落必须分开；美光财报超预期不等于股价一定上涨。恶化档0.3份不是抄底推荐，不开启传统自动扣款，严格执行三条铁律。存在引擎与基本面分型冲突，保留机械值但不计作加倍推荐。",
+      "tickers": [
+        "MU",
+        "AMD",
+        "INTC",
+        "GOOG",
+        "NVDA",
+        "NBIS",
+        "CRWV",
+        "CRCL",
+        "MSTR",
+        "TSLA",
+        "XPEV",
+        "MRVL",
+        "NOK",
+        "COHR",
+        "QUBT",
+        "BE",
+        "TSM"
+      ],
+      "image": "images/daily_20261218_1919.png",
+      "has_stock": true,
+      "has_web3": true
+    },
     {
       "slug": "daily_20261217_1919",
       "date": "2026-12-17",
