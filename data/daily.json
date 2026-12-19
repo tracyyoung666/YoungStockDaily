@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-18T19:23:17",
+  "updated_at": "2026-12-19T20:12:22",
   "dailies": [
+    {
+      "slug": "weekly_20261219",
+      "date": "2026-12-19",
+      "generated_at": "2026-12-19 20:12",
+      "title": "📊 自选股周报 | 12-14 ~ 12-18",
+      "summary": "12-14~12-18，17只16涨1跌，等权+12.89%；冠军CRWV +36.22%，末位MSTR -1.68%。本周交易异常45条；五日报去重44条含上周五6条，周五补7条。MU周五-6.22%触发冲高回调止盈。下周12-24提前收市/12-25休市；BTC周快照-3.77%，ETH+0.42%，恐贪4→6。",
+      "tickers": [
+        "CRWV",
+        "NBIS",
+        "AMD",
+        "BE",
+        "MRVL",
+        "COHR",
+        "QUBT",
+        "TSLA",
+        "NOK",
+        "NVDA",
+        "INTC",
+        "TSM",
+        "MU",
+        "GOOG",
+        "XPEV",
+        "CRCL",
+        "MSTR"
+      ],
+      "image": "images/weekly_20261219.png",
+      "has_stock": true,
+      "has_web3": true
+    },
     {
       "slug": "daily_20261218_1919",
       "date": "2026-12-18",
