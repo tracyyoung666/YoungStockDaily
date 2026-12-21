@@ -1,134 +1,114 @@
 {
-  "updated_at": "2026-12-18 19:21:24",
-  "period": "2 trading days",
+  "updated_at": "2026-12-21 19:30:13",
+  "base_date": "2026-12-16",
+  "latest_date": "2026-12-18",
+  "period": "2 completed trading days",
   "filter": {
-    "min_market_cap_usd": 20000000000,
-    "min_pct_2d": 5.0,
-    "universe": "125 US large-cap stocks (S&P500+NDX100 core)"
+    "min_pct_2d": 5,
+    "universe": "119只预置美股大市值样本池，非全市场扫描",
+    "market_cap_rule": "候选按12月18日历史quote实际市值核验（历史字段单位为美元）",
+    "min_market_cap_usd": 20000000000
   },
+  "coverage": {
+    "universe": 119,
+    "latest": 117,
+    "base": 117
+  },
+  "note": "周一盘前最近两个已完成交易日为12月17、18日，以12月16日收盘作为基准、12月18日收盘作为终点。原脚本按自然日期取12月17日基准仅覆盖一个已完成交易日，本轮复用原抓取函数校正窗口。排名为预置大市值样本池，不是全市场完整扫描。 对原前10候选补查12月18日实际市值，剔除SMCI、LCID、CRCL低于200亿美元者，展示7只达标候选；非全市场完整Top10。新闻解释为题材关联，未证实因果均显式标注。",
   "hotspots": [
     {
       "symbol": "CRWV",
       "name": "CoreWeave",
-      "close": 51.61,
-      "pct_2d": 25.15,
-      "date_range": "2026-12-15 ~ 2026-12-17",
-      "market_cap_usd": 29062919000.0,
-      "reason": "融资缺口收窄与低息DDTL报道推动AI基建风险偏好修复；新闻称新增融资覆盖资本开支，季度亏损和债务仍需警惕。",
-      "brief_reason": "融资缺口收窄、借款利差下降报道",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026121722361298533ad1&s=b"
+      "close": 55.51,
+      "pct_2d": 17.71,
+      "date_range": "2026-12-16 → 2026-12-18",
+      "brief_reason": "同期报道华尔街仍看多AI云算力需求，但融资、债息与审批风险并存；为题材解释，不将其认定为已独立验证的上涨因果。",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261218213512a441b42f&s=b",
+      "news_date": "2026-12-18",
+      "market_cap_usd": 31259109000.0
+    },
+    {
+      "symbol": "NVDA",
+      "name": "英伟达",
+      "close": 141.22,
+      "pct_2d": 14.55,
+      "date_range": "2026-12-16 → 2026-12-18",
+      "brief_reason": "同期ARM报道提及半导体板块共振与费半反弹；未获得NVDA同期专属催化证据，不能用12月21日并购消息倒推17、18日涨因。",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026121722360598533ac4&s=b",
+      "news_date": "2026-12-17",
+      "market_cap_usd": 3389280000000.0
     },
     {
       "symbol": "ARM",
       "name": "安谋",
-      "close": 192.6,
-      "pct_2d": 23.11,
-      "date_range": "2026-12-15 ~ 2026-12-17",
-      "market_cap_usd": 206082000000.00003,
-      "reason": "MHS标准及200家客户应用报道叠加半导体板块共振；生态应用并非当期收入保证。",
-      "brief_reason": "MHS标准与AI芯片生态催化",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026121722360598533ac4&s=b"
-    },
-    {
-      "symbol": "AMD",
-      "name": "超威半导体",
-      "close": 507.18,
-      "pct_2d": 21.98,
-      "date_range": "2026-12-15 ~ 2026-12-17",
-      "market_cap_usd": 839416157000.0,
-      "reason": "Cantor列入2027半导体首选与CES预热，叠加最近常规半导体反弹；机构复苏观点不是确定业绩。",
-      "brief_reason": "Cantor首选与半导体板块共振",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612170932389766f0fc&s=b"
+      "close": 195.25,
+      "pct_2d": 14.32,
+      "date_range": "2026-12-16 → 2026-12-18",
+      "brief_reason": "同期报道与Anthropic推进MHS标准、已有200家客户应用，叠加半导体共振；客户数量为新闻陈述，未独立核验原始名单。",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026121722360598533ac4&s=b",
+      "news_date": "2026-12-17",
+      "market_cap_usd": 208917500000.0
     },
     {
       "symbol": "NBIS",
       "name": "Nebius集团",
-      "close": 102.34,
-      "pct_2d": 19.6,
-      "date_range": "2026-12-15 ~ 2026-12-17",
-      "market_cap_usd": 29975632000.0,
-      "reason": "AI芯片需求共振报道推动反弹；同时Baird下调至中性、季度亏损仍在，热点不等于买点。",
-      "brief_reason": "AI云与芯片需求共振报道",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261217223118985338bd&s=b"
+      "close": 106.17,
+      "pct_2d": 13.67,
+      "date_range": "2026-12-16 → 2026-12-18",
+      "brief_reason": "同期新闻称AI芯片需求共振，AI云题材反弹；不是本轮新发布财报，不能忽略既有亏损与融资风险。",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261217223118985338bd&s=b",
+      "news_date": "2026-12-17",
+      "market_cap_usd": 31097448000.0
     },
     {
-      "symbol": "BE",
-      "name": "Bloom Energy",
-      "close": 212.21,
-      "pct_2d": 19.11,
-      "date_range": "2026-12-15 ~ 2026-12-17",
-      "market_cap_usd": 62741306000.0,
-      "reason": "算力用电与6.5GW订单题材带动AI供电反弹；天然气管道获批属后续新闻，不倒推全部两日涨幅。",
-      "brief_reason": "算力供电与订单题材",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612172251009502f4b0&s=b"
+      "symbol": "AMD",
+      "name": "超威半导体",
+      "close": 512.84,
+      "pct_2d": 12.85,
+      "date_range": "2026-12-16 → 2026-12-18",
+      "brief_reason": "同期半导体板块共振，参考ARM同日报道；12月20日惠普2027机型消息不倒推为17、18日的涨幅原因。",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026121722360598533ac4&s=b",
+      "news_date": "2026-12-17",
+      "market_cap_usd": 848783828000.0
     },
     {
-      "symbol": "MRVL",
-      "name": "迈威尔科技",
-      "close": 176.69,
-      "pct_2d": 18.46,
-      "date_range": "2026-12-15 ~ 2026-12-17",
-      "market_cap_usd": 159012613000.0,
-      "reason": "AI/XPU与并购题材形成反弹背景；最新换股收购Lumentum报道为后续跟踪，不认定为全部两日涨幅因果。",
-      "brief_reason": "AI/XPU与并购题材；后续消息待兑现",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612180857059768795d&s=b"
+      "symbol": "PLTR",
+      "name": "Palantir",
+      "close": 204.26,
+      "pct_2d": 11.64,
+      "date_range": "2026-12-16 → 2026-12-18",
+      "brief_reason": "最新报道关注AI经营杠杆和合同优化；该新闻为12月21日，未确认其是17、18日上涨的直接催化。",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221191620b62732c0&s=b",
+      "news_date": "2026-12-21",
+      "market_cap_usd": 492163954000.0
     },
     {
       "symbol": "ON",
       "name": "安森美半导体",
-      "close": 70.8,
-      "pct_2d": 16.81,
-      "date_range": "2026-12-15 ~ 2026-12-17",
-      "market_cap_usd": 27561342000.000004,
-      "reason": "半导体行业共振；富国维持买入但下调目标价，说明涨幅与机构观点需分开，不仅罗列利好。",
-      "brief_reason": "半导体共振，评级维持买入但目标价下调",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026121800332795030f36&s=b"
-    },
-    {
-      "symbol": "LRCX",
-      "name": "泛林集团",
-      "close": 199.65,
-      "pct_2d": 16.57,
-      "date_range": "2026-12-15 ~ 2026-12-17",
-      "market_cap_usd": 249396990000.0,
-      "reason": "Cantor认为高Beta半导体设备可关注、行业修复带动反弹；后续目标价下调仍需警惕。",
-      "brief_reason": "半导体设备高Beta反弹",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612170932389766f0fc&s=b"
-    },
-    {
-      "symbol": "MU",
-      "name": "美光科技",
-      "close": 859.81,
-      "pct_2d": 15.68,
-      "date_range": "2026-12-15 ~ 2026-12-17",
-      "market_cap_usd": 975827872000.0,
-      "reason": "财报前纽约扩厂与存储需求预期形成上涨背景；12月17日盘后beat与本轮盘前回落是后续事件，不能把beat当此前两日全部上涨原因。",
-      "brief_reason": "扩厂与财报预期；发布后盘前回落",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261218181017a4417633&s=b"
+      "close": 71.8,
+      "pct_2d": 11.06,
+      "date_range": "2026-12-16 → 2026-12-18",
+      "brief_reason": "同期盘中快速拉升报道确认价格活跃，但未找到具体公司催化剂，不编造财报或订单利好。",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612172237559502f0b7&s=b",
+      "news_date": "2026-12-17",
+      "market_cap_usd": 27950626000.0
     }
   ],
-  "latest_completed_session_et": "2026-12-17",
-  "base_session_et": "2026-12-15",
-  "coverage": [
-    {
-      "date": "2026-12-17",
-      "requested": 125,
-      "received": 125,
-      "missing": []
-    },
-    {
-      "date": "2026-12-15",
-      "requested": 125,
-      "received": 125,
-      "missing": []
-    }
-  ],
-  "note": "125只固定大市值候选池样本排行；12月15日收盘至12月17日收盘，覆盖12月16/17两个已完成交易日。不含本轮盘前波动，非全市场穷尽，实际市值另行核验、低于200亿美元剔除。 本轮原Top10中SMCI实际市值约167.71亿美元，已剔除；剩余9只，不虚构递补第10名。原因是新闻报道的解释线索，非独立证实的单一因果；这是热点观察而非追涨清单。",
-  "excluded": [
+  "excluded_candidates": [
     {
       "symbol": "SMCI",
-      "market_cap_usd": 16770744000.0,
-      "reason": "本轮实际市值未达200亿美元"
+      "market_cap_usd": 17179465000.0,
+      "reason": "实际市值低于200亿美元"
+    },
+    {
+      "symbol": "LCID",
+      "market_cap_usd": 1236309000.0,
+      "reason": "实际市值低于200亿美元"
+    },
+    {
+      "symbol": "CRCL",
+      "market_cap_usd": 11693690000.0,
+      "reason": "实际市值低于200亿美元"
     }
   ]
 }
