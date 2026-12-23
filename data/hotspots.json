@@ -1,175 +1,39 @@
 {
-  "updated_at": "2026-12-22 19:09:11",
-  "base_date": "2026-12-17",
-  "latest_date": "2026-12-21",
-  "period": "2 completed trading days",
+  "updated_at": "2026-12-23 19:19:11",
+  "period": "2 trading days",
   "filter": {
     "min_market_cap_usd": 20000000000,
-    "min_pct_2d": 5,
-    "universe": "119只原脚本预置美股样本池，非全市场扫描"
+    "min_pct_2d": 5.0,
+    "universe": "119 US large-cap stocks (S&P500+NDX100 core)"
   },
-  "coverage": {
-    "universe": 119,
-    "latest": 117,
-    "base": 117,
-    "market_cap": 117
-  },
+  "hotspots": [
+    {
+      "symbol": "SHOP",
+      "name": "Shopify Inc.",
+      "close": 176.01,
+      "pct_2d": 6.22,
+      "date_range": "2026-12-18 ~ now",
+      "market_cap_usd": 226440739000.0,
+      "brief_reason": "同期软件服务板块走强；此前瑞穗维持买入并上调目标价至200美元作背景，未证实两日窗口内公司专属新催化，不追涨。",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222013404a69ad940&s=b",
+      "news_title": "Shopify Inc.盘中异动 快速拉升3.00%",
+      "news_date": "2026-12-22 01:34:04",
+      "news_source": "市场透视",
+      "background_source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612170549239501bca6&s=b"
+    }
+  ],
+  "base_date": "2026-12-18",
+  "latest_date": "2026-12-22",
+  "shortfall_notified": true,
+  "requested_top": 3,
+  "qualified_count": 1,
   "excluded_candidates": [
     {
       "symbol": "XPEV",
-      "market_cap_usd": 9657665000.0,
-      "reason": "实际市值不足200亿美元或缺失"
-    },
-    {
-      "symbol": "NIO",
-      "market_cap_usd": 6890584000.0,
-      "reason": "实际市值不足200亿美元或缺失"
+      "pct_2d": 5.88,
+      "market_cap_usd": 9485207000.0,
+      "reason": "低于200亿美元实际市值门槛"
     }
   ],
-  "note": "周二盘前最近两个已完成交易日为12月18日、21日，以12月17日收盘为基准、12月21日收盘为终点；实际市值以12月21日历史行情美元字段核验。该排名只覆盖原脚本预置样本池，不能冒充全市场完整Top10。 新闻均有真实来源链接；题材关联不等于已证实的上涨因果，缺同期催化者明确标注。",
-  "hotspots": [
-    {
-      "symbol": "RIVN",
-      "code": "usRIVN.OQ",
-      "name": "Rivian Automotive, Inc.",
-      "close": 13.86,
-      "pct_2d": 17.26,
-      "market_cap_usd": 20511302000.0,
-      "date_range": "2026-12-17 → 2026-12-21",
-      "brief_reason": "同期报道R2下沉定价与Q3交付纪录，车型需求预期修复；属于报道解释，非本轮新财报确认。",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222043005b627b973&s=b",
-      "news_date": "2026-12-22 04:29:53",
-      "news_title": "Rivian创新高，R2下沉定价+Q3交付创纪录",
-      "news_source": "智选洞察"
-    },
-    {
-      "symbol": "U",
-      "code": "usU.N",
-      "name": "Unity Software Inc.",
-      "close": 54.13,
-      "pct_2d": 14.27,
-      "market_cap_usd": 24024448000.0,
-      "date_range": "2026-12-17 → 2026-12-21",
-      "brief_reason": "同期报道Q3扭亏净利1.18亿美元、机构目标价上调，盈利修复预期；非本轮新披露确认。",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222013904a69ada2b&s=b",
-      "news_date": "2026-12-22 01:38:52",
-      "news_title": "Unity Software日内涨10%，Q3扭亏净利1.18亿美元",
-      "news_source": "智选洞察"
-    },
-    {
-      "symbol": "RBLX",
-      "code": "usRBLX.N",
-      "name": "罗布乐思",
-      "close": 78.08,
-      "pct_2d": 9.23,
-      "market_cap_usd": 55882898000.0,
-      "date_range": "2026-12-17 → 2026-12-21",
-      "brief_reason": "用户参与度与目标价上调预期推动；上涨后新增FTC安全宣传诉讼风险，不追涨。",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221211803a44537cb&s=b",
-      "news_date": "2026-12-21 21:17:49",
-      "news_title": "财联社12月21日电，奥本海默将在线视频游戏平台Roblox目标价从55美元上调至84美元。",
-      "news_source": "财联社",
-      "risk_source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222131220a69b8d52&s=b",
-      "risk_news_title": "美FTC起诉Roblox，指其安全功能宣传误导儿童与家长",
-      "risk_news_time": "2026-12-22 13:11:34"
-    },
-    {
-      "symbol": "NET",
-      "code": "usNET.N",
-      "name": "科赋锐",
-      "close": 398.0,
-      "pct_2d": 8.73,
-      "market_cap_usd": 142640117000.0,
-      "date_range": "2026-12-17 → 2026-12-21",
-      "brief_reason": "同期报道机构买入评级占比升至77%，AI与网安支出预期共振；不将评级直接当作确定涨因。",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221231818976d51a0&s=b",
-      "news_date": "2026-12-21 23:17:16",
-      "news_title": "科赋锐创历史新高，机构买入评级占比升至77%",
-      "news_source": "智选洞察"
-    },
-    {
-      "symbol": "TMUS",
-      "code": "usTMUS.OQ",
-      "name": "T-Mobile Us, Inc.",
-      "close": 168.55,
-      "pct_2d": 7.71,
-      "market_cap_usd": 178540392000.0,
-      "date_range": "2026-12-17 → 2026-12-21",
-      "brief_reason": "未取得18日、21日同期直接催化；12月15日小摩维持买入但下调目标价，仅作背景，不虚构涨因。",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026121518352897648708&s=b",
-      "news_date": "2026-12-15 17:31:00",
-      "news_title": "摩根大通维持T-Mobile US买入评级，下调目标价至225美元",
-      "news_source": "富途资讯"
-    },
-    {
-      "symbol": "ZS",
-      "code": "usZS.OQ",
-      "name": "Zscaler, Inc.",
-      "close": 286.19,
-      "pct_2d": 6.43,
-      "market_cap_usd": 46971996000.0,
-      "date_range": "2026-12-17 → 2026-12-21",
-      "brief_reason": "未取得两日窗口内直接催化；12月9日AI安全合作报道仅作题材背景，不能倒推为本轮涨因。",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026120917104694f6cc69&s=b",
-      "news_date": "2026-12-09 17:09:49",
-      "news_title": "Zscaler发布多项AI安全新工具 联手OpenAI与英伟达构筑企业智能体防线",
-      "news_source": "金吾资讯"
-    },
-    {
-      "symbol": "CRWV",
-      "code": "usCRWV.OQ",
-      "name": "CoreWeave",
-      "close": 54.86,
-      "pct_2d": 6.3,
-      "market_cap_usd": 30893077000.0,
-      "date_range": "2026-12-17 → 2026-12-21",
-      "brief_reason": "AI云板块反弹与GPU租赁回报讨论并存，但同期破产及债务风险报道偏负面，未确认直接上涨催化。",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612220515179858f026&s=b",
-      "news_date": "2026-12-22 00:24:00",
-      "news_title": "伯恩斯坦：英伟达出租GPU回报或为直接销售2.17倍",
-      "news_source": "财联社"
-    },
-    {
-      "symbol": "PLTR",
-      "code": "usPLTR.N",
-      "name": "Palantir",
-      "close": 207.04,
-      "pct_2d": 6.28,
-      "market_cap_usd": 498862357000.0,
-      "date_range": "2026-12-17 → 2026-12-21",
-      "brief_reason": "同期报道AI经营杠杆与合同优化，成长预期支撑题材；短合同与做空风险仍需警惕。",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221191620b62732c0&s=b",
-      "news_date": "2026-12-21 19:04:36",
-      "news_title": "AI增长新雄心！Palantir经营杠杆成焦点：“付大钱、见效再续约”，合同越签越短但不扩招员工",
-      "news_source": "智通财经"
-    },
-    {
-      "symbol": "CRWD",
-      "code": "usCRWD.OQ",
-      "name": "CrowdStrike",
-      "close": 256.12,
-      "pct_2d": 6.23,
-      "market_cap_usd": 263956381000.0,
-      "date_range": "2026-12-17 → 2026-12-21",
-      "brief_reason": "同期AI安全需求讨论与网安板块共振，未确认公司专属催化；后续出现高管减持报道。",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221213141950835fe&s=b",
-      "news_date": "2026-12-21 21:01:00",
-      "news_title": "AI网络安全纪要里的三个残酷真相",
-      "news_source": "数之涌现"
-    },
-    {
-      "symbol": "BA",
-      "code": "usBA.N",
-      "name": "波音",
-      "close": 161.18,
-      "pct_2d": 5.9,
-      "market_cap_usd": 127727081000.0,
-      "date_range": "2026-12-17 → 2026-12-21",
-      "brief_reason": "同期777-9认证测试进度报道与订单题材；GE9X测试问题仍在，不把反弹理解为风险消失。",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222013350b62798cd&s=b",
-      "news_date": "2026-12-22 01:22:42",
-      "news_title": "波音：777-9团队已完成认证所需飞行测试的75%，并获得开",
-      "news_source": "新浪财经"
-    }
-  ]
+  "note": "最近两个已完成交易日为12月21日、22日，以12月18日收盘为基准、12月22日收盘为终点。原脚本预置119只样本池，仅SHOP同时符合2日涨幅≥5%和实际市值≥200亿美元；Top3不足已告警，不虚构填充，不代表全市场完整排名。新闻题材背景并非确定上涨因果。"
 }
