@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-23T19:19:12",
+  "updated_at": "2026-12-24T19:49:18",
   "dailies": [
+    {
+      "slug": "daily_20261224_1907",
+      "date": "2026-12-24",
+      "generated_at": "2026-12-24 19:45",
+      "title": "📈 自选股盘前分析 + Web3日报 | 2026-12-24 19:45",
+      "summary": "Strong Buy 0只、定投Buy 0只、机械定投 16只、观望 0只、定投Sell 1只；全量净份额 +7.0份，择时净份额（不含机械扣款）-1.0份。唯一方向性信号是 CRCL 减仓档（冲高回调 7.1%，对应铁律一）；盘前 12 涨 5 跌但引擎未发买入档，不主动加仓。",
+      "tickers": [
+        "MU",
+        "AMD",
+        "INTC",
+        "GOOG",
+        "NVDA",
+        "NBIS",
+        "CRWV",
+        "CRCL",
+        "MSTR",
+        "TSLA",
+        "XPEV",
+        "MRVL",
+        "NOK",
+        "COHR",
+        "QUBT",
+        "BE",
+        "TSM"
+      ],
+      "image": "images/daily_20261224_1907.png",
+      "has_stock": true,
+      "has_web3": true
+    },
     {
       "slug": "daily_20261223_1916",
       "date": "2026-12-23",

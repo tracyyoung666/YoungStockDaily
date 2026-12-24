@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 19:19:11",
+  "updated_at": "2026-12-24 19:29:29",
   "period": "2 trading days",
   "filter": {
     "min_market_cap_usd": 20000000000,
@@ -8,32 +8,18 @@
   },
   "hotspots": [
     {
-      "symbol": "SHOP",
-      "name": "Shopify Inc.",
-      "close": 176.01,
-      "pct_2d": 6.22,
-      "date_range": "2026-12-18 ~ now",
-      "market_cap_usd": 226440739000.0,
-      "brief_reason": "同期软件服务板块走强；此前瑞穗维持买入并上调目标价至200美元作背景，未证实两日窗口内公司专属新催化，不追涨。",
-      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222013404a69ad940&s=b",
-      "news_title": "Shopify Inc.盘中异动 快速拉升3.00%",
-      "news_date": "2026-12-22 01:34:04",
-      "news_source": "市场透视",
-      "background_source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612170549239501bca6&s=b"
-    }
-  ],
-  "base_date": "2026-12-18",
-  "latest_date": "2026-12-22",
-  "shortfall_notified": true,
-  "requested_top": 3,
-  "qualified_count": 1,
-  "excluded_candidates": [
+      "symbol": "CRWV",
+      "name": "CoreWeave",
+      "close": 55.74,
+      "pct_2d": 6.64,
+      "date_range": "2026-12-22 ~ now"
+    },
     {
-      "symbol": "XPEV",
-      "pct_2d": 5.88,
-      "market_cap_usd": 9485207000.0,
-      "reason": "低于200亿美元实际市值门槛"
+      "symbol": "SMCI",
+      "name": "超微电脑",
+      "close": 27.4,
+      "pct_2d": 5.47,
+      "date_range": "2026-12-22 ~ now"
     }
-  ],
-  "note": "最近两个已完成交易日为12月21日、22日，以12月18日收盘为基准、12月22日收盘为终点。原脚本预置119只样本池，仅SHOP同时符合2日涨幅≥5%和实际市值≥200亿美元；Top3不足已告警，不虚构填充，不代表全市场完整排名。新闻题材背景并非确定上涨因果。"
+  ]
 }
