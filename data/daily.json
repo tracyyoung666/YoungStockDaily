@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-24T19:49:18",
+  "updated_at": "2026-12-25T19:37:14",
   "dailies": [
+    {
+      "slug": "daily_20261225_1920",
+      "date": "2026-12-25",
+      "generated_at": "2026-12-25 19:35",
+      "title": "📈 自选股盘前分析 + Web3日报 | 2026-12-25 19:35",
+      "summary": "Strong Buy 0只、定投Buy 0只、机械定投 14只、观望 0只、定投Sell 3只（MSTR/NVDA/BE）；全量净份额 -2.0份。盘前/盘后无买入级信号，三只减仓均对应铁律一「刚冲高回调≥5%」，其余维持参与度观察。",
+      "tickers": [
+        "MU",
+        "AMD",
+        "INTC",
+        "GOOG",
+        "NVDA",
+        "NBIS",
+        "CRWV",
+        "CRCL",
+        "MSTR",
+        "TSLA",
+        "XPEV",
+        "MRVL",
+        "NOK",
+        "COHR",
+        "QUBT",
+        "BE",
+        "TSM"
+      ],
+      "image": "images/daily_20261225_1920.png",
+      "has_stock": true,
+      "has_web3": true
+    },
     {
       "slug": "daily_20261224_1907",
       "date": "2026-12-24",

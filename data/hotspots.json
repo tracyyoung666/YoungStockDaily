@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 19:29:29",
+  "updated_at": "2026-12-25 19:29:03",
   "period": "2 trading days",
   "filter": {
     "min_market_cap_usd": 20000000000,
@@ -8,18 +8,11 @@
   },
   "hotspots": [
     {
-      "symbol": "CRWV",
-      "name": "CoreWeave",
-      "close": 55.74,
-      "pct_2d": 6.64,
-      "date_range": "2026-12-22 ~ now"
-    },
-    {
-      "symbol": "SMCI",
-      "name": "超微电脑",
-      "close": 27.4,
-      "pct_2d": 5.47,
-      "date_range": "2026-12-22 ~ now"
+      "symbol": "MSTR",
+      "name": "Strategy",
+      "close": 65.9,
+      "pct_2d": 7.31,
+      "date_range": "2026-12-23 ~ now"
     }
   ]
 }
