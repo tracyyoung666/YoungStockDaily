@@ -1,0 +1,4428 @@
+{
+  "slug": "weekly_20261226",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26 20:20",
+  "title": "📊 自选股周报 | 12-21 ~ 12-25",
+  "session_label": "周报 · 周四收盘＋盘后（12-25 圣诞休市）",
+  "has_stock": true,
+  "has_web3": true,
+  "image": "images/weekly_20261226.png",
+  "stock_body_html": "<div class=\"stock-report\">\n<h3>📊 本周涨跌排名表</h3>\n<p>2026-12-21（周一）至 2026-12-24（周四，本周最后一个交易日；12-25 周五为圣诞节美股休市）。17 只自选股<strong>7 涨 10 跌</strong>，等权收盘价格收益 <span style=\"color:#16a34a\">-1.92%</span>。价格均为美元，未计分红、权重与交易成本，不是账户收益。</p>\n<p><strong>排名公式：</strong>（本周最后交易日 12-24 常规收盘 ÷ 上周五 12-18 常规收盘 − 1）×100%。周一开盘→本周收盘仅展示周内路径，另列开盘至收盘变化；盘后价不并入周收益。</p>\n<table class=\"stock-table\"><thead><tr><th>排名</th><th>代码</th><th>名称</th><th>上周五收盘</th><th>周一开盘→本周收盘</th><th>周涨跌%</th><th>本周最后交易日涨跌</th><th>周四盘后价 / 涨跌</th></tr></thead><tbody><tr><td>1</td><td><strong>MSTR</strong></td><td>Strategy</td><td>$59.15</td><td>$58.53 → $65.90</td><td><span style=\"color:#dc2626\">+11.41%</span></td><td><span style=\"color:#dc2626\">+7.31%</span></td><td>$63.14 / <span style=\"color:#dc2626\">+2.82%</span></td></tr><tr><td>2</td><td><strong>CRCL</strong></td><td>Circle互联网集团</td><td>$45.58</td><td>$45.78 → $47.91</td><td><span style=\"color:#dc2626\">+5.11%</span></td><td><span style=\"color:#dc2626\">+2.33%</span></td><td>$47.94 / <span style=\"color:#16a34a\">-0.95%</span></td></tr><tr><td>3</td><td><strong>GOOG</strong></td><td>谷歌-C</td><td>$278.61</td><td>$290.15 → $289.20</td><td><span style=\"color:#dc2626\">+3.80%</span></td><td><span style=\"color:#dc2626\">+1.30%</span></td><td>$287.89 / <span style=\"color:#dc2626\">+0.84%</span></td></tr><tr><td>4</td><td><strong>XPEV</strong></td><td>小鹏集团</td><td>$9.35</td><td>$10.08 → $9.63</td><td><span style=\"color:#dc2626\">+2.99%</span></td><td><span style=\"color:#dc2626\">+1.69%</span></td><td>$9.65 / <span style=\"color:#16a34a\">-0.21%</span></td></tr><tr><td>5</td><td><strong>CRWV</strong></td><td>CoreWeave</td><td>$55.51</td><td>$57.30 → $57.05</td><td><span style=\"color:#dc2626\">+2.77%</span></td><td><span style=\"color:#dc2626\">+2.35%</span></td><td>$55.24 / <span style=\"color:#16a34a\">-0.90%</span></td></tr><tr><td>6</td><td><strong>NVDA</strong></td><td>英伟达</td><td>$141.22</td><td>$145.02 → $141.83</td><td><span style=\"color:#dc2626\">+0.43%</span></td><td><span style=\"color:#dc2626\">+0.72%</span></td><td>$140.65 / <span style=\"color:#16a34a\">-0.12%</span></td></tr><tr><td>7</td><td><strong>TSLA</strong></td><td>特斯拉</td><td>$393.33</td><td>$401.61 → $393.52</td><td><span style=\"color:#dc2626\">+0.05%</span></td><td><span style=\"color:#16a34a\">-0.13%</span></td><td>$397.77 / <span style=\"color:#dc2626\">+0.95%</span></td></tr><tr><td>8</td><td><strong>BE</strong></td><td>Bloom Energy</td><td>$212.87</td><td>$217.20 → $212.42</td><td><span style=\"color:#16a34a\">-0.21%</span></td><td><span style=\"color:#16a34a\">-2.34%</span></td><td>$216.31 / <span style=\"color:#16a34a\">-0.32%</span></td></tr><tr><td>9</td><td><strong>NOK</strong></td><td>诺基亚</td><td>$8.35</td><td>$8.42 → $8.28</td><td><span style=\"color:#16a34a\">-0.84%</span></td><td><span style=\"color:#16a34a\">-0.12%</span></td><td>$8.26 / <span style=\"color:#16a34a\">-0.42%</span></td></tr><tr><td>10</td><td><strong>TSM</strong></td><td>台积电</td><td>$355.06</td><td>$361.11 → $348.11</td><td><span style=\"color:#16a34a\">-1.96%</span></td><td><span style=\"color:#16a34a\">-0.50%</span></td><td>$350.61 / <span style=\"color:#dc2626\">+0.22%</span></td></tr><tr><td>11</td><td><strong>INTC</strong></td><td>英特尔</td><td>$58.80</td><td>$58.18 → $57.07</td><td><span style=\"color:#16a34a\">-2.94%</span></td><td><span style=\"color:#16a34a\">-1.60%</span></td><td>$57.24 / <span style=\"color:#16a34a\">-1.31%</span></td></tr><tr><td>12</td><td><strong>MU</strong></td><td>美光科技</td><td>$806.37</td><td>$803.49 → $760.19</td><td><span style=\"color:#16a34a\">-5.73%</span></td><td><span style=\"color:#16a34a\">-1.41%</span></td><td>$767.53 / <span style=\"color:#16a34a\">-0.45%</span></td></tr><tr><td>13</td><td><strong>AMD</strong></td><td>超威半导体</td><td>$512.84</td><td>$506.34 → $481.10</td><td><span style=\"color:#16a34a\">-6.19%</span></td><td><span style=\"color:#16a34a\">-1.34%</span></td><td>$482.53 / <span style=\"color:#16a34a\">-1.04%</span></td></tr><tr><td>14</td><td><strong>MRVL</strong></td><td>迈威尔科技</td><td>$175.20</td><td>$174.64 → $160.61</td><td><span style=\"color:#16a34a\">-8.33%</span></td><td><span style=\"color:#16a34a\">-2.41%</span></td><td>$162.22 / <span style=\"color:#16a34a\">-1.43%</span></td></tr><tr><td>15</td><td><strong>QUBT</strong></td><td>Quantum Computing Inc.</td><td>$6.18</td><td>$6.22 → $5.54</td><td><span style=\"color:#16a34a\">-10.36%</span></td><td><span style=\"color:#dc2626\">+0.64%</span></td><td>$5.48 / <span style=\"color:#16a34a\">-0.53%</span></td></tr><tr><td>16</td><td><strong>NBIS</strong></td><td>Nebius集团</td><td>$106.17</td><td>$106.33 → $95.17</td><td><span style=\"color:#16a34a\">-10.36%</span></td><td><span style=\"color:#16a34a\">-0.15%</span></td><td>$95.03 / <span style=\"color:#16a34a\">-0.29%</span></td></tr><tr><td>17</td><td><strong>COHR</strong></td><td>Coherent Corp.</td><td>$293.34</td><td>$293.17 → $257.40</td><td><span style=\"color:#16a34a\">-12.25%</span></td><td><span style=\"color:#16a34a\">-1.65%</span></td><td>$255.31 / <span style=\"color:#16a34a\">-0.62%</span></td></tr></tbody></table>\n<p>冠军 <strong>MSTR</strong> <span style=\"color:#dc2626\">+11.41%</span>；末位 <strong>COHR</strong> <span style=\"color:#16a34a\">-12.25%</span>。行情抓取于北京时间 2026-12-26 20:10:15 CST，常规数据交易日为 12-24（美股 12-25 休市）。源接口 EDT 标签已按 America/New_York 纠正为 EST：2026-12-26T07:10:15-05:00。</p>\n<h3>🚨 本周异常事件回顾</h3>\n<p>五份日报按“实际美东交易日＋股票＋信号类型”去重共 <strong>30 条</strong>，其中 7 条属于上周五 12-18（在 12-21 盘前日报中回填，不计入本周累计）。本周 12-21 至 12-24 实际累计 <strong>23 条</strong>，周五补充 0 条。盘前信号按发布日归档，常规信号按实际收盘日归档。</p>\n<h4>2026-12-18 · 上周基线延续，排除本周累计</h4>\n<table class=\"stock-table\"><thead><tr><th>实际美东交易日</th><th>代码</th><th>异常信号</th><th>归档出处</th></tr></thead><tbody><tr><td>2026-12-18</td><td>MU</td><td>日涨跌&gt;4%(-6.22%)</td><td><a href=\"/daily/daily_20261221_1929.json\" target=\"_blank\" rel=\"noopener\">daily_20261221_1929</a></td></tr><tr><td>2026-12-18</td><td>GOOG</td><td>量比&gt;2(2.15)</td><td><a href=\"/daily/daily_20261221_1929.json\" target=\"_blank\" rel=\"noopener\">daily_20261221_1929</a></td></tr><tr><td>2026-12-18</td><td>CRWV</td><td>日涨跌&gt;4%(+7.56%)</td><td><a href=\"/daily/daily_20261221_1929.json\" target=\"_blank\" rel=\"noopener\">daily_20261221_1929</a></td></tr><tr><td>2026-12-18</td><td>TSLA</td><td>日涨跌&gt;4%(+4.60%)</td><td><a href=\"/daily/daily_20261221_1929.json\" target=\"_blank\" rel=\"noopener\">daily_20261221_1929</a></td></tr><tr><td>2026-12-18</td><td>XPEV</td><td>日涨跌&gt;4%(+6.01%)</td><td><a href=\"/daily/daily_20261221_1929.json\" target=\"_blank\" rel=\"noopener\">daily_20261221_1929</a></td></tr><tr><td>2026-12-18</td><td>QUBT</td><td>日涨跌&gt;4%(+9.77%)</td><td><a href=\"/daily/daily_20261221_1929.json\" target=\"_blank\" rel=\"noopener\">daily_20261221_1929</a></td></tr><tr><td>2026-12-18</td><td>QUBT</td><td>量比&gt;2(2.25)</td><td><a href=\"/daily/daily_20261221_1929.json\" target=\"_blank\" rel=\"noopener\">daily_20261221_1929</a></td></tr></tbody></table>\n<h4>2026-12-21 · 归档异常回顾</h4>\n<table class=\"stock-table\"><thead><tr><th>实际美东交易日</th><th>代码</th><th>异常信号</th><th>归档出处</th></tr></thead><tbody><tr><td>2026-12-21</td><td>XPEV</td><td>盘前&gt;4%(+8.14%)</td><td><a href=\"/daily/daily_20261221_1929.json\" target=\"_blank\" rel=\"noopener\">daily_20261221_1929</a></td></tr><tr><td>2026-12-21</td><td>NBIS</td><td>日涨跌&gt;4%(-6.40%)</td><td><a href=\"/daily/daily_20261222_1917.json\" target=\"_blank\" rel=\"noopener\">daily_20261222_1917</a></td></tr><tr><td>2026-12-21</td><td>XPEV</td><td>日涨跌&gt;4%(+7.81%)</td><td><a href=\"/daily/daily_20261222_1917.json\" target=\"_blank\" rel=\"noopener\">daily_20261222_1917</a></td></tr></tbody></table>\n<h4>2026-12-22 · 归档异常回顾</h4>\n<table class=\"stock-table\"><thead><tr><th>实际美东交易日</th><th>代码</th><th>异常信号</th><th>归档出处</th></tr></thead><tbody><tr><td>2026-12-22</td><td>AMD</td><td>盘前&gt;4%(-4.91%)</td><td><a href=\"/daily/daily_20261222_1917.json\" target=\"_blank\" rel=\"noopener\">daily_20261222_1917</a></td></tr><tr><td>2026-12-22</td><td>NVDA</td><td>盘前&gt;4%(-4.85%)</td><td><a href=\"/daily/daily_20261222_1917.json\" target=\"_blank\" rel=\"noopener\">daily_20261222_1917</a></td></tr><tr><td>2026-12-22</td><td>CRWV</td><td>盘前&gt;4%(-4.25%)</td><td><a href=\"/daily/daily_20261222_1917.json\" target=\"_blank\" rel=\"noopener\">daily_20261222_1917</a></td></tr><tr><td>2026-12-22</td><td>MRVL</td><td>盘前&gt;4%(-6.06%)</td><td><a href=\"/daily/daily_20261222_1917.json\" target=\"_blank\" rel=\"noopener\">daily_20261222_1917</a></td></tr><tr><td>2026-12-22</td><td>COHR</td><td>盘前&gt;4%(-6.70%)</td><td><a href=\"/daily/daily_20261222_1917.json\" target=\"_blank\" rel=\"noopener\">daily_20261222_1917</a></td></tr><tr><td>2026-12-22</td><td>BE</td><td>盘前&gt;4%(-5.21%)</td><td><a href=\"/daily/daily_20261222_1917.json\" target=\"_blank\" rel=\"noopener\">daily_20261222_1917</a></td></tr><tr><td>2026-12-22</td><td>AMD</td><td>日涨跌&gt;4%(-5.80%)</td><td><a href=\"/daily/daily_20261223_1916.json\" target=\"_blank\" rel=\"noopener\">daily_20261223_1916</a></td></tr><tr><td>2026-12-22</td><td>NVDA</td><td>日涨跌&gt;4%(-4.60%)</td><td><a href=\"/daily/daily_20261223_1916.json\" target=\"_blank\" rel=\"noopener\">daily_20261223_1916</a></td></tr><tr><td>2026-12-22</td><td>NBIS</td><td>日涨跌&gt;4%(-6.38%)</td><td><a href=\"/daily/daily_20261223_1916.json\" target=\"_blank\" rel=\"noopener\">daily_20261223_1916</a></td></tr><tr><td>2026-12-22</td><td>CRWV</td><td>日涨跌&gt;4%(-4.72%)</td><td><a href=\"/daily/daily_20261223_1916.json\" target=\"_blank\" rel=\"noopener\">daily_20261223_1916</a></td></tr><tr><td>2026-12-22</td><td>MSTR</td><td>日涨跌&gt;4%(+6.09%)</td><td><a href=\"/daily/daily_20261223_1916.json\" target=\"_blank\" rel=\"noopener\">daily_20261223_1916</a></td></tr><tr><td>2026-12-22</td><td>MRVL</td><td>日涨跌&gt;4%(-7.64%)</td><td><a href=\"/daily/daily_20261223_1916.json\" target=\"_blank\" rel=\"noopener\">daily_20261223_1916</a></td></tr><tr><td>2026-12-22</td><td>COHR</td><td>日涨跌&gt;4%(-12.62%)</td><td><a href=\"/daily/daily_20261223_1916.json\" target=\"_blank\" rel=\"noopener\">daily_20261223_1916</a></td></tr><tr><td>2026-12-22</td><td>QUBT</td><td>日涨跌&gt;4%(-5.77%)</td><td><a href=\"/daily/daily_20261223_1916.json\" target=\"_blank\" rel=\"noopener\">daily_20261223_1916</a></td></tr></tbody></table>\n<h4>2026-12-23 · 归档异常回顾</h4>\n<table class=\"stock-table\"><thead><tr><th>实际美东交易日</th><th>代码</th><th>异常信号</th><th>归档出处</th></tr></thead><tbody><tr><td>2026-12-23</td><td>NVDA</td><td>日涨跌&gt;4%</td><td><a href=\"/daily/daily_20261224_1907.json\" target=\"_blank\" rel=\"noopener\">daily_20261224_1907</a></td></tr><tr><td>2026-12-23</td><td>CRWV</td><td>日涨跌&gt;4%</td><td><a href=\"/daily/daily_20261224_1907.json\" target=\"_blank\" rel=\"noopener\">daily_20261224_1907</a></td></tr><tr><td>2026-12-23</td><td>XPEV</td><td>日涨跌&gt;4%</td><td><a href=\"/daily/daily_20261224_1907.json\" target=\"_blank\" rel=\"noopener\">daily_20261224_1907</a></td></tr><tr><td>2026-12-23</td><td>COHR</td><td>日涨跌&gt;4%</td><td><a href=\"/daily/daily_20261224_1907.json\" target=\"_blank\" rel=\"noopener\">daily_20261224_1907</a></td></tr><tr><td>2026-12-23</td><td>BE</td><td>日涨跌&gt;4%</td><td><a href=\"/daily/daily_20261224_1907.json\" target=\"_blank\" rel=\"noopener\">daily_20261224_1907</a></td></tr></tbody></table>\n<h4>2026-12-24 · 归档异常回顾</h4>\n<table class=\"stock-table\"><thead><tr><th>实际美东交易日</th><th>代码</th><th>异常信号</th><th>归档出处</th></tr></thead><tbody><tr><td>2026-12-24</td><td>MSTR</td><td>日涨跌&gt;4%(+7.31%)</td><td><a href=\"/daily/daily_20261225_1920.json\" target=\"_blank\" rel=\"noopener\">daily_20261225_1920</a>, fetch_quotes_weekend_20261226</td></tr></tbody></table>\n<p>异常类型沿用原日报与统一抓取器的阈值判定（单日或盘前涨跌超 4%、量比超 2 等），不等同于多空评分。全部五日报恢复快照、原始新闻与信号全集保存在 meta，原日报文件未被改动。</p>\n<h3>📰 本周重要新闻 TOP 5</h3>\n<p>聚合五份日报全部逐股新闻，按来源 URL 或“股票＋正文”去重后留存 80 条；以下 5 条按对自选股与下周风险的相关性人工挑选，不是全网热度排名。均为本周归档媒体报道，未逐项独立证实，需区分媒体推断与正式公告。</p><ol>\n<li><strong>MU：三星、SK海力士豪掷 900 亿美元扩产，Needham 下调美光目标价</strong>（2026-12-21）<p>12-21 三则报道同时指向存储周期分歧：三星与 SK 海力士的大规模扩产可能改变中期供给格局，Needham 将目标价下调至 1100 美元，同时美光 5 亿美元注资环球晶圆落定。存储涨价叙事与资本开支扩张并行，下周应继续跟踪 HBM 合约价与扩产进度。上述均为归档媒体标题，未在本次周报重新独立核验。</p><p><a href=\"http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221190944b6273074&amp;s=b\" target=\"_blank\" rel=\"noopener\">归档新闻来源</a> · <a href=\"/daily/daily_20261221_1929.json\" target=\"_blank\" rel=\"noopener\">原始日报</a></p></li>\n<li><strong>CRWV：艾斯曼称 CoreWeave 或最终破产，详解 1 亿美元 CDS 做空</strong>（2026-12-21）<p>“大空头”艾斯曼在 12-21 公开发声称 CoreWeave 可能最终破产，并披露 1 亿美元 CDS 做空策略；同期报道提及负债率逼近 96%、订单与利息期限错配。该股本周仍录得 +2.77%，但 12-22 单日 -4.72%。价格反弹不等于融资与现金流风险解除，按铁律二、三对待。</p><p><a href=\"http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221184806a69a6a02&amp;s=b\" target=\"_blank\" rel=\"noopener\">归档新闻来源</a> · <a href=\"/daily/daily_20261221_1929.json\" target=\"_blank\" rel=\"noopener\">原始日报</a></p></li>\n<li><strong>NBIS：获以色列政府 7.78 亿美元 AI 算力大单，为期 6 年</strong>（2026-12-22）<p>12-22 报道 Nebius 拿下以色列政府 7.78 亿美元、为期 6 年的英伟达 GPU 算力合同，主权 AI 需求再获验证；但同日股价并未守住涨幅，全周 -10.36%。关注订单落地节奏、客户集中度与折旧压力，订单不等于当期利润。</p><p><a href=\"http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222213510b628ed4f&amp;s=b\" target=\"_blank\" rel=\"noopener\">归档新闻来源</a> · <a href=\"/daily/daily_20261223_1916.json\" target=\"_blank\" rel=\"noopener\">原始日报</a></p></li>\n<li><strong>MSTR：增持比特币，美财政部发布 GENIUS 法案州稳定币监管最终规则</strong>（2026-12-23）<p>12-23 报道 Strategy 继续增持 BTC，同时美财政部发布 GENIUS 法案州级稳定币监管最终规则，加密政策框架趋明；MSTR 全周 +11.41% 为本周冠军，12-24 单日 +7.31%。需注意其溢价与净资产联动，BTC 周内虽有反弹（12-25 快照 50,126 美元），但仍属高波动资产。</p><p><a href=\"http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223182432985b93c0&amp;s=b\" target=\"_blank\" rel=\"noopener\">归档新闻来源</a> · <a href=\"/daily/daily_20261223_1916.json\" target=\"_blank\" rel=\"noopener\">原始日报</a></p></li>\n<li><strong>MRVL：拟换股收购 Lumentum，FTC 延长反垄断审查</strong>（2026-12-23）<p>12-23 财中社报道迈威尔拟以换股方式收购朗美通（Lumentum），每股作价约 1129-1132 美元；FTC 延长反垄断审查。同期 12-22 芯片股普跌，MRVL 单日 -7.64%，全周 -8.33%。并购整合与监管时间表是后续核心变量。</p><p><a href=\"http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223155737a69d5924&amp;s=b\" target=\"_blank\" rel=\"noopener\">归档新闻来源</a> · <a href=\"/daily/daily_20261223_1916.json\" target=\"_blank\" rel=\"noopener\">原始日报</a></p></li>\n</ol>\n<h3>📅 下周关键事件预告</h3>\n<p>下周为 12-28（周一）至 2027-01-01（周五）。已用 westock-data 的 disclosure（旧 reserve）与 dividend（旧 exdiv）查询全部 17 只：下周没有自选股财报预约，也没有新的除息记录（生效日为下一交易日的分红）。不等于确定不存在刚公布或未被覆盖的事项。</p>\n<table class=\"stock-table\"><thead><tr><th>美东日期</th><th>标的</th><th>事件类型</th><th>说明</th></tr></thead><tbody><tr><td>2026-12-28</td><td>US MARKET</td><td>正常交易</td><td>周一恢复正常交易时段，美东 09:30-16:00。</td></tr><tr><td>2026-12-31</td><td>US OPTIONS</td><td>期权到期</td><td>2026 年最后一个交易日，周四正常全天交易；周度期权到期日从周五 2027-01-01 提前至周四 12-31（因元旦休市）。下一标准月度/季度到期为 2027-01-15。</td></tr><tr><td>2027-01-01</td><td>US MARKET</td><td>休市</td><td>元旦（周五）休市，美股与期权均关闭；加密市场 7x24 正常交易。</td></tr><tr><td>2027-01-07</td><td>TSM</td><td>派息</td><td>台积电派息每股 0.837498 美元；除息日 2026-12-10 已过，非新增除息。</td></tr><tr><td>2027-01-14</td><td>TSM</td><td>财报</td><td>台积电 FY2026Q4 业绩预告披露预约日（westock disclosure），非下周事件。</td></tr><tr><td>2027-01-28</td><td>NOK</td><td>财报</td><td>诺基亚 FY2026Q4 业绩预告披露预约日（westock disclosure），非下周事件。</td></tr></tbody></table>\n<p>跨年交易安排与期权到期依据官方日历：<a href=\"https://www.nyse.com/trade/hours-calendars\" target=\"_blank\" rel=\"noopener\">NYSE 交易日历</a> · <a href=\"https://www.cboe.com/about/hours/\" target=\"_blank\" rel=\"noopener\">Cboe 交易日历</a>。下周关注 TSM（1 月 14 日）与 NOK（1 月 28 日）的季度披露预约。</p>\n<h3>💡 下周操作策略建议</h3><ul><li>整体：17只自选股本周7涨10跌，等权收盘价格收益-1.92%，仅为自选池价格统计，不是账户收益，未计分红与交易成本。本周仅 4 个交易日（12-25 圣诞休市），节前缩量，排名波动参考性下降。延续总仓位不超过 60%、保留 40% 现金的既定约束；没有当前持仓与成本，不给可买金额、不代为交易。</li><li>MSTR 本周 +11.41% 居首，12-24 单日 +7.31%，属于低基数反弹而非趋势确认。它仍是 BTC 高弹性代理，若已有盈利仓，按铁律一设置移动止盈；不因一周反弹追高加仓。</li><li>MU 全周 -5.73%，已连续两日走弱并回到 760 美元；12-18 周五曾单日 -6.22%，触发过“连续冲高后回调 5% 开始止盈”的铁律一。本周没有新的单日异常，但对已有盈利仓仍应执行止盈纪律，等待 HBM 价格与扩产相关信息确认后再考虑重新加仓。</li><li>COHR 本周 -12.25% 垫底，中途 12-22 单日 -12.62%；MRVL -8.33% 且 FTC 延长并购审查；AMD -6.19% 紧随其后；NBIS 与 QUBT 均 -10.36%。AI 基建与光通信链条本周明显回撤，新云与量子小仓位标的按铁律二、三处理：买入逻辑未兑现即卖，小仓位同样止损，不得用更低价作为“摊薄”理由死扛。</li><li>下周跨年：12-31（周四）为全年最后一个交易日，因 2027-01-01 周五元旦休市，当周周度期权到期提前至 12-31；季度末日历效应与低流动性叠加，避免在薄盘追涨或加杠杆，期权持仓逐合约核对最后交易日与指派风险。</li></ul>\n<h3>🪙 本周 Web3 摘要</h3>\n<p>采用 12-18 与 12-25 已归档公开日报 API 快照。加密市场 7×24 交易，源 generated_at 未标时区且两端采样时刻不同，因此下列数字为<strong>周快照涨跌</strong>，不是严格同刻 7 天收益，也不用周一价格替代上周五基准，不混入周六实时价。</p>\n<table class=\"stock-table\"><thead><tr><th>指标</th><th>上周五 12-18</th><th>本周五 12-25</th><th>周快照变化</th></tr></thead><tbody><tr><td>BTC</td><td>$44,587.00</td><td>$50,126.00</td><td><span style=\"color:#dc2626\">+12.42%</span></td></tr><tr><td>ETH</td><td>$1,440.00</td><td>$1,607.00</td><td><span style=\"color:#dc2626\">+11.60%</span></td></tr><tr><td>恐贪指数</td><td>6</td><td>13</td><td>6 → 13</td></tr></tbody></table>\n<table class=\"stock-table\"><thead><tr><th>日期</th><th>BTC</th><th>ETH</th><th>恐贪</th><th>源生成时间（未标时区）</th></tr></thead><tbody><tr><td>2026-12-18</td><td>$44,587.00</td><td>$1,440.00</td><td>6</td><td>2026-12-18T11:19:49.467716</td></tr><tr><td>2026-12-21</td><td>$45,863.00</td><td>$1,515.00</td><td>8</td><td>2026-12-21T08:14:59.863125</td></tr><tr><td>2026-12-22</td><td>$45,524.00</td><td>$1,473.00</td><td>7</td><td>2026-12-22T09:04:38.678679</td></tr><tr><td>2026-12-23</td><td>$47,124.00</td><td>$1,518.00</td><td>9</td><td>2026-12-23T09:49:29.299029</td></tr><tr><td>2026-12-25</td><td>$50,126.00</td><td>$1,607.00</td><td>13</td><td>2026-12-25T11:16:41.584811</td></tr></tbody></table>\n<p>本周 BTC 周快照 <span style=\"color:#dc2626\">+12.42%</span> 至 $50,126，ETH <span style=\"color:#dc2626\">+11.60%</span> 至 $1,607，恐贪指数由 6 回升至 13，但仍在极度恐慌区间。归档摘要主线集中在监管框架成型（SEC/CFTC 新委员、财政部稳定币最终规则）、DeFi 与跨链桥安全事件、后量子密码迁移以及机构 ETF 资金反复。以上为 API 转述的报道线索，不是本次独立核实的事实；未获取有效 KOL 推文样本，不输出中英文共识。不将链上内部迁移、成交量或股价波动当作加密资金净流入，也不因恐贪低企加杠杆。</p>\n<h3>📝 逐股周复盘</h3>\n<h4>1. MSTR · Strategy</h4><ul>\n<li>上周五 12-18 收盘 $59.15 → 本周最后交易日 12-24 收盘 $65.90，周收益 <span style=\"color:#dc2626\">+11.41%</span>；周一开盘 $58.53，开盘至收盘 <span style=\"color:#dc2626\">+12.59%</span>。</li>\n<li>12-24 单日涨跌 <span style=\"color:#dc2626\">+7.31%</span>；12-24 盘后 $63.14 / <span style=\"color:#dc2626\">+2.82%</span>；RSI6 61.2。五日报合计留存信号 2 条，本周实际交易日（含周五补充）2 条。</li>\n<li>最新归档新闻与风险提示：美股盘后加密概念股普跌，微策略跌 1.9%，Circle 跌 1.1%；加密货币概念股普涨 Strategy升近4% 美财政部发布GENIUS法案州稳定币监管最终规则（标题不等于已验证的涨跌因果）。 原日报未附可核实外链</li>\n<li><strong>操作重点：</strong>本周冠军，但属高波动 BTC 代理；已有盈利仓按铁律一设移动止盈，不追高，旧逻辑改变按铁律二退出。</li>\n</ul>\n<h4>2. CRCL · Circle互联网集团</h4><ul>\n<li>上周五 12-18 收盘 $45.58 → 本周最后交易日 12-24 收盘 $47.91，周收益 <span style=\"color:#dc2626\">+5.11%</span>；周一开盘 $45.78，开盘至收盘 <span style=\"color:#dc2626\">+4.65%</span>。</li>\n<li>12-24 单日涨跌 <span style=\"color:#dc2626\">+2.33%</span>；12-24 盘后 $47.94 / <span style=\"color:#16a34a\">-0.95%</span>；RSI6 65.5。五日报合计留存信号 0 条，本周实际交易日（含周五补充）0 条。</li>\n<li>最新归档新闻与风险提示：今日无相关新闻（标题不等于已验证的涨跌因果）。 原日报未附可核实外链</li>\n<li>不因排名自动加仓或减仓；本周报未重新完成全部右侧与基本面买入条件，维持条件式观察。连续冲高后回调 5% 对已有盈利仓止盈，旧逻辑失败及时卖出。</li>\n</ul>\n<h4>3. GOOG · 谷歌-C</h4><ul>\n<li>上周五 12-18 收盘 $278.61 → 本周最后交易日 12-24 收盘 $289.20，周收益 <span style=\"color:#dc2626\">+3.80%</span>；周一开盘 $290.15，开盘至收盘 <span style=\"color:#16a34a\">-0.33%</span>。</li>\n<li>12-24 单日涨跌 <span style=\"color:#dc2626\">+1.30%</span>；12-24 盘后 $287.89 / <span style=\"color:#dc2626\">+0.84%</span>；RSI6 72.9。五日报合计留存信号 1 条，本周实际交易日（含周五补充）0 条。</li>\n<li>最新归档新闻与风险提示：谷歌开始打出Agent组合拳：Alphabet正在迎来AI商业化的关键转折；沃尔玛计划2027年初完成Apple Pay线上支付推广（标题不等于已验证的涨跌因果）。 原日报未附可核实外链</li>\n<li>不因排名自动加仓或减仓；本周报未重新完成全部右侧与基本面买入条件，维持条件式观察。连续冲高后回调 5% 对已有盈利仓止盈，旧逻辑失败及时卖出。</li>\n</ul>\n<h4>4. XPEV · 小鹏集团</h4><ul>\n<li>上周五 12-18 收盘 $9.35 → 本周最后交易日 12-24 收盘 $9.63，周收益 <span style=\"color:#dc2626\">+2.99%</span>；周一开盘 $10.08，开盘至收盘 <span style=\"color:#16a34a\">-4.46%</span>。</li>\n<li>12-24 单日涨跌 <span style=\"color:#dc2626\">+1.69%</span>；12-24 盘后 $9.65 / <span style=\"color:#16a34a\">-0.21%</span>；RSI6 60.5。五日报合计留存信号 4 条，本周实际交易日（含周五补充）3 条。</li>\n<li>最新归档新闻与风险提示：智驾三雄争霸：谁将定义下一代自动驾驶？；21独家｜冲刺量产，小鹏机器人人才集结，明年研发团队破千人（标题不等于已验证的涨跌因果）。 原日报未附可核实外链</li>\n<li>不因排名自动加仓或减仓；本周报未重新完成全部右侧与基本面买入条件，维持条件式观察。连续冲高后回调 5% 对已有盈利仓止盈，旧逻辑失败及时卖出。</li>\n</ul>\n<h4>5. CRWV · CoreWeave</h4><ul>\n<li>上周五 12-18 收盘 $55.51 → 本周最后交易日 12-24 收盘 $57.05，周收益 <span style=\"color:#dc2626\">+2.77%</span>；周一开盘 $57.30，开盘至收盘 <span style=\"color:#16a34a\">-0.44%</span>。</li>\n<li>12-24 单日涨跌 <span style=\"color:#dc2626\">+2.35%</span>；12-24 盘后 $55.24 / <span style=\"color:#16a34a\">-0.90%</span>；RSI6 70.6。五日报合计留存信号 4 条，本周实际交易日（含周五补充）3 条。</li>\n<li>最新归档新闻与风险提示：科技投资大佬出手！重新买入英伟达、CoreWeave；订单是未来的，利息是现在的——CoreWeave的错配难题（标题不等于已验证的涨跌因果）。 原日报未附可核实外链</li>\n<li><strong>操作重点：</strong>先复核订单、融资与现金流匹配度，再决定是否加仓；周涨幅或低价不构成买入依据。小仓位必须止损（铁律三），买入逻辑未兑现即退出（铁律二）。</li>\n</ul>\n<h4>6. NVDA · 英伟达</h4><ul>\n<li>上周五 12-18 收盘 $141.22 → 本周最后交易日 12-24 收盘 $141.83，周收益 <span style=\"color:#dc2626\">+0.43%</span>；周一开盘 $145.02，开盘至收盘 <span style=\"color:#16a34a\">-2.20%</span>。</li>\n<li>12-24 单日涨跌 <span style=\"color:#dc2626\">+0.72%</span>；12-24 盘后 $140.65 / <span style=\"color:#16a34a\">-0.12%</span>；RSI6 60.4。五日报合计留存信号 3 条，本周实际交易日（含周五补充）3 条。</li>\n<li>最新归档新闻与风险提示：大成研究；英伟达或于明年1月CES发布RTX 60系列 旗舰6090/6080最快2月上市（标题不等于已验证的涨跌因果）。 原日报未附可核实外链</li>\n<li>不因排名自动加仓或减仓；本周报未重新完成全部右侧与基本面买入条件，维持条件式观察。连续冲高后回调 5% 对已有盈利仓止盈，旧逻辑失败及时卖出。</li>\n</ul>\n<h4>7. TSLA · 特斯拉</h4><ul>\n<li>上周五 12-18 收盘 $393.33 → 本周最后交易日 12-24 收盘 $393.52，周收益 <span style=\"color:#dc2626\">+0.05%</span>；周一开盘 $401.61，开盘至收盘 <span style=\"color:#16a34a\">-2.01%</span>。</li>\n<li>12-24 单日涨跌 <span style=\"color:#16a34a\">-0.13%</span>；12-24 盘后 $397.77 / <span style=\"color:#dc2626\">+0.95%</span>；RSI6 66.8。五日报合计留存信号 1 条，本周实际交易日（含周五补充）0 条。</li>\n<li>最新归档新闻与风险提示：马斯克又出手！收购百年机床厂，为了Optimus量产？；专访｜全球首位Cybercab私人车主：下单决定只用了5分钟，希望2027年可以接入Robotaxi网络，让它帮我赚钱（标题不等于已验证的涨跌因果）。 原日报未附可核实外链</li>\n<li>不因排名自动加仓或减仓；本周报未重新完成全部右侧与基本面买入条件，维持条件式观察。连续冲高后回调 5% 对已有盈利仓止盈，旧逻辑失败及时卖出。</li>\n</ul>\n<h4>8. BE · Bloom Energy</h4><ul>\n<li>上周五 12-18 收盘 $212.87 → 本周最后交易日 12-24 收盘 $212.42，周收益 <span style=\"color:#16a34a\">-0.21%</span>；周一开盘 $217.20，开盘至收盘 <span style=\"color:#16a34a\">-2.20%</span>。</li>\n<li>12-24 单日涨跌 <span style=\"color:#16a34a\">-2.34%</span>；12-24 盘后 $216.31 / <span style=\"color:#16a34a\">-0.32%</span>；RSI6 61.6。五日报合计留存信号 2 条，本周实际交易日（含周五补充）2 条。</li>\n<li>最新归档新闻与风险提示：瑞穗预计2027年开局延续震荡 首选Bloom Energy并看好博通；Bloom Energy盘中异动 大幅上涨5.01%（标题不等于已验证的涨跌因果）。 原日报未附可核实外链</li>\n<li>不因排名自动加仓或减仓；本周报未重新完成全部右侧与基本面买入条件，维持条件式观察。连续冲高后回调 5% 对已有盈利仓止盈，旧逻辑失败及时卖出。</li>\n</ul>\n<h4>9. NOK · 诺基亚</h4><ul>\n<li>上周五 12-18 收盘 $8.35 → 本周最后交易日 12-24 收盘 $8.28，周收益 <span style=\"color:#16a34a\">-0.84%</span>；周一开盘 $8.42，开盘至收盘 <span style=\"color:#16a34a\">-1.66%</span>。</li>\n<li>12-24 单日涨跌 <span style=\"color:#16a34a\">-0.12%</span>；12-24 盘后 $8.26 / <span style=\"color:#16a34a\">-0.42%</span>；RSI6 63.9。五日报合计留存信号 0 条，本周实际交易日（含周五补充）0 条。</li>\n<li>最新归档新闻与风险提示：诺基亚通信42万元中标上海信网公司EVPN网络维护服务；明年扩内需的重点方向有哪些（标题不等于已验证的涨跌因果）。 原日报未附可核实外链</li>\n<li>不因排名自动加仓或减仓；本周报未重新完成全部右侧与基本面买入条件，维持条件式观察。连续冲高后回调 5% 对已有盈利仓止盈，旧逻辑失败及时卖出。</li>\n</ul>\n<h4>10. TSM · 台积电</h4><ul>\n<li>上周五 12-18 收盘 $355.06 → 本周最后交易日 12-24 收盘 $348.11，周收益 <span style=\"color:#16a34a\">-1.96%</span>；周一开盘 $361.11，开盘至收盘 <span style=\"color:#16a34a\">-3.60%</span>。</li>\n<li>12-24 单日涨跌 <span style=\"color:#16a34a\">-0.50%</span>；12-24 盘后 $350.61 / <span style=\"color:#dc2626\">+0.22%</span>；RSI6 51.9。五日报合计留存信号 0 条，本周实际交易日（含周五补充）0 条。</li>\n<li>最新归档新闻与风险提示：英伟达RTX 60系新显卡爆料密集涌现！两周后会有惊喜吗？；芯片大事件汇总（12月25日）（标题不等于已验证的涨跌因果）。 原日报未附可核实外链</li>\n<li>不因排名自动加仓或减仓；本周报未重新完成全部右侧与基本面买入条件，维持条件式观察。连续冲高后回调 5% 对已有盈利仓止盈，旧逻辑失败及时卖出。</li>\n</ul>\n<h4>11. INTC · 英特尔</h4><ul>\n<li>上周五 12-18 收盘 $58.80 → 本周最后交易日 12-24 收盘 $57.07，周收益 <span style=\"color:#16a34a\">-2.94%</span>；周一开盘 $58.18，开盘至收盘 <span style=\"color:#16a34a\">-1.91%</span>。</li>\n<li>12-24 单日涨跌 <span style=\"color:#16a34a\">-1.60%</span>；12-24 盘后 $57.24 / <span style=\"color:#16a34a\">-1.31%</span>；RSI6 50.9。五日报合计留存信号 0 条，本周实际交易日（含周五补充）0 条。</li>\n<li>最新归档新闻与风险提示：英特尔220亿美元中国AI芯片意向单，本质是一张零成本看涨期权；背面供电怎么做？台积电 A16、Intel 18A-P 与三星 SF2P 的三种选择（标题不等于已验证的涨跌因果）。 原日报未附可核实外链</li>\n<li>不因排名自动加仓或减仓；本周报未重新完成全部右侧与基本面买入条件，维持条件式观察。连续冲高后回调 5% 对已有盈利仓止盈，旧逻辑失败及时卖出。</li>\n</ul>\n<h4>12. MU · 美光科技</h4><ul>\n<li>上周五 12-18 收盘 $806.37 → 本周最后交易日 12-24 收盘 $760.19，周收益 <span style=\"color:#16a34a\">-5.73%</span>；周一开盘 $803.49，开盘至收盘 <span style=\"color:#16a34a\">-5.39%</span>。</li>\n<li>12-24 单日涨跌 <span style=\"color:#16a34a\">-1.41%</span>；12-24 盘后 $767.53 / <span style=\"color:#16a34a\">-0.45%</span>；RSI6 46.5。五日报合计留存信号 1 条，本周实际交易日（含周五补充）0 条。</li>\n<li>最新归档新闻与风险提示：2026年涨完2027年接着涨, “手机等等党”输麻了；DDR5现货跌破合约价！（标题不等于已验证的涨跌因果）。 原日报未附可核实外链</li>\n<li><strong>操作重点：</strong>12-18 已触发连续冲高后回调 5% 止盈纪律，本周延续回撤；按铁律一对已有盈利仓执行止盈，不因存储涨价叙事死扛。</li>\n</ul>\n<h4>13. AMD · 超威半导体</h4><ul>\n<li>上周五 12-18 收盘 $512.84 → 本周最后交易日 12-24 收盘 $481.10，周收益 <span style=\"color:#16a34a\">-6.19%</span>；周一开盘 $506.34，开盘至收盘 <span style=\"color:#16a34a\">-4.98%</span>。</li>\n<li>12-24 单日涨跌 <span style=\"color:#16a34a\">-1.34%</span>；12-24 盘后 $482.53 / <span style=\"color:#16a34a\">-1.04%</span>；RSI6 55.0。五日报合计留存信号 2 条，本周实际交易日（含周五补充）2 条。</li>\n<li>最新归档新闻与风险提示：特朗普称将签署芯片管制法案 虽持保留态度但“不会否决” 芯片股指跌幅扩大；微软将于2027年1月升级Win11本地AI模型至Aion 1.0（标题不等于已验证的涨跌因果）。 原日报未附可核实外链</li>\n<li><strong>操作重点：</strong>本周显著回撤，AI 基建与光通信链波动放大；已有盈利仓按铁律一止盈，未持仓不急于左侧接刀。</li>\n</ul>\n<h4>14. MRVL · 迈威尔科技</h4><ul>\n<li>上周五 12-18 收盘 $175.20 → 本周最后交易日 12-24 收盘 $160.61，周收益 <span style=\"color:#16a34a\">-8.33%</span>；周一开盘 $174.64，开盘至收盘 <span style=\"color:#16a34a\">-8.03%</span>。</li>\n<li>12-24 单日涨跌 <span style=\"color:#16a34a\">-2.41%</span>；12-24 盘后 $162.22 / <span style=\"color:#16a34a\">-1.43%</span>；RSI6 48.5。五日报合计留存信号 2 条，本周实际交易日（含周五补充）2 条。</li>\n<li>最新归档新闻与风险提示：2026 海外光通信盘点：争抢磷化铟激光器产能的一年；迈威尔科技盘中异动 股价大跌3.00%（标题不等于已验证的涨跌因果）。 原日报未附可核实外链</li>\n<li><strong>操作重点：</strong>本周显著回撤，AI 基建与光通信链波动放大；已有盈利仓按铁律一止盈，未持仓不急于左侧接刀。</li>\n</ul>\n<h4>15. QUBT · Quantum Computing Inc.</h4><ul>\n<li>上周五 12-18 收盘 $6.18 → 本周最后交易日 12-24 收盘 $5.54，周收益 <span style=\"color:#16a34a\">-10.36%</span>；周一开盘 $6.22，开盘至收盘 <span style=\"color:#16a34a\">-10.93%</span>。</li>\n<li>12-24 单日涨跌 <span style=\"color:#dc2626\">+0.64%</span>；12-24 盘后 $5.48 / <span style=\"color:#16a34a\">-0.53%</span>；RSI6 47.4。五日报合计留存信号 3 条，本周实际交易日（含周五补充）1 条。</li>\n<li>最新归档新闻与风险提示：Quantum Computing Inc.盘中异动 早盘股价大跌5.02%报5.77美元（标题不等于已验证的涨跌因果）。 原日报未附可核实外链</li>\n<li><strong>操作重点：</strong>先复核订单、融资与现金流匹配度，再决定是否加仓；周涨幅或低价不构成买入依据。小仓位必须止损（铁律三），买入逻辑未兑现即退出（铁律二）。</li>\n</ul>\n<h4>16. NBIS · Nebius集团</h4><ul>\n<li>上周五 12-18 收盘 $106.17 → 本周最后交易日 12-24 收盘 $95.17，周收益 <span style=\"color:#16a34a\">-10.36%</span>；周一开盘 $106.33，开盘至收盘 <span style=\"color:#16a34a\">-10.50%</span>。</li>\n<li>12-24 单日涨跌 <span style=\"color:#16a34a\">-0.15%</span>；12-24 盘后 $95.03 / <span style=\"color:#16a34a\">-0.29%</span>；RSI6 48.4。五日报合计留存信号 2 条，本周实际交易日（含周五补充）2 条。</li>\n<li>最新归档新闻与风险提示：Nebius获以色列政府7.78亿美元AI算力大单：6年租用英伟达GPU，拓宽主权AI市场（标题不等于已验证的涨跌因果）。 原日报未附可核实外链</li>\n<li><strong>操作重点：</strong>先复核订单、融资与现金流匹配度，再决定是否加仓；周涨幅或低价不构成买入依据。小仓位必须止损（铁律三），买入逻辑未兑现即退出（铁律二）。</li>\n</ul>\n<h4>17. COHR · Coherent Corp.</h4><ul>\n<li>上周五 12-18 收盘 $293.34 → 本周最后交易日 12-24 收盘 $257.40，周收益 <span style=\"color:#16a34a\">-12.25%</span>；周一开盘 $293.17，开盘至收盘 <span style=\"color:#16a34a\">-12.20%</span>。</li>\n<li>12-24 单日涨跌 <span style=\"color:#16a34a\">-1.65%</span>；12-24 盘后 $255.31 / <span style=\"color:#16a34a\">-0.62%</span>；RSI6 47.3。五日报合计留存信号 3 条，本周实际交易日（含周五补充）3 条。</li>\n<li>最新归档新闻与风险提示：Coherent：NPO不是过渡 是持久架构（标题不等于已验证的涨跌因果）。 原日报未附可核实外链</li>\n<li><strong>操作重点：</strong>本周显著回撤，AI 基建与光通信链波动放大；已有盈利仓按铁律一止盈，未持仓不急于左侧接刀。</li>\n</ul>\n<p>数据质量：五份日报均缺 meta.stocks，已从原 HTML 恢复全部 85 组 close_price / pct_1d 并逐项对照历史 K 线；各报告“最近收盘”实为上一交易日（12-21→12-18、12-22→12-21、12-23→12-22、12-24→12-23、12-25→12-24），12-25 因圣诞休市<|place_holder_mm_span_0442|>后备的 12-24 数据。QUBT 涨跌幅存在 ≤0.10 个百分点的舍入差异，已在数据校验中标注容差。上周五基准 12-18 同时与上期周报及历史行情核对。全部数据为个人投资备忘，不构成收益承诺。</p></div>",
+  "web3_body_html": "<div class=\"web3-report\"><h3>🪙 本周 Web3 周总结</h3><p>12-18 至 12-25 归档公开日报 API 快照，两端采样时刻不同，非严格同刻 7 天收益。</p><table class=\"stock-table\"><thead><tr><th>指标</th><th>上周五 12-18</th><th>本周五 12-25</th><th>周快照变化</th></tr></thead><tbody><tr><td>BTC</td><td>$44,587.00</td><td>$50,126.00</td><td><span style=\"color:#dc2626\">+12.42%</span></td></tr><tr><td>ETH</td><td>$1,440.00</td><td>$1,607.00</td><td><span style=\"color:#dc2626\">+11.60%</span></td></tr><tr><td>恐贪指数</td><td>6</td><td>13</td><td>6 → 13</td></tr></tbody></table><p>恐贪由 6 回升至 13，仍处极度恐慌；主线为监管框架推进、DeFi 安全事件与后量子安全叙事；无有效 KOL 共识样本，不因低恐贪抄底或加杠杆。</p></div>",
+  "tickers": [
+    "MSTR",
+    "CRCL",
+    "GOOG",
+    "XPEV",
+    "CRWV",
+    "NVDA",
+    "TSLA",
+    "BE",
+    "NOK",
+    "TSM",
+    "INTC",
+    "MU",
+    "AMD",
+    "MRVL",
+    "QUBT",
+    "NBIS",
+    "COHR"
+  ],
+  "summary": "12-21~12-25（4个交易日，12-25圣诞休市），17只7涨10跌，等权-1.92%；冠军MSTR +11.41%，末位COHR -12.25%。本周异常信号23条（五日报去重30条，另含上周五12-18回填7条）。下周无自选股财报预约；12-31为全年最后交易日且周度期权到期因元旦提前，2027-01-01休市。BTC周快照+12.42%，ETH+11.60%，恐贪6→13。",
+  "meta": {
+    "week_start": "2026-12-21",
+    "week_end": "2026-12-24",
+    "week_last_trading_day": "2026-12-24",
+    "week_holiday_note": "2026-12-25（周五）为圣诞节，美股休市；本周实际交易日为 12-21~12-24 共 4 个交易日",
+    "baseline_date": "2026-12-18",
+    "source_reports": [
+      "daily_20261221_1929",
+      "daily_20261222_1917",
+      "daily_20261223_1916",
+      "daily_20261224_1907",
+      "daily_20261225_1920"
+    ],
+    "source_hashes": {
+      "daily/daily_20261221_1929.json": "a6cce72bc89f2471303959c5f0b95c93c710b1f003bcbdf03b42905c727bc017",
+      "daily/daily_20261222_1917.json": "4e4e982ca2f29e692eb84e30ca335a6513a591544452ff810933acd43977a7df",
+      "daily/daily_20261223_1916.json": "a2893f2bd2a3f827960209761802623d66c379111c2edbd54ace54c495a77f04",
+      "daily/daily_20261224_1907.json": "4168a4694c81fa464bdf1f15f66adcfb14f191c34769577a798190fbc11482ef",
+      "daily/daily_20261225_1920.json": "82143dee3746f189335fda1e7c1f8823b22085f169cec62730448783ae8eb016"
+    },
+    "daily_snapshots": [
+      {
+        "slug": "daily_20261221_1929",
+        "date": "2026-12-21",
+        "regular_date_et": "2026-12-18",
+        "source_type": "recovered_from_archived_html",
+        "meta_stocks_originally_present": false,
+        "stocks": [
+          {
+            "symbol": "MU",
+            "name": "美光科技",
+            "close_price": 806.37,
+            "pct_1d": -6.22,
+            "extended_price": 813.66,
+            "extended_pct": 0.9,
+            "rsi6": 59.8,
+            "abnormal_signals": [
+              "日涨跌>4%(-6.22%)"
+            ],
+            "trading_date_et": "2026-12-18",
+            "extended_date_et": "2026-12-21"
+          },
+          {
+            "symbol": "AMD",
+            "name": "超威半导体",
+            "close_price": 512.84,
+            "pct_1d": 1.12,
+            "extended_price": 514.5,
+            "extended_pct": 0.32,
+            "rsi6": 73.9,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-18",
+            "extended_date_et": "2026-12-21"
+          },
+          {
+            "symbol": "INTC",
+            "name": "英特尔",
+            "close_price": 58.8,
+            "pct_1d": 0.36,
+            "extended_price": 59.03,
+            "extended_pct": 0.39,
+            "rsi6": 61.7,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-18",
+            "extended_date_et": "2026-12-21"
+          },
+          {
+            "symbol": "GOOG",
+            "name": "谷歌-C",
+            "close_price": 278.61,
+            "pct_1d": 1.21,
+            "extended_price": 289.43,
+            "extended_pct": 3.88,
+            "rsi6": 61.1,
+            "abnormal_signals": [
+              "量比>2(2.15)"
+            ],
+            "trading_date_et": "2026-12-18",
+            "extended_date_et": "2026-12-21"
+          },
+          {
+            "symbol": "NVDA",
+            "name": "英伟达",
+            "close_price": 141.22,
+            "pct_1d": 2.5,
+            "extended_price": 144.97,
+            "extended_pct": 2.65,
+            "rsi6": 62.4,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-18",
+            "extended_date_et": "2026-12-21"
+          },
+          {
+            "symbol": "NBIS",
+            "name": "Nebius集团",
+            "close_price": 106.17,
+            "pct_1d": 3.74,
+            "extended_price": 107.98,
+            "extended_pct": 1.7,
+            "rsi6": 66.4,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-18",
+            "extended_date_et": "2026-12-21"
+          },
+          {
+            "symbol": "CRWV",
+            "name": "CoreWeave",
+            "close_price": 55.51,
+            "pct_1d": 7.56,
+            "extended_price": 57.35,
+            "extended_pct": 3.31,
+            "rsi6": 73.7,
+            "abnormal_signals": [
+              "日涨跌>4%(+7.56%)"
+            ],
+            "trading_date_et": "2026-12-18",
+            "extended_date_et": "2026-12-21"
+          },
+          {
+            "symbol": "CRCL",
+            "name": "Circle互联网集团",
+            "close_price": 45.58,
+            "pct_1d": 1.6,
+            "extended_price": 45.65,
+            "extended_pct": 0.16,
+            "rsi6": 52.8,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-18",
+            "extended_date_et": "2026-12-21"
+          },
+          {
+            "symbol": "MSTR",
+            "name": "Strategy",
+            "close_price": 59.15,
+            "pct_1d": 0.6,
+            "extended_price": 58.81,
+            "extended_pct": -0.57,
+            "rsi6": 37.9,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-18",
+            "extended_date_et": "2026-12-21"
+          },
+          {
+            "symbol": "TSLA",
+            "name": "特斯拉",
+            "close_price": 393.33,
+            "pct_1d": 4.6,
+            "extended_price": 401.5,
+            "extended_pct": 2.08,
+            "rsi6": 68.0,
+            "abnormal_signals": [
+              "日涨跌>4%(+4.60%)"
+            ],
+            "trading_date_et": "2026-12-18",
+            "extended_date_et": "2026-12-21"
+          },
+          {
+            "symbol": "XPEV",
+            "name": "小鹏集团",
+            "close_price": 9.35,
+            "pct_1d": 6.01,
+            "extended_price": 10.11,
+            "extended_pct": 8.14,
+            "rsi6": 67.5,
+            "abnormal_signals": [
+              "日涨跌>4%(+6.01%)",
+              "盘前>4%(+8.14%)"
+            ],
+            "trading_date_et": "2026-12-18",
+            "extended_date_et": "2026-12-21"
+          },
+          {
+            "symbol": "MRVL",
+            "name": "迈威尔科技",
+            "close_price": 175.2,
+            "pct_1d": -0.84,
+            "extended_price": 176.2,
+            "extended_pct": 0.57,
+            "rsi6": 75.7,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-18",
+            "extended_date_et": "2026-12-21"
+          },
+          {
+            "symbol": "NOK",
+            "name": "诺基亚",
+            "close_price": 8.35,
+            "pct_1d": 2.45,
+            "extended_price": 8.49,
+            "extended_pct": 1.68,
+            "rsi6": 72.8,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-18",
+            "extended_date_et": "2026-12-21"
+          },
+          {
+            "symbol": "COHR",
+            "name": "Coherent Corp.",
+            "close_price": 293.34,
+            "pct_1d": 2.08,
+            "extended_price": 296.02,
+            "extended_pct": 0.91,
+            "rsi6": 80.2,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-18",
+            "extended_date_et": "2026-12-21"
+          },
+          {
+            "symbol": "QUBT",
+            "name": "Quantum Computing Inc.",
+            "close_price": 6.18,
+            "pct_1d": 9.77,
+            "extended_price": 6.31,
+            "extended_pct": 2.1,
+            "rsi6": 70.5,
+            "abnormal_signals": [
+              "日涨跌>4%(+9.77%)",
+              "量比>2(2.25)"
+            ],
+            "trading_date_et": "2026-12-18",
+            "extended_date_et": "2026-12-21"
+          },
+          {
+            "symbol": "BE",
+            "name": "Bloom Energy",
+            "close_price": 212.87,
+            "pct_1d": 0.31,
+            "extended_price": 217.82,
+            "extended_pct": 2.33,
+            "rsi6": 69.8,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-18",
+            "extended_date_et": "2026-12-21"
+          },
+          {
+            "symbol": "TSM",
+            "name": "台积电",
+            "close_price": 355.06,
+            "pct_1d": -0.56,
+            "extended_price": 362.65,
+            "extended_pct": 2.14,
+            "rsi6": 61.0,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-18",
+            "extended_date_et": "2026-12-21"
+          }
+        ]
+      },
+      {
+        "slug": "daily_20261222_1917",
+        "date": "2026-12-22",
+        "regular_date_et": "2026-12-21",
+        "source_type": "recovered_from_archived_html",
+        "meta_stocks_originally_present": false,
+        "stocks": [
+          {
+            "symbol": "MU",
+            "name": "美光科技",
+            "close_price": 800.0,
+            "pct_1d": -0.79,
+            "extended_price": 770.0,
+            "extended_pct": -3.75,
+            "rsi6": 58.1,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-21",
+            "extended_date_et": "2026-12-22"
+          },
+          {
+            "symbol": "AMD",
+            "name": "超威半导体",
+            "close_price": 504.94,
+            "pct_1d": -1.54,
+            "extended_price": 480.12,
+            "extended_pct": -4.91,
+            "rsi6": 69.2,
+            "abnormal_signals": [
+              "盘前>4%(-4.91%)"
+            ],
+            "trading_date_et": "2026-12-21",
+            "extended_date_et": "2026-12-22"
+          },
+          {
+            "symbol": "INTC",
+            "name": "英特尔",
+            "close_price": 59.2,
+            "pct_1d": 0.68,
+            "extended_price": 57.44,
+            "extended_pct": -2.97,
+            "rsi6": 63.0,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-21",
+            "extended_date_et": "2026-12-22"
+          },
+          {
+            "symbol": "GOOG",
+            "name": "谷歌-C",
+            "close_price": 285.87,
+            "pct_1d": 2.61,
+            "extended_price": 284.54,
+            "extended_pct": -0.47,
+            "rsi6": 69.3,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-21",
+            "extended_date_et": "2026-12-22"
+          },
+          {
+            "symbol": "NVDA",
+            "name": "英伟达",
+            "close_price": 141.44,
+            "pct_1d": 0.16,
+            "extended_price": 134.58,
+            "extended_pct": -4.85,
+            "rsi6": 62.7,
+            "abnormal_signals": [
+              "盘前>4%(-4.85%)"
+            ],
+            "trading_date_et": "2026-12-21",
+            "extended_date_et": "2026-12-22"
+          },
+          {
+            "symbol": "NBIS",
+            "name": "Nebius集团",
+            "close_price": 99.37,
+            "pct_1d": -6.4,
+            "extended_price": 96.19,
+            "extended_pct": -3.2,
+            "rsi6": 54.1,
+            "abnormal_signals": [
+              "日涨跌>4%(-6.40%)"
+            ],
+            "trading_date_et": "2026-12-21",
+            "extended_date_et": "2026-12-22"
+          },
+          {
+            "symbol": "CRWV",
+            "name": "CoreWeave",
+            "close_price": 54.86,
+            "pct_1d": -1.17,
+            "extended_price": 52.53,
+            "extended_pct": -4.25,
+            "rsi6": 71.0,
+            "abnormal_signals": [
+              "盘前>4%(-4.25%)"
+            ],
+            "trading_date_et": "2026-12-21",
+            "extended_date_et": "2026-12-22"
+          },
+          {
+            "symbol": "CRCL",
+            "name": "Circle互联网集团",
+            "close_price": 46.18,
+            "pct_1d": 1.32,
+            "extended_price": 46.53,
+            "extended_pct": 0.75,
+            "rsi6": 55.8,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-21",
+            "extended_date_et": "2026-12-22"
+          },
+          {
+            "symbol": "MSTR",
+            "name": "Strategy",
+            "close_price": 57.98,
+            "pct_1d": -1.98,
+            "extended_price": 59.1,
+            "extended_pct": 1.93,
+            "rsi6": 35.4,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-21",
+            "extended_date_et": "2026-12-22"
+          },
+          {
+            "symbol": "TSLA",
+            "name": "特斯拉",
+            "close_price": 391.54,
+            "pct_1d": -0.46,
+            "extended_price": 387.56,
+            "extended_pct": -1.02,
+            "rsi6": 65.7,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-21",
+            "extended_date_et": "2026-12-22"
+          },
+          {
+            "symbol": "XPEV",
+            "name": "小鹏集团",
+            "close_price": 10.08,
+            "pct_1d": 7.81,
+            "extended_price": 9.88,
+            "extended_pct": -1.98,
+            "rsi6": 77.8,
+            "abnormal_signals": [
+              "日涨跌>4%(+7.81%)"
+            ],
+            "trading_date_et": "2026-12-21",
+            "extended_date_et": "2026-12-22"
+          },
+          {
+            "symbol": "MRVL",
+            "name": "迈威尔科技",
+            "close_price": 174.9,
+            "pct_1d": -0.17,
+            "extended_price": 164.3,
+            "extended_pct": -6.06,
+            "rsi6": 75.0,
+            "abnormal_signals": [
+              "盘前>4%(-6.06%)"
+            ],
+            "trading_date_et": "2026-12-21",
+            "extended_date_et": "2026-12-22"
+          },
+          {
+            "symbol": "NOK",
+            "name": "诺基亚",
+            "close_price": 8.37,
+            "pct_1d": 0.24,
+            "extended_price": 8.14,
+            "extended_pct": -2.75,
+            "rsi6": 73.3,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-21",
+            "extended_date_et": "2026-12-22"
+          },
+          {
+            "symbol": "COHR",
+            "name": "Coherent Corp.",
+            "close_price": 284.54,
+            "pct_1d": -3.0,
+            "extended_price": 265.47,
+            "extended_pct": -6.7,
+            "rsi6": 69.2,
+            "abnormal_signals": [
+              "盘前>4%(-6.70%)"
+            ],
+            "trading_date_et": "2026-12-21",
+            "extended_date_et": "2026-12-22"
+          },
+          {
+            "symbol": "QUBT",
+            "name": "Quantum Computing Inc.",
+            "close_price": 6.07,
+            "pct_1d": -1.78,
+            "extended_price": 5.87,
+            "extended_pct": -3.29,
+            "rsi6": 66.0,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-21",
+            "extended_date_et": "2026-12-22"
+          },
+          {
+            "symbol": "BE",
+            "name": "Bloom Energy",
+            "close_price": 210.72,
+            "pct_1d": -1.01,
+            "extended_price": 199.75,
+            "extended_pct": -5.21,
+            "rsi6": 66.6,
+            "abnormal_signals": [
+              "盘前>4%(-5.21%)"
+            ],
+            "trading_date_et": "2026-12-21",
+            "extended_date_et": "2026-12-22"
+          },
+          {
+            "symbol": "TSM",
+            "name": "台积电",
+            "close_price": 358.04,
+            "pct_1d": 0.84,
+            "extended_price": 343.74,
+            "extended_pct": -3.99,
+            "rsi6": 63.0,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-21",
+            "extended_date_et": "2026-12-22"
+          }
+        ]
+      },
+      {
+        "slug": "daily_20261223_1916",
+        "date": "2026-12-23",
+        "regular_date_et": "2026-12-22",
+        "source_type": "recovered_from_archived_html",
+        "meta_stocks_originally_present": false,
+        "stocks": [
+          {
+            "symbol": "MU",
+            "name": "美光科技",
+            "close_price": 773.92,
+            "pct_1d": -3.26,
+            "extended_price": 776.43,
+            "extended_pct": 0.32,
+            "rsi6": 50.8,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-22",
+            "extended_date_et": "2026-12-23"
+          },
+          {
+            "symbol": "AMD",
+            "name": "超威半导体",
+            "close_price": 475.64,
+            "pct_1d": -5.8,
+            "extended_price": 473.82,
+            "extended_pct": -0.38,
+            "rsi6": 54.0,
+            "abnormal_signals": [
+              "日涨跌>4%(-5.80%)"
+            ],
+            "trading_date_et": "2026-12-22",
+            "extended_date_et": "2026-12-23"
+          },
+          {
+            "symbol": "INTC",
+            "name": "英特尔",
+            "close_price": 56.87,
+            "pct_1d": -3.94,
+            "extended_price": 56.64,
+            "extended_pct": -0.4,
+            "rsi6": 51.0,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-22",
+            "extended_date_et": "2026-12-23"
+          },
+          {
+            "symbol": "GOOG",
+            "name": "谷歌-C",
+            "close_price": 286.02,
+            "pct_1d": 0.05,
+            "extended_price": 287.34,
+            "extended_pct": 0.46,
+            "rsi6": 69.5,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-22",
+            "extended_date_et": "2026-12-23"
+          },
+          {
+            "symbol": "NVDA",
+            "name": "英伟达",
+            "close_price": 134.93,
+            "pct_1d": -4.6,
+            "extended_price": 135.84,
+            "extended_pct": 0.67,
+            "rsi6": 49.7,
+            "abnormal_signals": [
+              "日涨跌>4%(-4.60%)"
+            ],
+            "trading_date_et": "2026-12-22",
+            "extended_date_et": "2026-12-23"
+          },
+          {
+            "symbol": "NBIS",
+            "name": "Nebius集团",
+            "close_price": 93.03,
+            "pct_1d": -6.38,
+            "extended_price": 93.61,
+            "extended_pct": 0.62,
+            "rsi6": 44.8,
+            "abnormal_signals": [
+              "日涨跌>4%(-6.38%)"
+            ],
+            "trading_date_et": "2026-12-22",
+            "extended_date_et": "2026-12-23"
+          },
+          {
+            "symbol": "CRWV",
+            "name": "CoreWeave",
+            "close_price": 52.27,
+            "pct_1d": -4.72,
+            "extended_price": 52.66,
+            "extended_pct": 0.75,
+            "rsi6": 60.3,
+            "abnormal_signals": [
+              "日涨跌>4%(-4.72%)"
+            ],
+            "trading_date_et": "2026-12-22",
+            "extended_date_et": "2026-12-23"
+          },
+          {
+            "symbol": "CRCL",
+            "name": "Circle互联网集团",
+            "close_price": 46.59,
+            "pct_1d": 0.89,
+            "extended_price": 46.8,
+            "extended_pct": 0.45,
+            "rsi6": 58.0,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-22",
+            "extended_date_et": "2026-12-23"
+          },
+          {
+            "symbol": "MSTR",
+            "name": "Strategy",
+            "close_price": 61.51,
+            "pct_1d": 6.09,
+            "extended_price": 62.05,
+            "extended_pct": 0.88,
+            "rsi6": 47.9,
+            "abnormal_signals": [
+              "日涨跌>4%(+6.09%)"
+            ],
+            "trading_date_et": "2026-12-22",
+            "extended_date_et": "2026-12-23"
+          },
+          {
+            "symbol": "TSLA",
+            "name": "特斯拉",
+            "close_price": 392.16,
+            "pct_1d": 0.16,
+            "extended_price": 390.68,
+            "extended_pct": -0.38,
+            "rsi6": 66.2,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-22",
+            "extended_date_et": "2026-12-23"
+          },
+          {
+            "symbol": "XPEV",
+            "name": "小鹏集团",
+            "close_price": 9.9,
+            "pct_1d": -1.79,
+            "extended_price": 9.69,
+            "extended_pct": -2.12,
+            "rsi6": 71.1,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-22",
+            "extended_date_et": "2026-12-23"
+          },
+          {
+            "symbol": "MRVL",
+            "name": "迈威尔科技",
+            "close_price": 161.53,
+            "pct_1d": -7.64,
+            "extended_price": 160.35,
+            "extended_pct": -0.73,
+            "rsi6": 50.6,
+            "abnormal_signals": [
+              "日涨跌>4%(-7.64%)"
+            ],
+            "trading_date_et": "2026-12-22",
+            "extended_date_et": "2026-12-23"
+          },
+          {
+            "symbol": "NOK",
+            "name": "诺基亚",
+            "close_price": 8.16,
+            "pct_1d": -2.51,
+            "extended_price": 8.11,
+            "extended_pct": -0.61,
+            "rsi6": 59.8,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-22",
+            "extended_date_et": "2026-12-23"
+          },
+          {
+            "symbol": "COHR",
+            "name": "Coherent Corp.",
+            "close_price": 248.63,
+            "pct_1d": -12.62,
+            "extended_price": 248.58,
+            "extended_pct": -0.02,
+            "rsi6": 41.3,
+            "abnormal_signals": [
+              "日涨跌>4%(-12.62%)"
+            ],
+            "trading_date_et": "2026-12-22",
+            "extended_date_et": "2026-12-23"
+          },
+          {
+            "symbol": "QUBT",
+            "name": "Quantum Computing Inc.",
+            "close_price": 5.72,
+            "pct_1d": -5.77,
+            "extended_price": 5.74,
+            "extended_pct": 0.35,
+            "rsi6": 52.9,
+            "abnormal_signals": [
+              "日涨跌>4%(-5.77%)"
+            ],
+            "trading_date_et": "2026-12-22",
+            "extended_date_et": "2026-12-23"
+          },
+          {
+            "symbol": "BE",
+            "name": "Bloom Energy",
+            "close_price": 207.01,
+            "pct_1d": -1.76,
+            "extended_price": 205.97,
+            "extended_pct": -0.5,
+            "rsi6": 60.9,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-22",
+            "extended_date_et": "2026-12-23"
+          },
+          {
+            "symbol": "TSM",
+            "name": "台积电",
+            "close_price": 347.09,
+            "pct_1d": -3.06,
+            "extended_price": 341.22,
+            "extended_pct": -1.69,
+            "rsi6": 51.4,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-22",
+            "extended_date_et": "2026-12-23"
+          }
+        ]
+      },
+      {
+        "slug": "daily_20261224_1907",
+        "date": "2026-12-24",
+        "regular_date_et": "2026-12-23",
+        "source_type": "recovered_from_archived_html",
+        "meta_stocks_originally_present": false,
+        "stocks": [
+          {
+            "symbol": "MU",
+            "name": "美光科技",
+            "close_price": 771.03,
+            "pct_1d": -0.37,
+            "extended_price": 766.34,
+            "extended_pct": -0.61,
+            "rsi6": null,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-23",
+            "extended_date_et": "2026-12-24"
+          },
+          {
+            "symbol": "AMD",
+            "name": "超威半导体",
+            "close_price": 487.62,
+            "pct_1d": 2.52,
+            "extended_price": 487.73,
+            "extended_pct": 0.02,
+            "rsi6": null,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-23",
+            "extended_date_et": "2026-12-24"
+          },
+          {
+            "symbol": "INTC",
+            "name": "英特尔",
+            "close_price": 58.0,
+            "pct_1d": 1.99,
+            "extended_price": 57.74,
+            "extended_pct": -0.45,
+            "rsi6": null,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-23",
+            "extended_date_et": "2026-12-24"
+          },
+          {
+            "symbol": "GOOG",
+            "name": "谷歌-C",
+            "close_price": 285.5,
+            "pct_1d": -0.18,
+            "extended_price": 286.5,
+            "extended_pct": 0.35,
+            "rsi6": null,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-23",
+            "extended_date_et": "2026-12-24"
+          },
+          {
+            "symbol": "NVDA",
+            "name": "英伟达",
+            "close_price": 140.81,
+            "pct_1d": 4.36,
+            "extended_price": 140.25,
+            "extended_pct": -0.4,
+            "rsi6": null,
+            "abnormal_signals": [
+              "日涨跌>4%"
+            ],
+            "trading_date_et": "2026-12-23",
+            "extended_date_et": "2026-12-24"
+          },
+          {
+            "symbol": "NBIS",
+            "name": "Nebius集团",
+            "close_price": 95.31,
+            "pct_1d": 2.45,
+            "extended_price": 95.82,
+            "extended_pct": 0.54,
+            "rsi6": null,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-23",
+            "extended_date_et": "2026-12-24"
+          },
+          {
+            "symbol": "CRWV",
+            "name": "CoreWeave",
+            "close_price": 55.74,
+            "pct_1d": 6.64,
+            "extended_price": 55.83,
+            "extended_pct": 0.16,
+            "rsi6": null,
+            "abnormal_signals": [
+              "日涨跌>4%"
+            ],
+            "trading_date_et": "2026-12-23",
+            "extended_date_et": "2026-12-24"
+          },
+          {
+            "symbol": "CRCL",
+            "name": "Circle互联网集团",
+            "close_price": 46.82,
+            "pct_1d": 0.49,
+            "extended_price": 47.95,
+            "extended_pct": 2.41,
+            "rsi6": null,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-23",
+            "extended_date_et": "2026-12-24"
+          },
+          {
+            "symbol": "MSTR",
+            "name": "Strategy",
+            "close_price": 61.41,
+            "pct_1d": -0.16,
+            "extended_price": 63.2,
+            "extended_pct": 2.91,
+            "rsi6": null,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-23",
+            "extended_date_et": "2026-12-24"
+          },
+          {
+            "symbol": "TSLA",
+            "name": "特斯拉",
+            "close_price": 394.02,
+            "pct_1d": 0.47,
+            "extended_price": 396.2,
+            "extended_pct": 0.55,
+            "rsi6": null,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-23",
+            "extended_date_et": "2026-12-24"
+          },
+          {
+            "symbol": "XPEV",
+            "name": "小鹏集团",
+            "close_price": 9.47,
+            "pct_1d": -4.34,
+            "extended_price": 9.76,
+            "extended_pct": 3.06,
+            "rsi6": null,
+            "abnormal_signals": [
+              "日涨跌>4%"
+            ],
+            "trading_date_et": "2026-12-23",
+            "extended_date_et": "2026-12-24"
+          },
+          {
+            "symbol": "MRVL",
+            "name": "迈威尔科技",
+            "close_price": 164.58,
+            "pct_1d": 1.89,
+            "extended_price": 164.5,
+            "extended_pct": -0.05,
+            "rsi6": null,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-23",
+            "extended_date_et": "2026-12-24"
+          },
+          {
+            "symbol": "NOK",
+            "name": "诺基亚",
+            "close_price": 8.29,
+            "pct_1d": 1.59,
+            "extended_price": 8.28,
+            "extended_pct": -0.12,
+            "rsi6": null,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-23",
+            "extended_date_et": "2026-12-24"
+          },
+          {
+            "symbol": "COHR",
+            "name": "Coherent Corp.",
+            "close_price": 261.73,
+            "pct_1d": 5.27,
+            "extended_price": 262.75,
+            "extended_pct": 0.39,
+            "rsi6": null,
+            "abnormal_signals": [
+              "日涨跌>4%"
+            ],
+            "trading_date_et": "2026-12-23",
+            "extended_date_et": "2026-12-24"
+          },
+          {
+            "symbol": "QUBT",
+            "name": "Quantum Computing Inc.",
+            "close_price": 5.51,
+            "pct_1d": -3.76,
+            "extended_price": 5.54,
+            "extended_pct": 0.64,
+            "rsi6": null,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-23",
+            "extended_date_et": "2026-12-24"
+          },
+          {
+            "symbol": "BE",
+            "name": "Bloom Energy",
+            "close_price": 217.51,
+            "pct_1d": 5.07,
+            "extended_price": 217.0,
+            "extended_pct": -0.23,
+            "rsi6": null,
+            "abnormal_signals": [
+              "日涨跌>4%"
+            ],
+            "trading_date_et": "2026-12-23",
+            "extended_date_et": "2026-12-24"
+          },
+          {
+            "symbol": "TSM",
+            "name": "台积电",
+            "close_price": 349.85,
+            "pct_1d": 0.8,
+            "extended_price": 350.97,
+            "extended_pct": 0.32,
+            "rsi6": null,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-23",
+            "extended_date_et": "2026-12-24"
+          }
+        ]
+      },
+      {
+        "slug": "daily_20261225_1920",
+        "date": "2026-12-25",
+        "regular_date_et": "2026-12-24",
+        "source_type": "recovered_from_archived_html",
+        "meta_stocks_originally_present": false,
+        "stocks": [
+          {
+            "symbol": "MU",
+            "name": "美光科技",
+            "close_price": 760.19,
+            "pct_1d": -1.41,
+            "extended_price": 767.53,
+            "extended_pct": -0.45,
+            "rsi6": null,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-24",
+            "extended_date_et": "2026-12-25"
+          },
+          {
+            "symbol": "AMD",
+            "name": "超威半导体",
+            "close_price": 481.1,
+            "pct_1d": -1.34,
+            "extended_price": 482.53,
+            "extended_pct": -1.04,
+            "rsi6": null,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-24",
+            "extended_date_et": "2026-12-25"
+          },
+          {
+            "symbol": "INTC",
+            "name": "英特尔",
+            "close_price": 57.07,
+            "pct_1d": -1.6,
+            "extended_price": 57.24,
+            "extended_pct": -1.31,
+            "rsi6": null,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-24",
+            "extended_date_et": "2026-12-25"
+          },
+          {
+            "symbol": "GOOG",
+            "name": "谷歌-C",
+            "close_price": 289.2,
+            "pct_1d": 1.3,
+            "extended_price": 287.89,
+            "extended_pct": 0.84,
+            "rsi6": null,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-24",
+            "extended_date_et": "2026-12-25"
+          },
+          {
+            "symbol": "NVDA",
+            "name": "英伟达",
+            "close_price": 141.83,
+            "pct_1d": 0.72,
+            "extended_price": 140.65,
+            "extended_pct": -0.12,
+            "rsi6": null,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-24",
+            "extended_date_et": "2026-12-25"
+          },
+          {
+            "symbol": "NBIS",
+            "name": "Nebius集团",
+            "close_price": 95.17,
+            "pct_1d": -0.15,
+            "extended_price": 95.03,
+            "extended_pct": -0.29,
+            "rsi6": null,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-24",
+            "extended_date_et": "2026-12-25"
+          },
+          {
+            "symbol": "CRWV",
+            "name": "CoreWeave",
+            "close_price": 57.05,
+            "pct_1d": 2.35,
+            "extended_price": 55.24,
+            "extended_pct": -0.9,
+            "rsi6": null,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-24",
+            "extended_date_et": "2026-12-25"
+          },
+          {
+            "symbol": "CRCL",
+            "name": "Circle互联网集团",
+            "close_price": 47.91,
+            "pct_1d": 2.33,
+            "extended_price": 47.94,
+            "extended_pct": -0.95,
+            "rsi6": null,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-24",
+            "extended_date_et": "2026-12-25"
+          },
+          {
+            "symbol": "MSTR",
+            "name": "Strategy",
+            "close_price": 65.9,
+            "pct_1d": 7.31,
+            "extended_price": 63.14,
+            "extended_pct": 2.82,
+            "rsi6": null,
+            "abnormal_signals": [
+              "日涨跌>4%(+7.31%)"
+            ],
+            "trading_date_et": "2026-12-24",
+            "extended_date_et": "2026-12-25"
+          },
+          {
+            "symbol": "TSLA",
+            "name": "特斯拉",
+            "close_price": 393.52,
+            "pct_1d": -0.13,
+            "extended_price": 397.77,
+            "extended_pct": 0.95,
+            "rsi6": null,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-24",
+            "extended_date_et": "2026-12-25"
+          },
+          {
+            "symbol": "XPEV",
+            "name": "小鹏集团",
+            "close_price": 9.63,
+            "pct_1d": 1.69,
+            "extended_price": 9.65,
+            "extended_pct": -0.21,
+            "rsi6": null,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-24",
+            "extended_date_et": "2026-12-25"
+          },
+          {
+            "symbol": "MRVL",
+            "name": "迈威尔科技",
+            "close_price": 160.61,
+            "pct_1d": -2.41,
+            "extended_price": 162.22,
+            "extended_pct": -1.43,
+            "rsi6": null,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-24",
+            "extended_date_et": "2026-12-25"
+          },
+          {
+            "symbol": "NOK",
+            "name": "诺基亚",
+            "close_price": 8.28,
+            "pct_1d": -0.12,
+            "extended_price": 8.26,
+            "extended_pct": -0.42,
+            "rsi6": null,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-24",
+            "extended_date_et": "2026-12-25"
+          },
+          {
+            "symbol": "COHR",
+            "name": "Coherent Corp.",
+            "close_price": 257.4,
+            "pct_1d": -1.65,
+            "extended_price": 255.31,
+            "extended_pct": -0.62,
+            "rsi6": null,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-24",
+            "extended_date_et": "2026-12-25"
+          },
+          {
+            "symbol": "QUBT",
+            "name": "Quantum Computing Inc.",
+            "close_price": 5.54,
+            "pct_1d": 0.64,
+            "extended_price": 5.48,
+            "extended_pct": -0.53,
+            "rsi6": null,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-24",
+            "extended_date_et": "2026-12-25"
+          },
+          {
+            "symbol": "BE",
+            "name": "Bloom Energy",
+            "close_price": 212.42,
+            "pct_1d": -2.34,
+            "extended_price": 216.31,
+            "extended_pct": -0.32,
+            "rsi6": null,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-24",
+            "extended_date_et": "2026-12-25"
+          },
+          {
+            "symbol": "TSM",
+            "name": "台积电",
+            "close_price": 348.11,
+            "pct_1d": -0.5,
+            "extended_price": 350.61,
+            "extended_pct": 0.22,
+            "rsi6": null,
+            "abnormal_signals": [],
+            "trading_date_et": "2026-12-24",
+            "extended_date_et": "2026-12-25"
+          }
+        ]
+      }
+    ],
+    "stocks": [
+      {
+        "symbol": "MSTR",
+        "name": "Strategy",
+        "baseline_close": 59.15,
+        "mon_open": 58.53,
+        "mon_close": 57.98,
+        "fri_close": 65.9,
+        "week_pct": 11.411665257819115,
+        "open_to_close_pct": 12.591833247907068,
+        "fri_pct_1d": 7.31,
+        "afterhours_price": 63.14,
+        "afterhours_pct": 2.82,
+        "rsi6": 61.24,
+        "week_high": null,
+        "signal_count": 2,
+        "active_week_signal_count": 2
+      },
+      {
+        "symbol": "CRCL",
+        "name": "Circle互联网集团",
+        "baseline_close": 45.58,
+        "mon_open": 45.78,
+        "mon_close": 46.18,
+        "fri_close": 47.91,
+        "week_pct": 5.111891180342254,
+        "open_to_close_pct": 4.652686762778502,
+        "fri_pct_1d": 2.33,
+        "afterhours_price": 47.94,
+        "afterhours_pct": -0.95,
+        "rsi6": 65.5432,
+        "week_high": null,
+        "signal_count": 0,
+        "active_week_signal_count": 0
+      },
+      {
+        "symbol": "GOOG",
+        "name": "谷歌-C",
+        "baseline_close": 278.61,
+        "mon_open": 290.15,
+        "mon_close": 285.87,
+        "fri_close": 289.2,
+        "week_pct": 3.801012167546025,
+        "open_to_close_pct": -0.3274168533517141,
+        "fri_pct_1d": 1.3,
+        "afterhours_price": 287.89,
+        "afterhours_pct": 0.84,
+        "rsi6": 72.8944,
+        "week_high": null,
+        "signal_count": 1,
+        "active_week_signal_count": 0
+      },
+      {
+        "symbol": "XPEV",
+        "name": "小鹏集团",
+        "baseline_close": 9.35,
+        "mon_open": 10.08,
+        "mon_close": 10.08,
+        "fri_close": 9.63,
+        "week_pct": 2.99465240641712,
+        "open_to_close_pct": -4.46428571428571,
+        "fri_pct_1d": 1.69,
+        "afterhours_price": 9.65,
+        "afterhours_pct": -0.21,
+        "rsi6": 60.5271,
+        "week_high": null,
+        "signal_count": 4,
+        "active_week_signal_count": 3
+      },
+      {
+        "symbol": "CRWV",
+        "name": "CoreWeave",
+        "baseline_close": 55.51,
+        "mon_open": 57.3,
+        "mon_close": 54.86,
+        "fri_close": 57.05,
+        "week_pct": 2.774274905422436,
+        "open_to_close_pct": -0.43630017452006564,
+        "fri_pct_1d": 2.35,
+        "afterhours_price": 55.24,
+        "afterhours_pct": -0.9,
+        "rsi6": 70.6141,
+        "week_high": null,
+        "signal_count": 4,
+        "active_week_signal_count": 3
+      },
+      {
+        "symbol": "NVDA",
+        "name": "英伟达",
+        "baseline_close": 141.22,
+        "mon_open": 145.02,
+        "mon_close": 141.44,
+        "fri_close": 141.83,
+        "week_pct": 0.43195014870416326,
+        "open_to_close_pct": -2.199696593573297,
+        "fri_pct_1d": 0.72,
+        "afterhours_price": 140.65,
+        "afterhours_pct": -0.12,
+        "rsi6": 60.4309,
+        "week_high": null,
+        "signal_count": 3,
+        "active_week_signal_count": 3
+      },
+      {
+        "symbol": "TSLA",
+        "name": "特斯拉",
+        "baseline_close": 393.33,
+        "mon_open": 401.61,
+        "mon_close": 391.54,
+        "fri_close": 393.52,
+        "week_pct": 0.04830549411436458,
+        "open_to_close_pct": -2.0143920719105646,
+        "fri_pct_1d": -0.13,
+        "afterhours_price": 397.77,
+        "afterhours_pct": 0.95,
+        "rsi6": 66.7849,
+        "week_high": null,
+        "signal_count": 1,
+        "active_week_signal_count": 0
+      },
+      {
+        "symbol": "BE",
+        "name": "Bloom Energy",
+        "baseline_close": 212.87,
+        "mon_open": 217.2,
+        "mon_close": 210.72,
+        "fri_close": 212.42,
+        "week_pct": -0.21139662704937612,
+        "open_to_close_pct": -2.2007366482504565,
+        "fri_pct_1d": -2.34,
+        "afterhours_price": 216.31,
+        "afterhours_pct": -0.32,
+        "rsi6": 61.6055,
+        "week_high": null,
+        "signal_count": 2,
+        "active_week_signal_count": 2
+      },
+      {
+        "symbol": "NOK",
+        "name": "诺基亚",
+        "baseline_close": 8.35,
+        "mon_open": 8.42,
+        "mon_close": 8.37,
+        "fri_close": 8.28,
+        "week_pct": -0.8383233532934131,
+        "open_to_close_pct": -1.6627078384798155,
+        "fri_pct_1d": -0.12,
+        "afterhours_price": 8.26,
+        "afterhours_pct": -0.42,
+        "rsi6": 63.9135,
+        "week_high": null,
+        "signal_count": 0,
+        "active_week_signal_count": 0
+      },
+      {
+        "symbol": "TSM",
+        "name": "台积电",
+        "baseline_close": 355.06,
+        "mon_open": 361.11,
+        "mon_close": 358.04,
+        "fri_close": 348.11,
+        "week_pct": -1.9574156480594795,
+        "open_to_close_pct": -3.6000110769571547,
+        "fri_pct_1d": -0.5,
+        "afterhours_price": 350.61,
+        "afterhours_pct": 0.22,
+        "rsi6": 51.878,
+        "week_high": null,
+        "signal_count": 0,
+        "active_week_signal_count": 0
+      },
+      {
+        "symbol": "INTC",
+        "name": "英特尔",
+        "baseline_close": 58.8,
+        "mon_open": 58.18,
+        "mon_close": 59.2,
+        "fri_close": 57.07,
+        "week_pct": -2.942176870748292,
+        "open_to_close_pct": -1.9078721210037841,
+        "fri_pct_1d": -1.6,
+        "afterhours_price": 57.24,
+        "afterhours_pct": -1.31,
+        "rsi6": 50.9033,
+        "week_high": null,
+        "signal_count": 0,
+        "active_week_signal_count": 0
+      },
+      {
+        "symbol": "MU",
+        "name": "美光科技",
+        "baseline_close": 806.37,
+        "mon_open": 803.49,
+        "mon_close": 800.0,
+        "fri_close": 760.19,
+        "week_pct": -5.726899562235688,
+        "open_to_close_pct": -5.388990528818027,
+        "fri_pct_1d": -1.41,
+        "afterhours_price": 767.53,
+        "afterhours_pct": -0.45,
+        "rsi6": 46.5259,
+        "week_high": null,
+        "signal_count": 1,
+        "active_week_signal_count": 0
+      },
+      {
+        "symbol": "AMD",
+        "name": "超威半导体",
+        "baseline_close": 512.84,
+        "mon_open": 506.34,
+        "mon_close": 504.94,
+        "fri_close": 481.1,
+        "week_pct": -6.189064815537016,
+        "open_to_close_pct": -4.98479282695421,
+        "fri_pct_1d": -1.34,
+        "afterhours_price": 482.53,
+        "afterhours_pct": -1.04,
+        "rsi6": 54.9596,
+        "week_high": null,
+        "signal_count": 2,
+        "active_week_signal_count": 2
+      },
+      {
+        "symbol": "MRVL",
+        "name": "迈威尔科技",
+        "baseline_close": 175.2,
+        "mon_open": 174.64,
+        "mon_close": 174.9,
+        "fri_close": 160.61,
+        "week_pct": -8.327625570776242,
+        "open_to_close_pct": -8.033669262482812,
+        "fri_pct_1d": -2.41,
+        "afterhours_price": 162.22,
+        "afterhours_pct": -1.43,
+        "rsi6": 48.474,
+        "week_high": null,
+        "signal_count": 2,
+        "active_week_signal_count": 2
+      },
+      {
+        "symbol": "QUBT",
+        "name": "Quantum Computing Inc.",
+        "baseline_close": 6.18,
+        "mon_open": 6.22,
+        "mon_close": 6.07,
+        "fri_close": 5.54,
+        "week_pct": -10.35598705501618,
+        "open_to_close_pct": -10.932475884244363,
+        "fri_pct_1d": 0.64,
+        "afterhours_price": 5.48,
+        "afterhours_pct": -0.53,
+        "rsi6": 47.3983,
+        "week_high": null,
+        "signal_count": 3,
+        "active_week_signal_count": 1
+      },
+      {
+        "symbol": "NBIS",
+        "name": "Nebius集团",
+        "baseline_close": 106.17,
+        "mon_open": 106.33,
+        "mon_close": 99.37,
+        "fri_close": 95.17,
+        "week_pct": -10.360742205896202,
+        "open_to_close_pct": -10.495626822157433,
+        "fri_pct_1d": -0.15,
+        "afterhours_price": 95.03,
+        "afterhours_pct": -0.29,
+        "rsi6": 48.3639,
+        "week_high": null,
+        "signal_count": 2,
+        "active_week_signal_count": 2
+      },
+      {
+        "symbol": "COHR",
+        "name": "Coherent Corp.",
+        "baseline_close": 293.34,
+        "mon_open": 293.17,
+        "mon_close": 284.54,
+        "fri_close": 257.4,
+        "week_pct": -12.251994272857436,
+        "open_to_close_pct": -12.201111982808621,
+        "fri_pct_1d": -1.65,
+        "afterhours_price": 255.31,
+        "afterhours_pct": -0.62,
+        "rsi6": 47.3154,
+        "week_high": null,
+        "signal_count": 3,
+        "active_week_signal_count": 3
+      }
+    ],
+    "abnormal_events": [
+      {
+        "trading_date_et": "2026-12-18",
+        "symbol": "MU",
+        "signal": "日涨跌>4%(-6.22%)",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261221_1929"
+        ],
+        "reported_on": [
+          "2026-12-21"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-18",
+        "symbol": "GOOG",
+        "signal": "量比>2(2.15)",
+        "kind": "量比>2",
+        "source_reports": [
+          "daily_20261221_1929"
+        ],
+        "reported_on": [
+          "2026-12-21"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-18",
+        "symbol": "CRWV",
+        "signal": "日涨跌>4%(+7.56%)",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261221_1929"
+        ],
+        "reported_on": [
+          "2026-12-21"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-18",
+        "symbol": "TSLA",
+        "signal": "日涨跌>4%(+4.60%)",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261221_1929"
+        ],
+        "reported_on": [
+          "2026-12-21"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-18",
+        "symbol": "XPEV",
+        "signal": "日涨跌>4%(+6.01%)",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261221_1929"
+        ],
+        "reported_on": [
+          "2026-12-21"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-21",
+        "symbol": "XPEV",
+        "signal": "盘前>4%(+8.14%)",
+        "kind": "盘前>4%",
+        "source_reports": [
+          "daily_20261221_1929"
+        ],
+        "reported_on": [
+          "2026-12-21"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-18",
+        "symbol": "QUBT",
+        "signal": "日涨跌>4%(+9.77%)",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261221_1929"
+        ],
+        "reported_on": [
+          "2026-12-21"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-18",
+        "symbol": "QUBT",
+        "signal": "量比>2(2.25)",
+        "kind": "量比>2",
+        "source_reports": [
+          "daily_20261221_1929"
+        ],
+        "reported_on": [
+          "2026-12-21"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-22",
+        "symbol": "AMD",
+        "signal": "盘前>4%(-4.91%)",
+        "kind": "盘前>4%",
+        "source_reports": [
+          "daily_20261222_1917"
+        ],
+        "reported_on": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-22",
+        "symbol": "NVDA",
+        "signal": "盘前>4%(-4.85%)",
+        "kind": "盘前>4%",
+        "source_reports": [
+          "daily_20261222_1917"
+        ],
+        "reported_on": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-21",
+        "symbol": "NBIS",
+        "signal": "日涨跌>4%(-6.40%)",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261222_1917"
+        ],
+        "reported_on": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-22",
+        "symbol": "CRWV",
+        "signal": "盘前>4%(-4.25%)",
+        "kind": "盘前>4%",
+        "source_reports": [
+          "daily_20261222_1917"
+        ],
+        "reported_on": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-21",
+        "symbol": "XPEV",
+        "signal": "日涨跌>4%(+7.81%)",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261222_1917"
+        ],
+        "reported_on": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-22",
+        "symbol": "MRVL",
+        "signal": "盘前>4%(-6.06%)",
+        "kind": "盘前>4%",
+        "source_reports": [
+          "daily_20261222_1917"
+        ],
+        "reported_on": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-22",
+        "symbol": "COHR",
+        "signal": "盘前>4%(-6.70%)",
+        "kind": "盘前>4%",
+        "source_reports": [
+          "daily_20261222_1917"
+        ],
+        "reported_on": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-22",
+        "symbol": "BE",
+        "signal": "盘前>4%(-5.21%)",
+        "kind": "盘前>4%",
+        "source_reports": [
+          "daily_20261222_1917"
+        ],
+        "reported_on": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-22",
+        "symbol": "AMD",
+        "signal": "日涨跌>4%(-5.80%)",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261223_1916"
+        ],
+        "reported_on": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-22",
+        "symbol": "NVDA",
+        "signal": "日涨跌>4%(-4.60%)",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261223_1916"
+        ],
+        "reported_on": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-22",
+        "symbol": "NBIS",
+        "signal": "日涨跌>4%(-6.38%)",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261223_1916"
+        ],
+        "reported_on": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-22",
+        "symbol": "CRWV",
+        "signal": "日涨跌>4%(-4.72%)",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261223_1916"
+        ],
+        "reported_on": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-22",
+        "symbol": "MSTR",
+        "signal": "日涨跌>4%(+6.09%)",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261223_1916"
+        ],
+        "reported_on": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-22",
+        "symbol": "MRVL",
+        "signal": "日涨跌>4%(-7.64%)",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261223_1916"
+        ],
+        "reported_on": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-22",
+        "symbol": "COHR",
+        "signal": "日涨跌>4%(-12.62%)",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261223_1916"
+        ],
+        "reported_on": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-22",
+        "symbol": "QUBT",
+        "signal": "日涨跌>4%(-5.77%)",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261223_1916"
+        ],
+        "reported_on": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-23",
+        "symbol": "NVDA",
+        "signal": "日涨跌>4%",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261224_1907"
+        ],
+        "reported_on": [
+          "2026-12-24"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-23",
+        "symbol": "CRWV",
+        "signal": "日涨跌>4%",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261224_1907"
+        ],
+        "reported_on": [
+          "2026-12-24"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-23",
+        "symbol": "XPEV",
+        "signal": "日涨跌>4%",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261224_1907"
+        ],
+        "reported_on": [
+          "2026-12-24"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-23",
+        "symbol": "COHR",
+        "signal": "日涨跌>4%",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261224_1907"
+        ],
+        "reported_on": [
+          "2026-12-24"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-23",
+        "symbol": "BE",
+        "signal": "日涨跌>4%",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261224_1907"
+        ],
+        "reported_on": [
+          "2026-12-24"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-24",
+        "symbol": "MSTR",
+        "signal": "日涨跌>4%(+7.31%)",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261225_1920",
+          "fetch_quotes_weekend_20261226"
+        ],
+        "reported_on": [
+          "2026-12-25",
+          "2026-12-26"
+        ]
+      }
+    ],
+    "friday_supplemental_signals": [],
+    "news_unique": [
+      {
+        "symbol": "MU",
+        "content": "2026-12-21 18:37:29 半导体芯闻：三星、SK海力士，豪掷900亿美元，扩产！  2026-12-21 17:45:00 闪存市场：美光5亿美元注资落定！环球晶圆通过10年期私募CB，资金运用不设限  2026-12-21 17:27:25 格隆汇：Needham下调美光目标价至1100美元  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221190944b6273074&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221175219976ce911&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026122117275098583335&s=b"
+        ],
+        "reported_on": "2026-12-21",
+        "source_publication_date": "2026-12-21",
+        "source_report": "daily_20261221_1929",
+        "also_reported_on": [
+          "2026-12-21"
+        ]
+      },
+      {
+        "symbol": "AMD",
+        "content": "2026-12-20 08:22:38 JQman科技网：惠普公布2027年笔记本阵容：Nova Lake版EliteBook X三月上市 AMD版ZBook二月先行  2026-12-18 22:32:25 市场透视：超威半导体跌1.42% 股价跌破500美元大关  2026-12-18 18:02:02 21世纪经济报道：美股芯片、光通信股盘前下挫，美光、闪迪、SK海力士跌超5%，英特尔、英伟达、应用光电齐跌  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261220082242b6255e26&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612182232259854d819&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261218180344a44173ee&s=b"
+        ],
+        "reported_on": "2026-12-21",
+        "source_publication_date": "2026-12-20",
+        "source_report": "daily_20261221_1929",
+        "also_reported_on": [
+          "2026-12-21"
+        ]
+      },
+      {
+        "symbol": "INTC",
+        "content": "2026-12-21 16:49:02 cnBeta.COM：英特尔CEO陈立武透露：一家客户已承诺采购近22亿美元Crescent Island GPU  2026-12-21 15:48:00 智通财经：AI半导体暴跌砸出黄金坑!  2026-12-21 14:41:54 格隆汇：伯恩斯坦：三十篇热门研报回望AI与半导体主线，维持AMD超配评级  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221165308b6270444&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221155024a444cbf6&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612211442309857f641&s=b"
+        ],
+        "reported_on": "2026-12-21",
+        "source_publication_date": "2026-12-21",
+        "source_report": "daily_20261221_1929",
+        "also_reported_on": [
+          "2026-12-21"
+        ]
+      },
+      {
+        "symbol": "GOOG",
+        "content": "2026-12-21 18:06:31 世界互联网大会：谷歌让AI“组团干活”？  2026-12-21 17:47:55 北京半导体行业协会：【产业信息速递】巨头争抢一颗芯片！  2026-12-21 17:35:20 金吾资讯：谷歌-C盘前扬升3.46% 小摩将Alphabet列为2027年首要推荐标的  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221180901976cee78&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221180847b6271c6a&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221173603a69a524c&s=b"
+        ],
+        "reported_on": "2026-12-21",
+        "source_publication_date": "2026-12-21",
+        "source_report": "daily_20261221_1929",
+        "also_reported_on": [
+          "2026-12-21"
+        ]
+      },
+      {
+        "symbol": "NVDA",
+        "content": "2026-12-21 18:56:44 金色财经：欧盟委员会将评估英伟达拟收购Hugging Face的交易  2026-12-21 18:42:14 IT时代网：三星电机启动英伟达Rubin封装基板送样 2027下半年量产  2026-12-21 18:37:35 IT时代网：智己LS9获批L4级自动驾驶城区道路测试牌照  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221185647b6272c5a&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221184707a445099a&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612211841439507ff73&s=b"
+        ],
+        "reported_on": "2026-12-21",
+        "source_publication_date": "2026-12-21",
+        "source_report": "daily_20261221_1929",
+        "also_reported_on": [
+          "2026-12-21"
+        ]
+      },
+      {
+        "symbol": "NBIS",
+        "content": "2026-12-17 22:30:28 智选洞察：Nebius集团创阶段新高，AI芯片需求共振获资金抢筹  2026-12-17 22:30:05 市场透视：Nebius集团盘中异动 早盘大幅拉升6.66%  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261217223118985338bd&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261217223005b6225b4d&s=b"
+        ],
+        "reported_on": "2026-12-21",
+        "source_publication_date": "2026-12-17",
+        "source_report": "daily_20261221_1929",
+        "also_reported_on": [
+          "2026-12-21"
+        ]
+      },
+      {
+        "symbol": "CRWV",
+        "content": "2026-12-21 18:10:48 智通财经APP：“大空头”艾斯曼：CoreWeave或最终破产 详解1亿美元CDS做空策略  2026-12-21 17:06:49 格隆汇：负债率逼近96%，英伟达“干儿子”的故事讲不下去了  2026-12-21 16:00:00 技术商业备忘录：译读笔记 # 《福布斯》 # GPU债务风险由谁承担？  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221184806a69a6a02&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221170652a444e860&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221164817a444e26b&s=b"
+        ],
+        "reported_on": "2026-12-21",
+        "source_publication_date": "2026-12-21",
+        "source_report": "daily_20261221_1929",
+        "also_reported_on": [
+          "2026-12-21"
+        ]
+      },
+      {
+        "symbol": "CRCL",
+        "content": "2026-12-18 04:49:40 智选洞察：Circle互联网集团日内涨超10%，巴西VASP牌照申请打开拉美市场  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261218044951a4408c9e&s=b"
+        ],
+        "reported_on": "2026-12-21",
+        "source_publication_date": "2026-12-18",
+        "source_report": "daily_20261221_1929",
+        "also_reported_on": [
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23"
+        ]
+      },
+      {
+        "symbol": "MSTR",
+        "content": "2026-12-21 16:23:13 智通财经：Saylor发长文力挺比特币安全性：中本聪500亿美元休眠币“坐镇”，破解单把密钥需270年  2026-12-20 20:57:41 链捕手：Michael Saylor 再次发布比特币 Tracker 信息，或暗示增持 BTC  2026-12-20 12:05:13 链捕手：Strategy 投资者关系主管：公司曾过量发行 STRC  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221162406976cca00&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261220210152976bad20&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261220121049985694d3&s=b"
+        ],
+        "reported_on": "2026-12-21",
+        "source_publication_date": "2026-12-21",
+        "source_report": "daily_20261221_1929",
+        "also_reported_on": [
+          "2026-12-21"
+        ]
+      },
+      {
+        "symbol": "TSLA",
+        "content": "2026-12-21 18:45:21 ITBEAR科技资讯：特斯拉主应用接入Cybercab 私人车主可遥控车辆自寻车位  2026-12-21 18:31:40 快科技：买二手比买新车还贵！马斯克最失败的车上演反转：有人愿加价抢车  2026-12-21 17:55:41 华尔街见闻：不到八个月增加167%！马斯克自建芯片工厂投资预估飙升  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221184934a4450a6b&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221184039b6272768&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221183802976cf921&s=b"
+        ],
+        "reported_on": "2026-12-21",
+        "source_publication_date": "2026-12-21",
+        "source_report": "daily_20261221_1929",
+        "also_reported_on": [
+          "2026-12-21"
+        ]
+      },
+      {
+        "symbol": "XPEV",
+        "content": "2026-12-21 18:32:00 智能汽车：欧洲对40款车进行安全测试 19款中国车全部获五星评级  2026-12-21 18:21:59 Ofweek维科网：小鹏汽车11月国内销量4.66万辆，八成在20万以下  2026-12-21 18:19:00 中国证券报：小鹏集团香港研发中心落地香港科学园 聚焦机器人与通用智能  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221184205a44507d3&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221182246976cf3ac&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221182511976cf47c&s=b"
+        ],
+        "reported_on": "2026-12-21",
+        "source_publication_date": "2026-12-21",
+        "source_report": "daily_20261221_1929",
+        "also_reported_on": [
+          "2026-12-21"
+        ]
+      },
+      {
+        "symbol": "MRVL",
+        "content": "2026-12-20 23:00:24 金融圈参阅：英伟达、SK海力士、美光科技、闪迪、迈威尔科技、希捷科技暗盘下跌，英伟达突传两大重磅消息  2026-12-18 23:03:43 市场透视：迈威尔科技盘中异动 早盘急速下挫3.10%  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612202306299506cb20&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261218230343976990fc&s=b"
+        ],
+        "reported_on": "2026-12-21",
+        "source_publication_date": "2026-12-20",
+        "source_report": "daily_20261221_1929",
+        "also_reported_on": [
+          "2026-12-21"
+        ]
+      },
+      {
+        "symbol": "NOK",
+        "content": "2026-12-20 13:00:00 正解局：在欧洲，唯一能和华为竞争的企业，是诺基亚？  2026-12-20 09:04:55 5G与6G：突发！设备商巨头人事“大地震”  2026-12-19 10:07:53 智芯通途：别人都在冲10G，爱立信U6G只跑出860M  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261220131052a698d209&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261220093250985678e1&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261219104014a7304cf0&s=b"
+        ],
+        "reported_on": "2026-12-21",
+        "source_publication_date": "2026-12-20",
+        "source_report": "daily_20261221_1929",
+        "also_reported_on": [
+          "2026-12-21"
+        ]
+      },
+      {
+        "symbol": "COHR",
+        "content": "2026-12-18 00:55:11 智选洞察：Coherent Corp.日内涨10%，英伟达投资20亿订单排至2027年  2026-12-17 22:30:23 市场透视：Coherent Corp.盘中异动 股价大涨5.19%  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261218005522a4406189&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026121722302398533844&s=b"
+        ],
+        "reported_on": "2026-12-21",
+        "source_publication_date": "2026-12-18",
+        "source_report": "daily_20261221_1929",
+        "also_reported_on": [
+          "2026-12-21"
+        ]
+      },
+      {
+        "symbol": "QUBT",
+        "content": "2026-12-19 04:16:07 智选洞察：Quantum Computing Inc.日内涨10%，微软提前部署PQC验证需求  2026-12-18 22:37:38 市场透视：Quantum Computing Inc.盘中异动 股价大涨5.06%报5.92美元  2026-12-03 23:26:26 智选洞察：Quantum Computing Inc.日内大涨，NSA催化量子安全迁移利好  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261219041619b6242740&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261218223738b623e2e7&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026120323263798d7b4f4&s=b"
+        ],
+        "reported_on": "2026-12-21",
+        "source_publication_date": "2026-12-19",
+        "source_report": "daily_20261221_1929",
+        "also_reported_on": [
+          "2026-12-21",
+          "2026-12-22"
+        ]
+      },
+      {
+        "symbol": "BE",
+        "content": "2026-12-19 11:36:00 白加道：SpaceX狂砸150亿买电，命门为何卡在德拉瓦州？  2026-12-18 02:02:00 财联社：“星际之门”迎关键突破！甲骨文千亿美元数据中心配套天然气管道获批  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026121911400995053486&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026121802053897681d6c&s=b"
+        ],
+        "reported_on": "2026-12-21",
+        "source_publication_date": "2026-12-19",
+        "source_report": "daily_20261221_1929",
+        "also_reported_on": [
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23"
+        ]
+      },
+      {
+        "symbol": "TSM",
+        "content": "2026-12-21 18:37:29 半导体芯闻：台积电、联电，未来三年业绩展望出炉！  2026-12-21 18:23:29 观点网：台积电、三星等扩产美国得州晶圆厂 半导体劳动力缺口最高15.72万人  2026-12-21 17:48:52 财闻：台积电盘前涨超2%！英特尔扩单台积电，Nova Lake主流高端晶粒改用2nm N2P  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221190949976d0416&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221185546985851c0&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026122117492898583a53&s=b"
+        ],
+        "reported_on": "2026-12-21",
+        "source_publication_date": "2026-12-21",
+        "source_report": "daily_20261221_1929",
+        "also_reported_on": [
+          "2026-12-21"
+        ]
+      },
+      {
+        "symbol": "MU",
+        "content": "2026-12-22 18:17:58 新浪财经：美光科技美股盘前跌超4%  2026-12-22 17:56:00 科技洞见录：车规级LPDDR6开始送样：车载AI为何还在等内存？  2026-12-22 16:59:46 智通财经：AI内存越先进、DRAM越缺！I/O Fund警告：HBM需求井喷挤压供给，2027价格或再飙升  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222181758976e9812&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222181838a69bf36f&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026122217081895098314&s=b"
+        ],
+        "reported_on": "2026-12-22",
+        "source_publication_date": "2026-12-22",
+        "source_report": "daily_20261222_1917",
+        "also_reported_on": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "symbol": "AMD",
+        "content": "2026-12-22 16:37:27 超能网：AMD宣布EPYC 9006 SP8服务器处理器正式投产：2027H1开始发货  2026-12-22 13:25:00 新华社：OpenAI向合作伙伴开放新模型GPT-Ada  2026-12-22 12:03:44 链捕手：日本揖斐电面向美国客户产能已满  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026122216455595097b55&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222133848976e3536&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222120832a4461bd3&s=b"
+        ],
+        "reported_on": "2026-12-22",
+        "source_publication_date": "2026-12-22",
+        "source_report": "daily_20261222_1917",
+        "also_reported_on": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "symbol": "INTC",
+        "content": "2026-12-22 18:43:18 智通财经网：英伟达在华业务遇阻 英特尔或迎超200亿美元AI芯片订单机会  2026-12-22 17:58:30 DOIT传媒：近22亿美元采购承诺，英特尔推理卡为何不用HBM？  2026-12-22 17:24:23 快科技：英特尔下一代GPU迎来重要升级！Xe3P首次在Mesa图形驱动中原生支持FP8  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612221845089859f3a0&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222185625b628bd0f&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222173033b628a0b7&s=b"
+        ],
+        "reported_on": "2026-12-22",
+        "source_publication_date": "2026-12-22",
+        "source_report": "daily_20261222_1917",
+        "also_reported_on": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "symbol": "GOOG",
+        "content": "2026-12-22 15:08:36 财报研究社pro：AI投资或贡献标普500近半盈利增量，放缓后谁先承压？  2026-12-22 14:21:41 JQman科技网：意大利监管机构对微软和Google的订阅服务展开调查  2026-12-22 09:28:43 硅谷宇宙：Google正式推出Antigravity原生移动应用  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222151803976e5485&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222142148a69ba0ef&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222093120a445e501&s=b"
+        ],
+        "reported_on": "2026-12-22",
+        "source_publication_date": "2026-12-22",
+        "source_report": "daily_20261222_1917",
+        "also_reported_on": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "symbol": "NVDA",
+        "content": "2026-12-22 18:54:24 浙商证券股份有限公司：物理AI行业：英伟达发布大脑+小脑协同系统 机器人长任务执行力有望提升  2026-12-22 18:43:18 智通财经网：英伟达在华业务遇阻 英特尔或迎超200亿美元AI芯片订单机会  2026-12-22 18:38:40 科创板日报：英伟达基板核心供应商：2035年的产能快订满  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612221854309509a914&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612221845089859f3a0&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222185001976ea303&s=b"
+        ],
+        "reported_on": "2026-12-22",
+        "source_publication_date": "2026-12-22",
+        "source_report": "daily_20261222_1917",
+        "also_reported_on": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "symbol": "NBIS",
+        "content": "2026-12-21 22:35:20 市场透视：Nebius集团盘中异动 早盘急速下挫5.08%报100.78美元  2026-12-17 22:30:28 智选洞察：Nebius集团创阶段新高，AI芯片需求共振获资金抢筹  2026-12-17 11:35:42 智通财经APP：投行Baird下调Nebius评级至“中性” 转而看好DigitalOcean及CoreWeave  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221223520976d45c3&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261217223118985338bd&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612171251429852807e&s=b"
+        ],
+        "reported_on": "2026-12-22",
+        "source_publication_date": "2026-12-21",
+        "source_report": "daily_20261222_1917",
+        "also_reported_on": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "symbol": "CRWV",
+        "content": "2026-12-22 07:11:00 芯研究：彻底凉了！全球算力巨头真没钱了  2026-12-22 00:24:00 财联社：伯恩斯坦：英伟达出租GPU回报或为直接销售2.17倍  2026-12-21 18:10:48 智通财经APP：“大空头”艾斯曼：CoreWeave或最终破产 详解1亿美元CDS做空策略  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222073245a69b2225&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612220515179858f026&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221184806a69a6a02&s=b"
+        ],
+        "reported_on": "2026-12-22",
+        "source_publication_date": "2026-12-22",
+        "source_report": "daily_20261222_1917",
+        "also_reported_on": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "symbol": "MSTR",
+        "content": "2026-12-22 19:01:06 金色财经：Michael Saylor：即使比特币明日跌至8美元，Strategy也不会被清算  2026-12-22 15:08:27 金色财经：韩国散户加密美股投资大转向：Bitmine买盘缩水超八成，Strategy登顶买入榜  2026-12-22 14:29:48 智通财经：南方两倍做多MSTR跌超8% 市场担忧Strategy股权融资更多用于回购优先股而非增持比特币  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222190107b628be56&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222150829976e510e&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222143819985999e5&s=b"
+        ],
+        "reported_on": "2026-12-22",
+        "source_publication_date": "2026-12-22",
+        "source_report": "daily_20261222_1917",
+        "also_reported_on": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "symbol": "TSLA",
+        "content": "2026-12-22 18:03:44 快科技：马斯克又要兑现承诺了！特斯拉反向召唤功能曝光：下车后汽车自己开回家  2026-12-22 16:51:55 中国能源网：投运刚半年，美国这处装了特斯拉Megapack的200MW储能电站起火了  2026-12-22 16:28:44 市场资讯：欧洲汽车制造商协会公布，2026年11月欧盟、欧洲自由贸易联盟及英国新车注册量同比增长7.3%，其中纯电注册量同比增长52.9%  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612221818409859ea8a&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222170331976e7de5&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222164315b62890b4&s=b"
+        ],
+        "reported_on": "2026-12-22",
+        "source_publication_date": "2026-12-22",
+        "source_report": "daily_20261222_1917",
+        "also_reported_on": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "symbol": "XPEV",
+        "content": "2026-12-22 18:15:54 金吾资讯：ACEA：11月小鹏汽车、奇瑞汽车及零跑汽车在欧盟新车注册量同比增长均超一倍  2026-12-22 18:06:32 天极车讯：小鹏Robotaxi正式开放！30万级GX大六座，比专车便宜又舒服！  2026-12-22 14:19:00 财联社：官宣一年后终落地！小鹏Robotaxi面向公众开放  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026122218163295099baa&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222184014a4469a58&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222142520976e42d4&s=b"
+        ],
+        "reported_on": "2026-12-22",
+        "source_publication_date": "2026-12-22",
+        "source_report": "daily_20261222_1917",
+        "also_reported_on": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "symbol": "MRVL",
+        "content": "2026-12-22 18:07:21 新浪财经：迈威尔科技美股盘前跌超6%  2026-12-18 23:03:43 市场透视：迈威尔科技盘中异动 早盘急速下挫3.10%  2026-12-18 08:55:39 财中社：迈威尔科技拟换股收购Lumentum，对价每股1132美元  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222180721976e9411&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261218230343976990fc&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612180857059768795d&s=b"
+        ],
+        "reported_on": "2026-12-22",
+        "source_publication_date": "2026-12-22",
+        "source_report": "daily_20261222_1917",
+        "also_reported_on": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "symbol": "NOK",
+        "content": "2026-12-22 17:30:00 5G通信：129亿！诺基亚掉队，华为拿下关键大单  2026-12-22 14:01:49 新浪财经：诺基亚与芬兰边防警卫队签署采购协议，涵盖智能连接和战术5G网  2026-12-22 08:00:00 半导体芯链：诺基亚加码6英寸磷化铟产能：从“买芯片”到“造芯片”的AI光互联豪赌！  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612221733429859dac6&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222141108976e3ea0&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612220838049508d3a4&s=b"
+        ],
+        "reported_on": "2026-12-22",
+        "source_publication_date": "2026-12-22",
+        "source_report": "daily_20261222_1917",
+        "also_reported_on": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "symbol": "COHR",
+        "content": "2026-12-21 20:02:31 Jay：Coherent Corp.：AI算力链条上，这家光器件厂正在兑现业绩  2026-12-18 00:55:11 智选洞察：Coherent Corp.日内涨10%，英伟达投资20亿订单排至2027年  2026-12-17 22:30:23 市场透视：Coherent Corp.盘中异动 股价大涨5.19%  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612212002319858678d&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261218005522a4406189&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026121722302398533844&s=b"
+        ],
+        "reported_on": "2026-12-22",
+        "source_publication_date": "2026-12-21",
+        "source_report": "daily_20261222_1917",
+        "also_reported_on": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "symbol": "TSM",
+        "content": "2026-12-22 18:33:31 智能纪元AGI：突发！台积电罕见回应芯片禁令：感觉很突兀，但国内只要合规就没影响  2026-12-22 18:01:19 格隆汇：摩根士丹利：似曾相识的2018，但贸易数据说这次不一样  2026-12-22 17:52:59 界面：台积电美股盘前跌超4%  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222184927a69bfd93&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612221801429859e492&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222175259976e8f13&s=b"
+        ],
+        "reported_on": "2026-12-22",
+        "source_publication_date": "2026-12-22",
+        "source_report": "daily_20261222_1917",
+        "also_reported_on": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "symbol": "MU",
+        "content": "2026-12-23 18:36:00 芯闻眼：外媒：美国收紧芯片管制势将进一步波及设备商及美国盟友 ASML正在评估中  2026-12-23 18:31:45 半导体芯闻：存储长约，长达七年？  2026-12-23 17:46:00 智通财经：AI智能体狂潮撞上“估值反泡沫”！场低估了机械硬盘黄金时代?  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223185741a4483630&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223184624977047f5&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223174917950b3add&s=b"
+        ],
+        "reported_on": "2026-12-23",
+        "source_publication_date": "2026-12-23",
+        "source_report": "daily_20261223_1916",
+        "also_reported_on": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "symbol": "AMD",
+        "content": "2026-12-22 22:56:36 第一财经：美股半导体、存储芯片股集体重挫，闪迪、迈威尔科技、ARM、超威半导体跌超7%  2026-12-22 22:30:04 市场透视：超威半导体盘中异动 早盘大幅下挫5.13%报479.04美元  2026-12-22 16:37:27 超能网：AMD宣布EPYC 9006 SP8服务器处理器正式投产：2027H1开始发货  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222231617976ef755&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222223005a69c418e&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026122216455595097b55&s=b"
+        ],
+        "reported_on": "2026-12-23",
+        "source_publication_date": "2026-12-22",
+        "source_report": "daily_20261223_1916",
+        "also_reported_on": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "symbol": "INTC",
+        "content": "2026-12-23 18:35:40 IT时代网：英特尔酷睿Ultra 9 4950K跑分曝光 单核领先AMD旗舰约17%  2026-12-23 18:23:02 ITBEAR科技资讯：三星英特尔联合推进AI vRAN商用 至强6芯片集成双加速  2026-12-23 17:11:09 1 ic芯网：产能已排到 2035 年  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223184129a448310a&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223182616a69d8c41&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026122317420997703229&s=b"
+        ],
+        "reported_on": "2026-12-23",
+        "source_publication_date": "2026-12-23",
+        "source_report": "daily_20261223_1916",
+        "also_reported_on": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "symbol": "GOOG",
+        "content": "2026-12-23 17:56:53 半导体产业纵横：谷歌抢HBM，份额直追英伟达  2026-12-23 16:00:00 技术商业备忘录：OpenAI来到危险边缘  2026-12-23 11:43:13 格隆汇：谷歌批量强退黑五半价Google AI Pro年付订阅，苹果渠道也没幸免，重开须付199.99美元原价  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223180921a4482652&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223174114977031bc&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223114323a69d0760&s=b"
+        ],
+        "reported_on": "2026-12-23",
+        "source_publication_date": "2026-12-23",
+        "source_report": "daily_20261223_1916",
+        "also_reported_on": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "symbol": "NVDA",
+        "content": "2026-12-23 18:52:03 财闻：国产AI芯片厂商2026：融资潮过后，迎来造血大考  2026-12-23 18:32:43 华尔街见闻：马斯克狂买2500亿美元芯片！SpaceX成英伟达最大客户  2026-12-23 18:32:00 环球市场播报：马斯克公开力挺黄仁勋的背后：2500亿的交易与定价拉锯  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223185245a44834a6&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223183059950b49ae&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223183305950b4a6e&s=b"
+        ],
+        "reported_on": "2026-12-23",
+        "source_publication_date": "2026-12-23",
+        "source_report": "daily_20261223_1916",
+        "also_reported_on": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "symbol": "NBIS",
+        "content": "2026-12-22 21:33:53 智通财经：Nebius获以色列政府7.78亿美元AI算力大单：6年租用英伟达GPU，拓宽主权AI市场  2026-12-21 22:35:20 市场透视：Nebius集团盘中异动 早盘急速下挫5.08%报100.78美元  2026-12-17 22:30:28 智选洞察：Nebius集团创阶段新高，AI芯片需求共振获资金抢筹  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222213510b628ed4f&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221223520976d45c3&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261217223118985338bd&s=b"
+        ],
+        "reported_on": "2026-12-23",
+        "source_publication_date": "2026-12-22",
+        "source_report": "daily_20261223_1916",
+        "also_reported_on": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "symbol": "CRWV",
+        "content": "2026-12-23 17:07:37 每日经济新闻：美股算力云相关股票盘前普涨 CoreWeave涨0.69%  2026-12-23 08:56:58 格隆汇：CoreWeave与Bastille合作部署无线入侵侦测系统，加强AI数据中心防线  2026-12-22 23:58:19 市场透视：CoreWeave盘中异动 急速下挫5.01%报52.11美元  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223175345a69d811a&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223085711950a80ca&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222235819b629152b&s=b"
+        ],
+        "reported_on": "2026-12-23",
+        "source_publication_date": "2026-12-23",
+        "source_report": "daily_20261223_1916",
+        "also_reported_on": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "symbol": "MSTR",
+        "content": "2026-12-23 18:24:00 环球市场播报：Strategy增持比特币，塞勒淡化量子威胁  2026-12-23 05:12:50 链捕手：美股盘后加密概念股普涨，微策略涨 2.2%，Coinbase 涨 1.6%  2026-12-23 04:54:46 市场透视：Strategy盘中异动 股价大涨5.04%报60.90美元  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223182432985b93c0&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223052338a44737f0&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223045446976f3e33&s=b"
+        ],
+        "reported_on": "2026-12-23",
+        "source_publication_date": "2026-12-23",
+        "source_report": "daily_20261223_1916",
+        "also_reported_on": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "symbol": "TSLA",
+        "content": "2026-12-23 18:56:42 华尔街见闻：明年拟狂买2500亿美元芯片？SpaceX成英伟达最大客户  2026-12-23 18:44:26 facetop智能汽车：三强合围特斯拉：电子架构的王座，还在美国手里吗  2026-12-23 18:27:00 环球市场播报：谷歌、Meta和特斯拉再度成为市场领涨股，投资者可能不得不追涨  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026122318560397704b73&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223185446950b5130&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223182822a69d8cec&s=b"
+        ],
+        "reported_on": "2026-12-23",
+        "source_publication_date": "2026-12-23",
+        "source_report": "daily_20261223_1916",
+        "also_reported_on": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "symbol": "XPEV",
+        "content": "2026-12-23 18:20:59 财联社：香港交易所信息显示，贝莱德在小鹏汽车-WH股的持股比例于12月18日从6.11%降至5.88%  2026-12-23 16:19:40 界面新闻：小鹏不只想卖车  2026-12-23 14:05:17 方得智驾：自有品牌电池会拖累销量吗？理想和小米回答“No”  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223184004a44830b2&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223163042985b6bb2&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223141227976fe5ba&s=b"
+        ],
+        "reported_on": "2026-12-23",
+        "source_publication_date": "2026-12-23",
+        "source_report": "daily_20261223_1916",
+        "also_reported_on": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "symbol": "MRVL",
+        "content": "2026-12-23 15:56:46 财中社：迈威尔拟换股收购朗美通，每股作价约1132美元  2026-12-23 00:05:00 第一财经：美股芯片股深夜暴跌，迈威尔科技跌超9%，闪迪跌7%，中概股分化，国际油价大涨  2026-12-22 22:31:26 市场透视：迈威尔科技盘中异动 早盘股价大跌7.76%  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223155737a69d5924&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223002300a69c5cd4&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222223126976eea39&s=b"
+        ],
+        "reported_on": "2026-12-23",
+        "source_publication_date": "2026-12-23",
+        "source_report": "daily_20261223_1916",
+        "also_reported_on": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "symbol": "NOK",
+        "content": "2026-12-23 16:07:02 光纤在线：诺基亚双频 Massive MIMO 在非洲完成全球首创现网部署  2026-12-23 09:25:24 未来信息动态：诺基亚与Airtel非洲激活全球首个双频FDD大规模MIMO｜工信部批复十家企业试点号码保护业务  2026-12-22 18:51:41 智通财经：AST SpaceMobile频谱拼图再进一步，诺基亚敦促FCC批准Ligado L波段上星计划  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612231607089770103f&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223093817b62997f2&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222202132a69c19ff&s=b"
+        ],
+        "reported_on": "2026-12-23",
+        "source_publication_date": "2026-12-23",
+        "source_report": "daily_20261223_1916",
+        "also_reported_on": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "symbol": "COHR",
+        "content": "2026-12-23 09:41:50 讯石光通讯网：Coherent：NPO不是过渡 是持久架构  2026-12-22 22:37:00 每日经济新闻：美股光通信板块下挫 Coherent跌超11%  2026-12-22 22:31:20 市场透视：Coherent Corp.盘中异动 股价大跌11.45%报251.95美元  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223095058976f9017&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222223948a446e480&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222223121a446e1e6&s=b"
+        ],
+        "reported_on": "2026-12-23",
+        "source_publication_date": "2026-12-23",
+        "source_report": "daily_20261223_1916",
+        "also_reported_on": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "symbol": "QUBT",
+        "content": "2026-12-23 00:10:13 市场透视：Quantum Computing Inc.盘中异动 早盘股价大跌5.02%报5.77美元  2026-12-19 04:16:07 智选洞察：Quantum Computing Inc.日内涨10%，微软提前部署PQC验证需求  2026-12-03 23:26:26 智选洞察：Quantum Computing Inc.日内大涨，NSA催化量子安全迁移利好  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223001013950a08f3&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261219041619b6242740&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026120323263798d7b4f4&s=b"
+        ],
+        "reported_on": "2026-12-23",
+        "source_publication_date": "2026-12-23",
+        "source_report": "daily_20261223_1916",
+        "also_reported_on": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "symbol": "TSM",
+        "content": "2026-12-23 18:19:51 Ofweek维科网：Q3全球晶圆代工: 水涨船高，各渡其河  2026-12-23 17:15:02 盖世汽车网：【2026地平线技术生态大会】台积电罗镇球：先进工艺助力AI时代智能汽车新征程  2026-12-23 15:40:38 IT时代网：三季度晶圆代工2.0营收1094亿美元 台积电占四成以上  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223182050950b45ef&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223180609950b403c&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223154633950b0e3e&s=b"
+        ],
+        "reported_on": "2026-12-23",
+        "source_publication_date": "2026-12-23",
+        "source_report": "daily_20261223_1916",
+        "also_reported_on": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "symbol": "MU",
+        "content": "美光科技成Wolfspeed二股东，战略投资2亿美元落地；美光科技完成对Wolfspeed的2亿美元股权投资 持股比例达9.6%（标题不等于已验证的上涨因果）。",
+        "urls": [],
+        "reported_on": "2026-12-24",
+        "source_publication_date": null,
+        "source_report": "daily_20261224_1907",
+        "also_reported_on": [
+          "2026-12-24"
+        ]
+      },
+      {
+        "symbol": "AMD",
+        "content": "微软将于2027年1月升级Win11本地AI模型至Aion 1.0；无需超越英伟达! AMD依托AI GPU“第二供应商”战略冲刺万亿美元市值，剑指700美元新高（标题不等于已验证的上涨因果）。",
+        "urls": [],
+        "reported_on": "2026-12-24",
+        "source_publication_date": null,
+        "source_report": "daily_20261224_1907",
+        "also_reported_on": [
+          "2026-12-24"
+        ]
+      },
+      {
+        "symbol": "INTC",
+        "content": "联想携手中国电信国际公司与英特尔，共建中资出海 AI 能力；中国市场，可能成为英特尔重返AI牌桌的机会（标题不等于已验证的上涨因果）。",
+        "urls": [],
+        "reported_on": "2026-12-24",
+        "source_publication_date": null,
+        "source_report": "daily_20261224_1907",
+        "also_reported_on": [
+          "2026-12-24"
+        ]
+      },
+      {
+        "symbol": "GOOG",
+        "content": "意大利竞争与监管局调查谷歌、微软，分别针对 Gemini 与 XBOX Game Pass；大摩2027机器人年鉴：算力瓶颈倒逼大模型“上岸”，物理AI成科技巨头终极消费级入口（标题不等于已验证的上涨因果）。",
+        "urls": [],
+        "reported_on": "2026-12-24",
+        "source_publication_date": null,
+        "source_report": "daily_20261224_1907",
+        "also_reported_on": [
+          "2026-12-24"
+        ]
+      },
+      {
+        "symbol": "NVDA",
+        "content": "拆解协创算力转型：从卖卡，到造Token与喂养物理世界；英伟达 2026 投资图鉴：投出 700 亿，收益几何？跟投者赚钱吗？（标题不等于已验证的上涨因果）。",
+        "urls": [],
+        "reported_on": "2026-12-24",
+        "source_publication_date": null,
+        "source_report": "daily_20261224_1907",
+        "also_reported_on": [
+          "2026-12-24"
+        ]
+      },
+      {
+        "symbol": "NBIS",
+        "content": "Nebius获以色列政府7.78亿美元AI算力大单：6年租用英伟达GPU，拓宽主权AI市场（标题不等于已验证的上涨因果）。",
+        "urls": [],
+        "reported_on": "2026-12-24",
+        "source_publication_date": null,
+        "source_report": "daily_20261224_1907",
+        "also_reported_on": [
+          "2026-12-24"
+        ]
+      },
+      {
+        "symbol": "CRWV",
+        "content": "订单是未来的，利息是现在的——CoreWeave的错配难题；100 万美元买 2.9 倍 token：CoreWeave 算了一笔 AI 云成本账（标题不等于已验证的上涨因果）。",
+        "urls": [],
+        "reported_on": "2026-12-24",
+        "source_publication_date": null,
+        "source_report": "daily_20261224_1907",
+        "also_reported_on": [
+          "2026-12-24"
+        ]
+      },
+      {
+        "symbol": "CRCL",
+        "content": "本轮未抓到该标的的新增新闻。",
+        "urls": [],
+        "reported_on": "2026-12-24",
+        "source_publication_date": null,
+        "source_report": "daily_20261224_1907",
+        "also_reported_on": [
+          "2026-12-24"
+        ]
+      },
+      {
+        "symbol": "MSTR",
+        "content": "Strategy盘前涨逾3% 机构称当前比特币量子风险更多为舆论层面问题；比特币 2027 年展望：ETF 资金撤退、Strategy 被迫卖币、矿企转向 AI，谁来接棒买入？（标题不等于已验证的上涨因果）。",
+        "urls": [],
+        "reported_on": "2026-12-24",
+        "source_publication_date": null,
+        "source_report": "daily_20261224_1907",
+        "also_reported_on": [
+          "2026-12-24"
+        ]
+      },
+      {
+        "symbol": "TSLA",
+        "content": "特斯拉首次向个人客户交付“赛博出租车”；市场消息：特斯拉获准在中国台湾开展智能辅助驾驶系统道路测试。（标题不等于已验证的上涨因果）。",
+        "urls": [],
+        "reported_on": "2026-12-24",
+        "source_publication_date": null,
+        "source_report": "daily_20261224_1907",
+        "also_reported_on": [
+          "2026-12-24"
+        ]
+      },
+      {
+        "symbol": "XPEV",
+        "content": "小鹏集团顾宏地，减持套现约7930万港元；小鹏顾宏地减持 200 万股，当日图灵芯片拆分传闻下股价涨 13%（标题不等于已验证的上涨因果）。",
+        "urls": [],
+        "reported_on": "2026-12-24",
+        "source_publication_date": null,
+        "source_report": "daily_20261224_1907",
+        "also_reported_on": [
+          "2026-12-24"
+        ]
+      },
+      {
+        "symbol": "MRVL",
+        "content": "美FTC再向迈威尔科技和Lumentum发出资料要求，延长反垄断审查；财联社12月23日电，美股光通信板块盘初普跌，Coherent跌超3%，迈威尔科技、Lumentum跌超2%。（标题不等于已验证的上涨因果）。",
+        "urls": [],
+        "reported_on": "2026-12-24",
+        "source_publication_date": null,
+        "source_report": "daily_20261224_1907",
+        "also_reported_on": [
+          "2026-12-24"
+        ]
+      },
+      {
+        "symbol": "NOK",
+        "content": "RapidAPI从诺基亚收购API市场业务独立运营；商务部：中国不是欧洲面临问题的制造者，而是解决问题的同路人（标题不等于已验证的上涨因果）。",
+        "urls": [],
+        "reported_on": "2026-12-24",
+        "source_publication_date": null,
+        "source_report": "daily_20261224_1907",
+        "also_reported_on": [
+          "2026-12-24"
+        ]
+      },
+      {
+        "symbol": "COHR",
+        "content": "财联社12月23日电，美股光通信板块盘初普跌，Coherent跌超3%，迈威尔科技、Lumentum跌超2%。；Coherent：NPO不是过渡 是持久架构（标题不等于已验证的上涨因果）。",
+        "urls": [],
+        "reported_on": "2026-12-24",
+        "source_publication_date": null,
+        "source_report": "daily_20261224_1907",
+        "also_reported_on": [
+          "2026-12-24"
+        ]
+      },
+      {
+        "symbol": "QUBT",
+        "content": "Quantum Computing Inc.盘中异动 早盘股价大跌5.02%报5.77美元；Quantum Computing Inc.日内涨10%，微软提前部署PQC验证需求（标题不等于已验证的上涨因果）。",
+        "urls": [],
+        "reported_on": "2026-12-24",
+        "source_publication_date": null,
+        "source_report": "daily_20261224_1907",
+        "also_reported_on": [
+          "2026-12-24"
+        ]
+      },
+      {
+        "symbol": "BE",
+        "content": "Bloom Energy盘中异动 大幅上涨5.01%（标题不等于已验证的上涨因果）。",
+        "urls": [],
+        "reported_on": "2026-12-24",
+        "source_publication_date": null,
+        "source_report": "daily_20261224_1907",
+        "also_reported_on": [
+          "2026-12-24"
+        ]
+      },
+      {
+        "symbol": "TSM",
+        "content": "特朗普施压台积电、礼来等企业，芯片厂18个月未完工将征税，药企不建厂最高200%关税；台积电不断拓宽制造边界的背后, 暗藏野心（标题不等于已验证的上涨因果）。",
+        "urls": [],
+        "reported_on": "2026-12-24",
+        "source_publication_date": null,
+        "source_report": "daily_20261224_1907",
+        "also_reported_on": [
+          "2026-12-24"
+        ]
+      },
+      {
+        "symbol": "MU",
+        "content": "2026年涨完2027年接着涨, “手机等等党”输麻了；DDR5现货跌破合约价！（标题不等于已验证的涨跌因果）。",
+        "urls": [],
+        "reported_on": "2026-12-25",
+        "source_publication_date": null,
+        "source_report": "daily_20261225_1920",
+        "also_reported_on": [
+          "2026-12-25"
+        ]
+      },
+      {
+        "symbol": "AMD",
+        "content": "特朗普称将签署芯片管制法案 虽持保留态度但“不会否决” 芯片股指跌幅扩大；微软将于2027年1月升级Win11本地AI模型至Aion 1.0（标题不等于已验证的涨跌因果）。",
+        "urls": [],
+        "reported_on": "2026-12-25",
+        "source_publication_date": null,
+        "source_report": "daily_20261225_1920",
+        "also_reported_on": [
+          "2026-12-25"
+        ]
+      },
+      {
+        "symbol": "INTC",
+        "content": "英特尔220亿美元中国AI芯片意向单，本质是一张零成本看涨期权；背面供电怎么做？台积电 A16、Intel 18A-P 与三星 SF2P 的三种选择（标题不等于已验证的涨跌因果）。",
+        "urls": [],
+        "reported_on": "2026-12-25",
+        "source_publication_date": null,
+        "source_report": "daily_20261225_1920",
+        "also_reported_on": [
+          "2026-12-25"
+        ]
+      },
+      {
+        "symbol": "GOOG",
+        "content": "谷歌开始打出Agent组合拳：Alphabet正在迎来AI商业化的关键转折；沃尔玛计划2027年初完成Apple Pay线上支付推广（标题不等于已验证的涨跌因果）。",
+        "urls": [],
+        "reported_on": "2026-12-25",
+        "source_publication_date": null,
+        "source_report": "daily_20261225_1920",
+        "also_reported_on": [
+          "2026-12-25"
+        ]
+      },
+      {
+        "symbol": "NVDA",
+        "content": "大成研究；英伟达或于明年1月CES发布RTX 60系列 旗舰6090/6080最快2月上市（标题不等于已验证的涨跌因果）。",
+        "urls": [],
+        "reported_on": "2026-12-25",
+        "source_publication_date": null,
+        "source_report": "daily_20261225_1920",
+        "also_reported_on": [
+          "2026-12-25"
+        ]
+      },
+      {
+        "symbol": "NBIS",
+        "content": "Nebius获以色列政府7.78亿美元AI算力大单：6年租用英伟达GPU，拓宽主权AI市场（标题不等于已验证的涨跌因果）。",
+        "urls": [],
+        "reported_on": "2026-12-25",
+        "source_publication_date": null,
+        "source_report": "daily_20261225_1920",
+        "also_reported_on": [
+          "2026-12-25"
+        ]
+      },
+      {
+        "symbol": "CRWV",
+        "content": "科技投资大佬出手！重新买入英伟达、CoreWeave；订单是未来的，利息是现在的——CoreWeave的错配难题（标题不等于已验证的涨跌因果）。",
+        "urls": [],
+        "reported_on": "2026-12-25",
+        "source_publication_date": null,
+        "source_report": "daily_20261225_1920",
+        "also_reported_on": [
+          "2026-12-25"
+        ]
+      },
+      {
+        "symbol": "CRCL",
+        "content": "今日无相关新闻（标题不等于已验证的涨跌因果）。",
+        "urls": [],
+        "reported_on": "2026-12-25",
+        "source_publication_date": null,
+        "source_report": "daily_20261225_1920",
+        "also_reported_on": [
+          "2026-12-25"
+        ]
+      },
+      {
+        "symbol": "MSTR",
+        "content": "美股盘后加密概念股普跌，微策略跌 1.9%，Circle 跌 1.1%；加密货币概念股普涨 Strategy升近4% 美财政部发布GENIUS法案州稳定币监管最终规则（标题不等于已验证的涨跌因果）。",
+        "urls": [],
+        "reported_on": "2026-12-25",
+        "source_publication_date": null,
+        "source_report": "daily_20261225_1920",
+        "also_reported_on": [
+          "2026-12-25"
+        ]
+      },
+      {
+        "symbol": "TSLA",
+        "content": "马斯克又出手！收购百年机床厂，为了Optimus量产？；专访｜全球首位Cybercab私人车主：下单决定只用了5分钟，希望2027年可以接入Robotaxi网络，让它帮我赚钱（标题不等于已验证的涨跌因果）。",
+        "urls": [],
+        "reported_on": "2026-12-25",
+        "source_publication_date": null,
+        "source_report": "daily_20261225_1920",
+        "also_reported_on": [
+          "2026-12-25"
+        ]
+      },
+      {
+        "symbol": "XPEV",
+        "content": "智驾三雄争霸：谁将定义下一代自动驾驶？；21独家｜冲刺量产，小鹏机器人人才集结，明年研发团队破千人（标题不等于已验证的涨跌因果）。",
+        "urls": [],
+        "reported_on": "2026-12-25",
+        "source_publication_date": null,
+        "source_report": "daily_20261225_1920",
+        "also_reported_on": [
+          "2026-12-25"
+        ]
+      },
+      {
+        "symbol": "MRVL",
+        "content": "2026 海外光通信盘点：争抢磷化铟激光器产能的一年；迈威尔科技盘中异动 股价大跌3.00%（标题不等于已验证的涨跌因果）。",
+        "urls": [],
+        "reported_on": "2026-12-25",
+        "source_publication_date": null,
+        "source_report": "daily_20261225_1920",
+        "also_reported_on": [
+          "2026-12-25"
+        ]
+      },
+      {
+        "symbol": "NOK",
+        "content": "诺基亚通信42万元中标上海信网公司EVPN网络维护服务；明年扩内需的重点方向有哪些（标题不等于已验证的涨跌因果）。",
+        "urls": [],
+        "reported_on": "2026-12-25",
+        "source_publication_date": null,
+        "source_report": "daily_20261225_1920",
+        "also_reported_on": [
+          "2026-12-25"
+        ]
+      },
+      {
+        "symbol": "COHR",
+        "content": "Coherent：NPO不是过渡 是持久架构（标题不等于已验证的涨跌因果）。",
+        "urls": [],
+        "reported_on": "2026-12-25",
+        "source_publication_date": null,
+        "source_report": "daily_20261225_1920",
+        "also_reported_on": [
+          "2026-12-25"
+        ]
+      },
+      {
+        "symbol": "QUBT",
+        "content": "Quantum Computing Inc.盘中异动 早盘股价大跌5.02%报5.77美元（标题不等于已验证的涨跌因果）。",
+        "urls": [],
+        "reported_on": "2026-12-25",
+        "source_publication_date": null,
+        "source_report": "daily_20261225_1920",
+        "also_reported_on": [
+          "2026-12-25"
+        ]
+      },
+      {
+        "symbol": "BE",
+        "content": "瑞穗预计2027年开局延续震荡 首选Bloom Energy并看好博通；Bloom Energy盘中异动 大幅上涨5.01%（标题不等于已验证的涨跌因果）。",
+        "urls": [],
+        "reported_on": "2026-12-25",
+        "source_publication_date": null,
+        "source_report": "daily_20261225_1920",
+        "also_reported_on": [
+          "2026-12-25"
+        ]
+      },
+      {
+        "symbol": "TSM",
+        "content": "英伟达RTX 60系新显卡爆料密集涌现！两周后会有惊喜吗？；芯片大事件汇总（12月25日）（标题不等于已验证的涨跌因果）。",
+        "urls": [],
+        "reported_on": "2026-12-25",
+        "source_publication_date": null,
+        "source_report": "daily_20261225_1920",
+        "also_reported_on": [
+          "2026-12-25"
+        ]
+      }
+    ],
+    "crypto_snapshots": [
+      {
+        "date": "2026-12-18",
+        "generated_at": "2026-12-18T11:19:49.467716",
+        "source": "j4y-production.up.railway.app",
+        "source_file": "/data/workspace/web3-archive/digests/2026-12-18.json",
+        "BTC": 44587.0,
+        "ETH": 1440.0,
+        "fear_greed": 6
+      },
+      {
+        "date": "2026-12-21",
+        "generated_at": "2026-12-21T08:14:59.863125",
+        "source": "j4y-production.up.railway.app",
+        "source_file": "/data/workspace/web3-archive/digests/2026-12-21.json",
+        "BTC": 45863.0,
+        "ETH": 1515.0,
+        "fear_greed": 8
+      },
+      {
+        "date": "2026-12-22",
+        "generated_at": "2026-12-22T09:04:38.678679",
+        "source": "j4y-production.up.railway.app",
+        "source_file": "/data/workspace/web3-archive/digests/2026-12-22.json",
+        "BTC": 45524.0,
+        "ETH": 1473.0,
+        "fear_greed": 7
+      },
+      {
+        "date": "2026-12-23",
+        "generated_at": "2026-12-23T09:49:29.299029",
+        "source": "j4y-production.up.railway.app",
+        "source_file": "/data/workspace/web3-archive/digests/2026-12-23.json",
+        "BTC": 47124.0,
+        "ETH": 1518.0,
+        "fear_greed": 9
+      },
+      {
+        "date": "2026-12-25",
+        "generated_at": "2026-12-25T11:16:41.584811",
+        "source": "j4y-production.up.railway.app",
+        "source_file": "/data/workspace/web3-archive/digests/2026-12-25.json",
+        "BTC": 50126.0,
+        "ETH": 1607.0,
+        "fear_greed": 13
+      }
+    ],
+    "original_fetch_meta": {
+      "session": "weekend_afterhours",
+      "session_label": "周末休市 → 获取周五收盘+盘后",
+      "extended_type": "afterhours",
+      "bj_time": "2026-12-26 20:10:15 CST",
+      "et_time": "2026-12-26 08:10:15 EDT",
+      "bj_weekday": 5
+    },
+    "source_fetched_at": "2026-12-26 20:10:15 CST",
+    "source_et_time_corrected": "2026-12-26T07:10:15-05:00",
+    "historical_crosscheck": "All archived close/pct pairs (4 trading days x 17 stocks + 12-18 baseline) and 17 latest quotes verified against current historical kline. Previous Friday verified against archived weekly report. QUBT pct rounding differs by <=0.10pp and is documented.",
+    "signal_date_rule": "regular signals use actual close day; premarket signals use report day; dedup by ET day + symbol + signal kind; weekend fetch signals mapped to last trading day 12-24",
+    "historical_data": [
+      {
+        "symbol": "MU",
+        "date": "2026-12-24",
+        "open": 765.02,
+        "last": 760.19,
+        "change_pct": -1.4059115728311373
+      },
+      {
+        "symbol": "MU",
+        "date": "2026-12-23",
+        "open": 760.97,
+        "last": 771.03,
+        "change_pct": -0.3734236096754169
+      },
+      {
+        "symbol": "MU",
+        "date": "2026-12-22",
+        "open": 758.28,
+        "last": 773.92,
+        "change_pct": -3.260000000000005
+      },
+      {
+        "symbol": "MU",
+        "date": "2026-12-21",
+        "open": 803.49,
+        "last": 800.0,
+        "change_pct": -0.7899599439463278
+      },
+      {
+        "symbol": "MU",
+        "date": "2026-12-18",
+        "open": 797.88,
+        "last": 806.37,
+        "change_pct": -6.2153266419325135
+      },
+      {
+        "symbol": "MU",
+        "date": "2026-12-17",
+        "open": 816.65,
+        "last": 859.81,
+        "change_pct": 7.236308759151397
+      },
+      {
+        "symbol": "MU",
+        "date": "2026-12-16",
+        "open": 788.44,
+        "last": 801.79,
+        "change_pct": 7.874767914323383
+      },
+      {
+        "symbol": "MU",
+        "date": "2026-12-15",
+        "open": 757.4,
+        "last": 743.26,
+        "change_pct": 0.4880686811329702
+      },
+      {
+        "symbol": "CRWV",
+        "date": "2026-12-24",
+        "open": 55.67,
+        "last": 57.05,
+        "change_pct": 2.350197344815205
+      },
+      {
+        "symbol": "CRWV",
+        "date": "2026-12-23",
+        "open": 51.88,
+        "last": 55.74,
+        "change_pct": 6.638607231681651
+      },
+      {
+        "symbol": "CRWV",
+        "date": "2026-12-22",
+        "open": 53.0,
+        "last": 52.27,
+        "change_pct": -4.721108275610638
+      },
+      {
+        "symbol": "CRWV",
+        "date": "2026-12-21",
+        "open": 57.3,
+        "last": 54.86,
+        "change_pct": -1.1709601873536275
+      },
+      {
+        "symbol": "CRWV",
+        "date": "2026-12-18",
+        "open": 50.44,
+        "last": 55.51,
+        "change_pct": 7.55667506297229
+      },
+      {
+        "symbol": "CRWV",
+        "date": "2026-12-17",
+        "open": 49.98,
+        "last": 51.61,
+        "change_pct": 9.435962680237497
+      },
+      {
+        "symbol": "CRWV",
+        "date": "2026-12-16",
+        "open": 43.75,
+        "last": 47.16,
+        "change_pct": 14.35499515033946
+      },
+      {
+        "symbol": "CRWV",
+        "date": "2026-12-15",
+        "open": 40.25,
+        "last": 41.24,
+        "change_pct": 4.273072060682693
+      },
+      {
+        "symbol": "CRCL",
+        "date": "2026-12-24",
+        "open": 48.45,
+        "last": 47.91,
+        "change_pct": 2.3280649295172924
+      },
+      {
+        "symbol": "CRCL",
+        "date": "2026-12-23",
+        "open": 46.2,
+        "last": 46.82,
+        "change_pct": 0.4936681691350008
+      },
+      {
+        "symbol": "CRCL",
+        "date": "2026-12-22",
+        "open": 45.8,
+        "last": 46.59,
+        "change_pct": 0.887830229536604
+      },
+      {
+        "symbol": "CRCL",
+        "date": "2026-12-21",
+        "open": 45.78,
+        "last": 46.18,
+        "change_pct": 1.3163668275559488
+      },
+      {
+        "symbol": "CRCL",
+        "date": "2026-12-18",
+        "open": 42.85,
+        "last": 45.58,
+        "change_pct": 1.604993312527862
+      },
+      {
+        "symbol": "CRCL",
+        "date": "2026-12-17",
+        "open": 42.38,
+        "last": 44.86,
+        "change_pct": 10.19405551461557
+      },
+      {
+        "symbol": "CRCL",
+        "date": "2026-12-16",
+        "open": 40.4,
+        "last": 40.71,
+        "change_pct": -0.1471670345842587
+      },
+      {
+        "symbol": "CRCL",
+        "date": "2026-12-15",
+        "open": 43.08,
+        "last": 40.77,
+        "change_pct": -5.951557093425602
+      },
+      {
+        "symbol": "MSTR",
+        "date": "2026-12-24",
+        "open": 63.86,
+        "last": 65.9,
+        "change_pct": 7.31151278293439
+      },
+      {
+        "symbol": "MSTR",
+        "date": "2026-12-23",
+        "open": 60.9,
+        "last": 61.41,
+        "change_pct": -0.16257519102585177
+      },
+      {
+        "symbol": "MSTR",
+        "date": "2026-12-22",
+        "open": 58.12,
+        "last": 61.51,
+        "change_pct": 6.088306312521562
+      },
+      {
+        "symbol": "MSTR",
+        "date": "2026-12-21",
+        "open": 58.53,
+        "last": 57.98,
+        "change_pct": -1.978021978021981
+      },
+      {
+        "symbol": "MSTR",
+        "date": "2026-12-18",
+        "open": 55.43,
+        "last": 59.15,
+        "change_pct": 0.5952380952380977
+      },
+      {
+        "symbol": "MSTR",
+        "date": "2026-12-17",
+        "open": 56.66,
+        "last": 58.8,
+        "change_pct": 9.640126794704445
+      },
+      {
+        "symbol": "MSTR",
+        "date": "2026-12-16",
+        "open": 55.19,
+        "last": 53.63,
+        "change_pct": -5.514446793516553
+      },
+      {
+        "symbol": "MSTR",
+        "date": "2026-12-15",
+        "open": 58.39,
+        "last": 56.76,
+        "change_pct": -3.878069432684165
+      },
+      {
+        "symbol": "TSLA",
+        "date": "2026-12-24",
+        "open": 399.25,
+        "last": 393.52,
+        "change_pct": -0.12689711182173494
+      },
+      {
+        "symbol": "TSLA",
+        "date": "2026-12-23",
+        "open": 391.64,
+        "last": 394.02,
+        "change_pct": 0.4742962056303439
+      },
+      {
+        "symbol": "TSLA",
+        "date": "2026-12-22",
+        "open": 387.29,
+        "last": 392.16,
+        "change_pct": 0.1583490831077296
+      },
+      {
+        "symbol": "TSLA",
+        "date": "2026-12-21",
+        "open": 401.61,
+        "last": 391.54,
+        "change_pct": -0.4550886024457742
+      },
+      {
+        "symbol": "TSLA",
+        "date": "2026-12-18",
+        "open": 375.5,
+        "last": 393.33,
+        "change_pct": 4.600696752918654
+      },
+      {
+        "symbol": "TSLA",
+        "date": "2026-12-17",
+        "open": 373.05,
+        "last": 376.03,
+        "change_pct": 3.429970293761682
+      },
+      {
+        "symbol": "TSLA",
+        "date": "2026-12-16",
+        "open": 371.49,
+        "last": 363.56,
+        "change_pct": -0.7154951116937038
+      },
+      {
+        "symbol": "TSLA",
+        "date": "2026-12-15",
+        "open": 375.69,
+        "last": 366.18,
+        "change_pct": 0.9956698016934699
+      },
+      {
+        "symbol": "INTC",
+        "date": "2026-12-24",
+        "open": 57.61,
+        "last": 57.07,
+        "change_pct": -1.6034482758620687
+      },
+      {
+        "symbol": "INTC",
+        "date": "2026-12-23",
+        "open": 55.95,
+        "last": 58.0,
+        "change_pct": 1.9869878670652412
+      },
+      {
+        "symbol": "INTC",
+        "date": "2026-12-22",
+        "open": 57.19,
+        "last": 56.87,
+        "change_pct": -3.93581081081082
+      },
+      {
+        "symbol": "INTC",
+        "date": "2026-12-21",
+        "open": 58.18,
+        "last": 59.2,
+        "change_pct": 0.680272108843547
+      },
+      {
+        "symbol": "INTC",
+        "date": "2026-12-18",
+        "open": 57.2,
+        "last": 58.8,
+        "change_pct": 0.35842293906808964
+      },
+      {
+        "symbol": "INTC",
+        "date": "2026-12-17",
+        "open": 54.93,
+        "last": 58.59,
+        "change_pct": 9.207828518173356
+      },
+      {
+        "symbol": "INTC",
+        "date": "2026-12-16",
+        "open": 54.05,
+        "last": 53.65,
+        "change_pct": 4.540140296180823
+      },
+      {
+        "symbol": "INTC",
+        "date": "2026-12-15",
+        "open": 52.15,
+        "last": 51.32,
+        "change_pct": -1.0412649440802142
+      },
+      {
+        "symbol": "NVDA",
+        "date": "2026-12-24",
+        "open": 140.02,
+        "last": 141.83,
+        "change_pct": 0.7243803707123146
+      },
+      {
+        "symbol": "NVDA",
+        "date": "2026-12-23",
+        "open": 133.91,
+        "last": 140.81,
+        "change_pct": 4.357815163418064
+      },
+      {
+        "symbol": "NVDA",
+        "date": "2026-12-22",
+        "open": 134.9,
+        "last": 134.93,
+        "change_pct": -4.602658371040717
+      },
+      {
+        "symbol": "NVDA",
+        "date": "2026-12-21",
+        "open": 145.02,
+        "last": 141.44,
+        "change_pct": 0.1557852995326433
+      },
+      {
+        "symbol": "NVDA",
+        "date": "2026-12-18",
+        "open": 137.69,
+        "last": 141.22,
+        "change_pct": 2.5041736227044993
+      },
+      {
+        "symbol": "NVDA",
+        "date": "2026-12-17",
+        "open": 130.41,
+        "last": 137.77,
+        "change_pct": 11.75373134328359
+      },
+      {
+        "symbol": "NVDA",
+        "date": "2026-12-16",
+        "open": 121.57,
+        "last": 123.28,
+        "change_pct": 3.4054688810602265
+      },
+      {
+        "symbol": "NVDA",
+        "date": "2026-12-15",
+        "open": 123.14,
+        "last": 119.22,
+        "change_pct": -3.5592946125222498
+      },
+      {
+        "symbol": "AMD",
+        "date": "2026-12-24",
+        "open": 484.7,
+        "last": 481.1,
+        "change_pct": -1.337106763463349
+      },
+      {
+        "symbol": "AMD",
+        "date": "2026-12-23",
+        "open": 470.0,
+        "last": 487.62,
+        "change_pct": 2.5187116306450297
+      },
+      {
+        "symbol": "AMD",
+        "date": "2026-12-22",
+        "open": 479.3,
+        "last": 475.64,
+        "change_pct": -5.802669624113759
+      },
+      {
+        "symbol": "AMD",
+        "date": "2026-12-21",
+        "open": 506.34,
+        "last": 504.94,
+        "change_pct": -1.5404414632244041
+      },
+      {
+        "symbol": "AMD",
+        "date": "2026-12-18",
+        "open": 502.1,
+        "last": 512.84,
+        "change_pct": 1.1159746046768455
+      },
+      {
+        "symbol": "AMD",
+        "date": "2026-12-17",
+        "open": 473.09,
+        "last": 507.18,
+        "change_pct": 11.60303663769392
+      },
+      {
+        "symbol": "AMD",
+        "date": "2026-12-16",
+        "open": 444.71,
+        "last": 454.45,
+        "change_pct": 9.297962913970986
+      },
+      {
+        "symbol": "AMD",
+        "date": "2026-12-15",
+        "open": 410.59,
+        "last": 415.79,
+        "change_pct": 1.784577723378218
+      },
+      {
+        "symbol": "GOOG",
+        "date": "2026-12-24",
+        "open": 287.22,
+        "last": 289.2,
+        "change_pct": 1.2959719789842343
+      },
+      {
+        "symbol": "GOOG",
+        "date": "2026-12-23",
+        "open": 285.85,
+        "last": 285.5,
+        "change_pct": -0.18180546814907414
+      },
+      {
+        "symbol": "GOOG",
+        "date": "2026-12-22",
+        "open": 283.57,
+        "last": 286.02,
+        "change_pct": 0.05247140308531054
+      },
+      {
+        "symbol": "GOOG",
+        "date": "2026-12-21",
+        "open": 290.15,
+        "last": 285.87,
+        "change_pct": 2.6057930440400523
+      },
+      {
+        "symbol": "GOOG",
+        "date": "2026-12-18",
+        "open": 274.77,
+        "last": 278.61,
+        "change_pct": 1.2060009444585684
+      },
+      {
+        "symbol": "GOOG",
+        "date": "2026-12-17",
+        "open": 267.03,
+        "last": 275.29,
+        "change_pct": 5.0885631394106134
+      },
+      {
+        "symbol": "GOOG",
+        "date": "2026-12-16",
+        "open": 259.88,
+        "last": 261.96,
+        "change_pct": 1.174107832535132
+      },
+      {
+        "symbol": "GOOG",
+        "date": "2026-12-15",
+        "open": 264.8,
+        "last": 258.92,
+        "change_pct": -1.5663017031630186
+      },
+      {
+        "symbol": "NBIS",
+        "date": "2026-12-24",
+        "open": 94.85,
+        "last": 95.17,
+        "change_pct": -0.1468890987304591
+      },
+      {
+        "symbol": "NBIS",
+        "date": "2026-12-23",
+        "open": 91.91,
+        "last": 95.31,
+        "change_pct": 2.450822315382136
+      },
+      {
+        "symbol": "NBIS",
+        "date": "2026-12-22",
+        "open": 95.75,
+        "last": 93.03,
+        "change_pct": -6.380195229948679
+      },
+      {
+        "symbol": "NBIS",
+        "date": "2026-12-21",
+        "open": 106.33,
+        "last": 99.37,
+        "change_pct": -6.404822454554014
+      },
+      {
+        "symbol": "NBIS",
+        "date": "2026-12-18",
+        "open": 100.25,
+        "last": 106.17,
+        "change_pct": 3.7424272034395134
+      },
+      {
+        "symbol": "NBIS",
+        "date": "2026-12-17",
+        "open": 99.55,
+        "last": 102.34,
+        "change_pct": 9.571734475374729
+      },
+      {
+        "symbol": "NBIS",
+        "date": "2026-12-16",
+        "open": 89.52,
+        "last": 93.4,
+        "change_pct": 9.150403178684135
+      },
+      {
+        "symbol": "NBIS",
+        "date": "2026-12-15",
+        "open": 86.91,
+        "last": 85.57,
+        "change_pct": 1.3862559241706012
+      },
+      {
+        "symbol": "XPEV",
+        "date": "2026-12-24",
+        "open": 9.69,
+        "last": 9.63,
+        "change_pct": 1.6895459345300963
+      },
+      {
+        "symbol": "XPEV",
+        "date": "2026-12-23",
+        "open": 9.67,
+        "last": 9.47,
+        "change_pct": -4.34343434343434
+      },
+      {
+        "symbol": "XPEV",
+        "date": "2026-12-22",
+        "open": 9.88,
+        "last": 9.9,
+        "change_pct": -1.785714285714283
+      },
+      {
+        "symbol": "XPEV",
+        "date": "2026-12-21",
+        "open": 10.08,
+        "last": 10.08,
+        "change_pct": 7.807486631016047
+      },
+      {
+        "symbol": "XPEV",
+        "date": "2026-12-18",
+        "open": 8.88,
+        "last": 9.35,
+        "change_pct": 6.009070294784573
+      },
+      {
+        "symbol": "XPEV",
+        "date": "2026-12-17",
+        "open": 8.81,
+        "last": 8.82,
+        "change_pct": 2.320185614849201
+      },
+      {
+        "symbol": "XPEV",
+        "date": "2026-12-16",
+        "open": 8.8,
+        "last": 8.62,
+        "change_pct": -3.254769921436598
+      },
+      {
+        "symbol": "XPEV",
+        "date": "2026-12-15",
+        "open": 9.0,
+        "last": 8.91,
+        "change_pct": -3.362255965292847
+      },
+      {
+        "symbol": "MRVL",
+        "date": "2026-12-24",
+        "open": 162.62,
+        "last": 160.61,
+        "change_pct": -2.41220075343298
+      },
+      {
+        "symbol": "MRVL",
+        "date": "2026-12-23",
+        "open": 158.0,
+        "last": 164.58,
+        "change_pct": 1.888194143502762
+      },
+      {
+        "symbol": "MRVL",
+        "date": "2026-12-22",
+        "open": 164.35,
+        "last": 161.53,
+        "change_pct": -7.644368210405948
+      },
+      {
+        "symbol": "MRVL",
+        "date": "2026-12-21",
+        "open": 174.64,
+        "last": 174.9,
+        "change_pct": -0.17123287671231904
+      },
+      {
+        "symbol": "MRVL",
+        "date": "2026-12-18",
+        "open": 172.31,
+        "last": 175.2,
+        "change_pct": -0.8432848491708694
+      },
+      {
+        "symbol": "MRVL",
+        "date": "2026-12-17",
+        "open": 165.11,
+        "last": 176.69,
+        "change_pct": 11.021049324536596
+      },
+      {
+        "symbol": "MRVL",
+        "date": "2026-12-16",
+        "open": 157.65,
+        "last": 159.15,
+        "change_pct": 6.697506033789226
+      },
+      {
+        "symbol": "MRVL",
+        "date": "2026-12-15",
+        "open": 150.07,
+        "last": 149.16,
+        "change_pct": 1.1185682326621962
+      },
+      {
+        "symbol": "NOK",
+        "date": "2026-12-24",
+        "open": 8.25,
+        "last": 8.28,
+        "change_pct": -0.12062726176115546
+      },
+      {
+        "symbol": "NOK",
+        "date": "2026-12-23",
+        "open": 8.12,
+        "last": 8.29,
+        "change_pct": 1.5931372549019485
+      },
+      {
+        "symbol": "NOK",
+        "date": "2026-12-22",
+        "open": 8.12,
+        "last": 8.16,
+        "change_pct": -2.508960573476692
+      },
+      {
+        "symbol": "NOK",
+        "date": "2026-12-21",
+        "open": 8.42,
+        "last": 8.37,
+        "change_pct": 0.23952095808382726
+      },
+      {
+        "symbol": "NOK",
+        "date": "2026-12-18",
+        "open": 8.01,
+        "last": 8.35,
+        "change_pct": 2.453987730061341
+      },
+      {
+        "symbol": "NOK",
+        "date": "2026-12-17",
+        "open": 7.91,
+        "last": 8.15,
+        "change_pct": 5.981794538361507
+      },
+      {
+        "symbol": "NOK",
+        "date": "2026-12-16",
+        "open": 7.64,
+        "last": 7.69,
+        "change_pct": 3.2214765100671174
+      },
+      {
+        "symbol": "NOK",
+        "date": "2026-12-15",
+        "open": 7.54,
+        "last": 7.45,
+        "change_pct": -0.5340453938584784
+      },
+      {
+        "symbol": "COHR",
+        "date": "2026-12-24",
+        "open": 257.05,
+        "last": 257.4,
+        "change_pct": -1.6543766476903834
+      },
+      {
+        "symbol": "COHR",
+        "date": "2026-12-23",
+        "open": 243.19,
+        "last": 261.73,
+        "change_pct": 5.268873426376553
+      },
+      {
+        "symbol": "COHR",
+        "date": "2026-12-22",
+        "open": 256.38,
+        "last": 248.63,
+        "change_pct": -12.620369719547348
+      },
+      {
+        "symbol": "COHR",
+        "date": "2026-12-21",
+        "open": 293.17,
+        "last": 284.54,
+        "change_pct": -2.9999318197313545
+      },
+      {
+        "symbol": "COHR",
+        "date": "2026-12-18",
+        "open": 280.5,
+        "last": 293.34,
+        "change_pct": 2.077461112851018
+      },
+      {
+        "symbol": "COHR",
+        "date": "2026-12-17",
+        "open": 269.5,
+        "last": 287.37,
+        "change_pct": 10.962236466136375
+      },
+      {
+        "symbol": "COHR",
+        "date": "2026-12-16",
+        "open": 261.85,
+        "last": 258.98,
+        "change_pct": 3.1012381066125325
+      },
+      {
+        "symbol": "COHR",
+        "date": "2026-12-15",
+        "open": 256.26,
+        "last": 251.19,
+        "change_pct": -0.36887196573060715
+      },
+      {
+        "symbol": "QUBT",
+        "date": "2026-12-24",
+        "open": 5.45,
+        "last": 5.54,
+        "change_pct": 0.5444646098003676
+      },
+      {
+        "symbol": "QUBT",
+        "date": "2026-12-23",
+        "open": 5.68,
+        "last": 5.51,
+        "change_pct": -3.6713286713286704
+      },
+      {
+        "symbol": "QUBT",
+        "date": "2026-12-22",
+        "open": 5.84,
+        "last": 5.72,
+        "change_pct": -5.766062602965412
+      },
+      {
+        "symbol": "QUBT",
+        "date": "2026-12-21",
+        "open": 6.22,
+        "last": 6.07,
+        "change_pct": -1.7799352750808972
+      },
+      {
+        "symbol": "QUBT",
+        "date": "2026-12-18",
+        "open": 5.55,
+        "last": 6.18,
+        "change_pct": 9.769094138543515
+      },
+      {
+        "symbol": "QUBT",
+        "date": "2026-12-17",
+        "open": 5.24,
+        "last": 5.63,
+        "change_pct": 11.485148514851486
+      },
+      {
+        "symbol": "QUBT",
+        "date": "2026-12-16",
+        "open": 5.28,
+        "last": 5.05,
+        "change_pct": -2.8846153846153912
+      },
+      {
+        "symbol": "QUBT",
+        "date": "2026-12-15",
+        "open": 5.23,
+        "last": 5.2,
+        "change_pct": -1.5151515151515165
+      },
+      {
+        "symbol": "BE",
+        "date": "2026-12-24",
+        "open": 217.54,
+        "last": 212.42,
+        "change_pct": -2.3401222932278993
+      },
+      {
+        "symbol": "BE",
+        "date": "2026-12-23",
+        "open": 204.16,
+        "last": 217.51,
+        "change_pct": 5.072218733394522
+      },
+      {
+        "symbol": "BE",
+        "date": "2026-12-22",
+        "open": 201.42,
+        "last": 207.01,
+        "change_pct": -1.7606302201974222
+      },
+      {
+        "symbol": "BE",
+        "date": "2026-12-21",
+        "open": 217.2,
+        "last": 210.72,
+        "change_pct": -1.010006107013673
+      },
+      {
+        "symbol": "BE",
+        "date": "2026-12-18",
+        "open": 209.18,
+        "last": 212.87,
+        "change_pct": 0.311012676122707
+      },
+      {
+        "symbol": "BE",
+        "date": "2026-12-17",
+        "open": 203.32,
+        "last": 212.21,
+        "change_pct": 10.51452973648578
+      },
+      {
+        "symbol": "BE",
+        "date": "2026-12-16",
+        "open": 187.61,
+        "last": 192.02,
+        "change_pct": 7.779524023349806
+      },
+      {
+        "symbol": "BE",
+        "date": "2026-12-15",
+        "open": 178.19,
+        "last": 178.16,
+        "change_pct": 0.8547976224172039
+      },
+      {
+        "symbol": "TSM",
+        "date": "2026-12-24",
+        "open": 349.85,
+        "last": 348.11,
+        "change_pct": -0.4973560097184533
+      },
+      {
+        "symbol": "TSM",
+        "date": "2026-12-23",
+        "open": 339.53,
+        "last": 349.85,
+        "change_pct": 0.7951828056123911
+      },
+      {
+        "symbol": "TSM",
+        "date": "2026-12-22",
+        "open": 342.89,
+        "last": 347.09,
+        "change_pct": -3.058317506423876
+      },
+      {
+        "symbol": "TSM",
+        "date": "2026-12-21",
+        "open": 361.11,
+        "last": 358.04,
+        "change_pct": 0.8392947670816251
+      },
+      {
+        "symbol": "TSM",
+        "date": "2026-12-18",
+        "open": 352.74,
+        "last": 355.06,
+        "change_pct": -0.5629148346262612
+      },
+      {
+        "symbol": "TSM",
+        "date": "2026-12-17",
+        "open": 344.81,
+        "last": 357.07,
+        "change_pct": 7.099580083983209
+      },
+      {
+        "symbol": "TSM",
+        "date": "2026-12-16",
+        "open": 328.2,
+        "last": 333.4,
+        "change_pct": 5.0376484672820485
+      },
+      {
+        "symbol": "TSM",
+        "date": "2026-12-15",
+        "open": 321.39,
+        "last": 317.41,
+        "change_pct": -1.7914603960395927
+      }
+    ],
+    "report_type": "weekly",
+    "week_return_formula": "(last_trading_day_regular_close / prev_fri_regular_close - 1) * 100",
+    "return_basis": "unadjusted regular close price return; cash dividends excluded",
+    "abnormal_event_count": 23,
+    "abnormal_events_current_week": [
+      {
+        "trading_date_et": "2026-12-21",
+        "symbol": "XPEV",
+        "signal": "盘前>4%(+8.14%)",
+        "kind": "盘前>4%",
+        "source_reports": [
+          "daily_20261221_1929"
+        ],
+        "reported_on": [
+          "2026-12-21"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-22",
+        "symbol": "AMD",
+        "signal": "盘前>4%(-4.91%)",
+        "kind": "盘前>4%",
+        "source_reports": [
+          "daily_20261222_1917"
+        ],
+        "reported_on": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-22",
+        "symbol": "NVDA",
+        "signal": "盘前>4%(-4.85%)",
+        "kind": "盘前>4%",
+        "source_reports": [
+          "daily_20261222_1917"
+        ],
+        "reported_on": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-21",
+        "symbol": "NBIS",
+        "signal": "日涨跌>4%(-6.40%)",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261222_1917"
+        ],
+        "reported_on": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-22",
+        "symbol": "CRWV",
+        "signal": "盘前>4%(-4.25%)",
+        "kind": "盘前>4%",
+        "source_reports": [
+          "daily_20261222_1917"
+        ],
+        "reported_on": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-21",
+        "symbol": "XPEV",
+        "signal": "日涨跌>4%(+7.81%)",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261222_1917"
+        ],
+        "reported_on": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-22",
+        "symbol": "MRVL",
+        "signal": "盘前>4%(-6.06%)",
+        "kind": "盘前>4%",
+        "source_reports": [
+          "daily_20261222_1917"
+        ],
+        "reported_on": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-22",
+        "symbol": "COHR",
+        "signal": "盘前>4%(-6.70%)",
+        "kind": "盘前>4%",
+        "source_reports": [
+          "daily_20261222_1917"
+        ],
+        "reported_on": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-22",
+        "symbol": "BE",
+        "signal": "盘前>4%(-5.21%)",
+        "kind": "盘前>4%",
+        "source_reports": [
+          "daily_20261222_1917"
+        ],
+        "reported_on": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-22",
+        "symbol": "AMD",
+        "signal": "日涨跌>4%(-5.80%)",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261223_1916"
+        ],
+        "reported_on": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-22",
+        "symbol": "NVDA",
+        "signal": "日涨跌>4%(-4.60%)",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261223_1916"
+        ],
+        "reported_on": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-22",
+        "symbol": "NBIS",
+        "signal": "日涨跌>4%(-6.38%)",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261223_1916"
+        ],
+        "reported_on": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-22",
+        "symbol": "CRWV",
+        "signal": "日涨跌>4%(-4.72%)",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261223_1916"
+        ],
+        "reported_on": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-22",
+        "symbol": "MSTR",
+        "signal": "日涨跌>4%(+6.09%)",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261223_1916"
+        ],
+        "reported_on": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-22",
+        "symbol": "MRVL",
+        "signal": "日涨跌>4%(-7.64%)",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261223_1916"
+        ],
+        "reported_on": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-22",
+        "symbol": "COHR",
+        "signal": "日涨跌>4%(-12.62%)",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261223_1916"
+        ],
+        "reported_on": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-22",
+        "symbol": "QUBT",
+        "signal": "日涨跌>4%(-5.77%)",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261223_1916"
+        ],
+        "reported_on": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-23",
+        "symbol": "NVDA",
+        "signal": "日涨跌>4%",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261224_1907"
+        ],
+        "reported_on": [
+          "2026-12-24"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-23",
+        "symbol": "CRWV",
+        "signal": "日涨跌>4%",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261224_1907"
+        ],
+        "reported_on": [
+          "2026-12-24"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-23",
+        "symbol": "XPEV",
+        "signal": "日涨跌>4%",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261224_1907"
+        ],
+        "reported_on": [
+          "2026-12-24"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-23",
+        "symbol": "COHR",
+        "signal": "日涨跌>4%",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261224_1907"
+        ],
+        "reported_on": [
+          "2026-12-24"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-23",
+        "symbol": "BE",
+        "signal": "日涨跌>4%",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261224_1907"
+        ],
+        "reported_on": [
+          "2026-12-24"
+        ]
+      },
+      {
+        "trading_date_et": "2026-12-24",
+        "symbol": "MSTR",
+        "signal": "日涨跌>4%(+7.31%)",
+        "kind": "日涨跌>4%",
+        "source_reports": [
+          "daily_20261225_1920",
+          "fetch_quotes_weekend_20261226"
+        ],
+        "reported_on": [
+          "2026-12-25",
+          "2026-12-26"
+        ]
+      }
+    ],
+    "archived_five_report_signal_count": 30,
+    "prior_week_repeated_signal_count": 7,
+    "friday_supplemental_signal_count": 0,
+    "news_unique_count": 80,
+    "news_top5": [
+      {
+        "symbol": "MU",
+        "content": "2026-12-21 18:37:29 半导体芯闻：三星、SK海力士，豪掷900亿美元，扩产！  2026-12-21 17:45:00 闪存市场：美光5亿美元注资落定！环球晶圆通过10年期私募CB，资金运用不设限  2026-12-21 17:27:25 格隆汇：Needham下调美光目标价至1100美元  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221190944b6273074&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221175219976ce911&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN2026122117275098583335&s=b"
+        ],
+        "reported_on": "2026-12-21",
+        "source_publication_date": "2026-12-21",
+        "source_report": "daily_20261221_1929",
+        "also_reported_on": [
+          "2026-12-21"
+        ],
+        "headline": "MU：三星、SK海力士豪掷 900 亿美元扩产，Needham 下调美光目标价",
+        "week_commentary": "12-21 三则报道同时指向存储周期分歧：三星与 SK 海力士的大规模扩产可能改变中期供给格局，Needham 将目标价下调至 1100 美元，同时美光 5 亿美元注资环球晶圆落定。存储涨价叙事与资本开支扩张并行，下周应继续跟踪 HBM 合约价与扩产进度。上述均为归档媒体标题，未在本次周报重新独立核验。"
+      },
+      {
+        "symbol": "CRWV",
+        "content": "2026-12-21 18:10:48 智通财经APP：“大空头”艾斯曼：CoreWeave或最终破产 详解1亿美元CDS做空策略  2026-12-21 17:06:49 格隆汇：负债率逼近96%，英伟达“干儿子”的故事讲不下去了  2026-12-21 16:00:00 技术商业备忘录：译读笔记 # 《福布斯》 # GPU债务风险由谁承担？  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221184806a69a6a02&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221170652a444e860&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221164817a444e26b&s=b"
+        ],
+        "reported_on": "2026-12-21",
+        "source_publication_date": "2026-12-21",
+        "source_report": "daily_20261221_1929",
+        "also_reported_on": [
+          "2026-12-21"
+        ],
+        "headline": "CRWV：艾斯曼称 CoreWeave 或最终破产，详解 1 亿美元 CDS 做空",
+        "week_commentary": "“大空头”艾斯曼在 12-21 公开发声称 CoreWeave 可能最终破产，并披露 1 亿美元 CDS 做空策略；同期报道提及负债率逼近 96%、订单与利息期限错配。该股本周仍录得 +2.77%，但 12-22 单日 -4.72%。价格反弹不等于融资与现金流风险解除，按铁律二、三对待。"
+      },
+      {
+        "symbol": "NBIS",
+        "content": "2026-12-22 21:33:53 智通财经：Nebius获以色列政府7.78亿美元AI算力大单：6年租用英伟达GPU，拓宽主权AI市场  2026-12-21 22:35:20 市场透视：Nebius集团盘中异动 早盘急速下挫5.08%报100.78美元  2026-12-17 22:30:28 智选洞察：Nebius集团创阶段新高，AI芯片需求共振获资金抢筹  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222213510b628ed4f&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261221223520976d45c3&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261217223118985338bd&s=b"
+        ],
+        "reported_on": "2026-12-23",
+        "source_publication_date": "2026-12-22",
+        "source_report": "daily_20261223_1916",
+        "also_reported_on": [
+          "2026-12-23"
+        ],
+        "headline": "NBIS：获以色列政府 7.78 亿美元 AI 算力大单，为期 6 年",
+        "week_commentary": "12-22 报道 Nebius 拿下以色列政府 7.78 亿美元、为期 6 年的英伟达 GPU 算力合同，主权 AI 需求再获验证；但同日股价并未守住涨幅，全周 -10.36%。关注订单落地节奏、客户集中度与折旧压力，订单不等于当期利润。"
+      },
+      {
+        "symbol": "MSTR",
+        "content": "2026-12-23 18:24:00 环球市场播报：Strategy增持比特币，塞勒淡化量子威胁  2026-12-23 05:12:50 链捕手：美股盘后加密概念股普涨，微策略涨 2.2%，Coinbase 涨 1.6%  2026-12-23 04:54:46 市场透视：Strategy盘中异动 股价大涨5.04%报60.90美元  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223182432985b93c0&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223052338a44737f0&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223045446976f3e33&s=b"
+        ],
+        "reported_on": "2026-12-23",
+        "source_publication_date": "2026-12-23",
+        "source_report": "daily_20261223_1916",
+        "also_reported_on": [
+          "2026-12-23"
+        ],
+        "headline": "MSTR：增持比特币，美财政部发布 GENIUS 法案州稳定币监管最终规则",
+        "week_commentary": "12-23 报道 Strategy 继续增持 BTC，同时美财政部发布 GENIUS 法案州级稳定币监管最终规则，加密政策框架趋明；MSTR 全周 +11.41% 为本周冠军，12-24 单日 +7.31%。需注意其溢价与净资产联动，BTC 周内虽有反弹（12-25 快照 50,126 美元），但仍属高波动资产。"
+      },
+      {
+        "symbol": "MRVL",
+        "content": "2026-12-23 15:56:46 财中社：迈威尔拟换股收购朗美通，每股作价约1132美元  2026-12-23 00:05:00 第一财经：美股芯片股深夜暴跌，迈威尔科技跌超9%，闪迪跌7%，中概股分化，国际油价大涨  2026-12-22 22:31:26 市场透视：迈威尔科技盘中异动 早盘股价大跌7.76%  报道标题不等于已验证的上涨因果，订单、牌照申请与产品规划不视作当期盈利。",
+        "urls": [
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223155737a69d5924&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261223002300a69c5cd4&s=b",
+          "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261222223126976eea39&s=b"
+        ],
+        "reported_on": "2026-12-23",
+        "source_publication_date": "2026-12-23",
+        "source_report": "daily_20261223_1916",
+        "also_reported_on": [
+          "2026-12-23"
+        ],
+        "headline": "MRVL：拟换股收购 Lumentum，FTC 延长反垄断审查",
+        "week_commentary": "12-23 财中社报道迈威尔拟以换股方式收购朗美通（Lumentum），每股作价约 1129-1132 美元；FTC 延长反垄断审查。同期 12-22 芯片股普跌，MRVL 单日 -7.64%，全周 -8.33%。并购整合与监管时间表是后续核心变量。"
+      }
+    ],
+    "next_week_events": [
+      {
+        "date_et": "2026-12-28",
+        "symbol": "US MARKET",
+        "type": "normal",
+        "detail": "周一恢复正常交易时段，美东 09:30-16:00。"
+      },
+      {
+        "date_et": "2026-12-31",
+        "symbol": "US OPTIONS",
+        "type": "option_expiry",
+        "detail": "2026 年最后一个交易日，周四正常全天交易；周度期权到期日从周五 2027-01-01 提前至周四 12-31（因元旦休市）。下一标准月度/季度到期为 2027-01-15。"
+      },
+      {
+        "date_et": "2027-01-01",
+        "symbol": "US MARKET",
+        "type": "holiday",
+        "detail": "元旦（周五）休市，美股与期权均关闭；加密市场 7x24 正常交易。"
+      },
+      {
+        "date_et": "2027-01-07",
+        "symbol": "TSM",
+        "type": "dividend_payment",
+        "detail": "台积电派息每股 0.837498 美元；除息日 2026-12-10 已过，非新增除息。",
+        "source": "westock dividend"
+      },
+      {
+        "date_et": "2027-01-14",
+        "symbol": "TSM",
+        "type": "earnings",
+        "detail": "台积电 FY2026Q4 业绩预告披露预约日（westock disclosure），非下周事件。",
+        "source": "westock disclosure"
+      },
+      {
+        "date_et": "2027-01-28",
+        "symbol": "NOK",
+        "type": "earnings",
+        "detail": "诺基亚 FY2026Q4 业绩预告披露预约日（westock disclosure），非下周事件。",
+        "source": "westock disclosure"
+      }
+    ],
+    "earnings_query": {
+      "command": "westock disclosure [17 codes]",
+      "success": 17,
+      "next_week_matches": [],
+      "absence_is_not_guarantee": true
+    },
+    "exdiv_query": {
+      "command": "westock dividend [17 codes]",
+      "success": 17,
+      "next_week_exdiv_matches": [],
+      "next_week_payment_matches": [],
+      "note": "TSM 派息日 2027-01-07，除息日 2026-12-10 已过",
+      "absence_is_not_guarantee": true
+    },
+    "web3": {
+      "basis": "archived Friday-to-Friday snapshots, non-synchronous timestamps with timezone absent",
+      "btc_snapshot_week_change_pct": 12.422903536905384,
+      "eth_snapshot_week_change_pct": 11.597222222222214,
+      "fear_greed_range": [
+        6,
+        13
+      ],
+      "snapshots": [
+        {
+          "date": "2026-12-18",
+          "generated_at": "2026-12-18T11:19:49.467716",
+          "source": "j4y-production.up.railway.app",
+          "source_file": "/data/workspace/web3-archive/digests/2026-12-18.json",
+          "BTC": 44587.0,
+          "ETH": 1440.0,
+          "fear_greed": 6
+        },
+        {
+          "date": "2026-12-21",
+          "generated_at": "2026-12-21T08:14:59.863125",
+          "source": "j4y-production.up.railway.app",
+          "source_file": "/data/workspace/web3-archive/digests/2026-12-21.json",
+          "BTC": 45863.0,
+          "ETH": 1515.0,
+          "fear_greed": 8
+        },
+        {
+          "date": "2026-12-22",
+          "generated_at": "2026-12-22T09:04:38.678679",
+          "source": "j4y-production.up.railway.app",
+          "source_file": "/data/workspace/web3-archive/digests/2026-12-22.json",
+          "BTC": 45524.0,
+          "ETH": 1473.0,
+          "fear_greed": 7
+        },
+        {
+          "date": "2026-12-23",
+          "generated_at": "2026-12-23T09:49:29.299029",
+          "source": "j4y-production.up.railway.app",
+          "source_file": "/data/workspace/web3-archive/digests/2026-12-23.json",
+          "BTC": 47124.0,
+          "ETH": 1518.0,
+          "fear_greed": 9
+        },
+        {
+          "date": "2026-12-25",
+          "generated_at": "2026-12-25T11:16:41.584811",
+          "source": "j4y-production.up.railway.app",
+          "source_file": "/data/workspace/web3-archive/digests/2026-12-25.json",
+          "BTC": 50126.0,
+          "ETH": 1607.0,
+          "fear_greed": 13
+        }
+      ]
+    },
+    "dependency_upgrade_check": {
+      "_comment": "依赖 skill 自动升级台账。步骤0据此判断是否超过14天需升级。last_upgrade 为空表示从未升级。注意 skill_id 5600 平台实际名称为 westock-screener。",
+      "threshold_days": 14,
+      "skills": {
+        "westock-data": {
+          "skill_id": "2984",
+          "detail_url": "https://knot.woa.com/skills/detail/2984",
+          "current_version": "1.0.40",
+          "previous_version": "1.0.38",
+          "last_upgrade": "2026-12-24T19:10:00+08:00",
+          "verification": "Official archive installed via knot.get_skill_download_url; SKILL.md exists=True; version verified via .knot/metadata.json skill_version=1.0.40; official package.json exists=False.",
+          "last_attempt": "2026-12-24T19:10:00+08:00",
+          "latest_available_version": "1.0.40",
+          "attempt_status": "upgraded"
+        },
+        "westock-tool": {
+          "skill_id": "5600",
+          "platform_name": "westock-screener",
+          "detail_url": "https://knot.woa.com/skills/detail/5600",
+          "current_version": "1.0.27",
+          "previous_version": "1.0.27",
+          "last_upgrade": "2026-12-24T19:10:00+08:00",
+          "verification": "Official archive reinstalled; SKILL.md exists=True; version verified via .knot/metadata.json skill_version=1.0.27; 平台最新版即 1.0.27，无新版本可升级。",
+          "last_attempt": "2026-12-24T19:10:00+08:00",
+          "latest_available_version": "1.0.27",
+          "attempt_status": "reinstalled_no_new_version"
+        }
+      }
+    },
+    "notification_chat_id": "T21660007A"
+  }
+}
