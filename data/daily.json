@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-26T20:20:47",
+  "updated_at": "2026-12-28T20:20:46",
   "dailies": [
+    {
+      "slug": "daily_20261228_2012",
+      "date": "2026-12-28",
+      "generated_at": "2026-12-28 20:17",
+      "title": "📈 自选股盘前分析 + Web3日报 | 2026-12-28 20:17",
+      "summary": "Strong Buy 1只（AMD）、Buy 0只、机械定投10只、观望4只、Sell 2只；全量净份额+5.0份，择时净份额（不含机械扣款）+0.0份。AMD是唯一通过二次基本面校验的右侧确认买点，NVDA/MSTR因刚冲高回调≥5%触发铁律一止盈；NBIS/CRWV/XPEV/QUBT因2-3项RedFlag暂观望，0.3份档位不是抄底推荐。",
+      "tickers": [
+        "MU",
+        "AMD",
+        "INTC",
+        "GOOG",
+        "NVDA",
+        "NBIS",
+        "CRWV",
+        "CRCL",
+        "MSTR",
+        "TSLA",
+        "XPEV",
+        "MRVL",
+        "NOK",
+        "COHR",
+        "QUBT",
+        "BE",
+        "TSM"
+      ],
+      "image": "images/daily_20261228_2012.png",
+      "has_stock": true,
+      "has_web3": true
+    },
     {
       "slug": "weekly_20261226",
       "date": "2026-12-26",

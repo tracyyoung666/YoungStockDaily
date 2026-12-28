@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 19:29:03",
+  "updated_at": "2026-12-28 20:18",
   "period": "2 trading days",
   "filter": {
     "min_market_cap_usd": 20000000000,
@@ -8,11 +8,36 @@
   },
   "hotspots": [
     {
+      "symbol": "CRWV",
+      "name": "CoreWeave",
+      "close": 57.05,
+      "pct_2d": 9.14,
+      "brief_reason": "AI算力长约在手、集群扩张获投行首覆看好，叠加科技投资大佬重新买入",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612281351519776cef4"
+    },
+    {
       "symbol": "MSTR",
       "name": "Strategy",
       "close": 65.9,
-      "pct_2d": 7.31,
-      "date_range": "2026-12-23 ~ now"
+      "pct_2d": 7.14,
+      "brief_reason": "BlackRock 年内增持近40%至2042万股，加密财库龙头获机构加仓",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612281930509862a397"
+    },
+    {
+      "symbol": "SMCI",
+      "name": "超微电脑",
+      "close": 27.68,
+      "pct_2d": 6.86,
+      "brief_reason": "SpaceX 2500亿美元芯片采购预期升温，超微获投行上调目标价",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN20261225203522a6a0c40f"
+    },
+    {
+      "symbol": "NVDA",
+      "name": "英伟达",
+      "close": 141.83,
+      "pct_2d": 5.11,
+      "brief_reason": "重组AI芯片测试工程团队应对GPU复杂度飙升，马斯克巨额AI投入传闻",
+      "source_url": "http://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=nesSN202612282003449862ae37"
     }
   ]
 }
