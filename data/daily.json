@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-28T20:20:46",
+  "updated_at": "2026-12-29T19:40:11",
   "dailies": [
+    {
+      "slug": "daily_20261229_1912",
+      "date": "2026-12-29",
+      "generated_at": "2026-12-29 19:39",
+      "title": "📈 自选股盘前分析 + Web3日报 | 2026-12-29 19:39",
+      "summary": "Strong Buy 0只、定投Buy 3只（MU/COHR/QUBT）、传统机械定投9只、观望4只、定投Sell 1只（NVDA）；全量净份额+5.8份，择时净份额+1.3份。MU/COHR 0项RedFlag为技术错杀型左侧试探，QUBT 3项RedFlag压至0.3份，NBIS/CRWV/MSTR/XPEV因2-3项RedFlag降为观望，NVDA触铁律一减仓锁利。",
+      "tickers": [
+        "MU",
+        "AMD",
+        "INTC",
+        "GOOG",
+        "NVDA",
+        "NBIS",
+        "CRWV",
+        "CRCL",
+        "MSTR",
+        "TSLA",
+        "XPEV",
+        "MRVL",
+        "NOK",
+        "COHR",
+        "QUBT",
+        "BE",
+        "TSM"
+      ],
+      "image": "images/daily_20261229_1912.png",
+      "has_stock": true,
+      "has_web3": true
+    },
     {
       "slug": "daily_20261228_2012",
       "date": "2026-12-28",
