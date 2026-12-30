@@ -1,48 +1,10 @@
 {
- "updated_at": "2026-12-29 19:43:34",
- "period": "2 trading days",
- "base_date": "2026-12-24",
- "filter": {
-  "min_market_cap_usd": 20000000000,
-  "min_pct_2d": 5.0,
-  "universe": "119 US large-cap stocks (S&P500+NDX100 core)"
- },
- "note": "本轮无标的达到≥5%门槛，保留Top5作参考（未过滤门槛）",
- "hotspots": [
-  {
-   "symbol": "ASML",
-   "name": "阿斯麦",
-   "close": 1402.11,
-   "pct_2d": 4.28,
-   "brief_reason": "芯片股普涨、出口管制放松预期升温"
+  "updated_at": "2026-12-30 19:12:49",
+  "period": "2 trading days",
+  "filter": {
+    "min_market_cap_usd": 20000000000,
+    "min_pct_2d": 5.0,
+    "universe": "119 US large-cap stocks (S&P500+NDX100 core)"
   },
-  {
-   "symbol": "LRCX",
-   "name": "泛林集团",
-   "close": 185.93,
-   "pct_2d": 3.84,
-   "brief_reason": "半导体设备同行共振"
-  },
-  {
-   "symbol": "ENPH",
-   "name": "Enphase Energy",
-   "close": 22.45,
-   "pct_2d": 3.17,
-   "brief_reason": "太阳能板块小幅修复"
-  },
-  {
-   "symbol": "LULU",
-   "name": "露露乐蒙",
-   "close": 99.08,
-   "pct_2d": 3.02,
-   "brief_reason": "无明确公司新闻，成交额低位"
-  },
-  {
-   "symbol": "TGT",
-   "name": "塔吉特",
-   "close": 162.17,
-   "pct_2d": 2.67,
-   "brief_reason": "门店改造见效、关税退款引发2027分歧"
-  }
- ]
+  "hotspots": []
 }

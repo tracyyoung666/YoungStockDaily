@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-29T19:40:11",
+  "updated_at": "2026-12-30T19:20:48",
   "dailies": [
+    {
+      "slug": "daily_20261230_1930",
+      "date": "2026-12-30",
+      "generated_at": "2026-12-30 19:42",
+      "title": "📈 自选股盘前分析 + Web3日报 | 2026-12-30 19:40",
+      "summary": "Strong Buy 1只（AMD）、定投Buy 6只（MU/TSM/CRCL/COHR/NBIS/QUBT）、传统机械定投7只、观望2只（CRWV/XPEV）、定投Sell 1只（NVDA）；全量净份额+9.1份，择时净份额+7.6份。AMD 四条全中且0项RedFlag，是本轮唯一可放大额度的右侧确认买点（止损锚点$407.45）；NBIS/QUBT 被基本面校验压至0.3份；CRWV/XPEV 因3-4项RedFlag被取消机械定投；NVDA 触铁律一（冲高回调6.95%）减仓1.0份锁定利润。",
+      "tickers": [
+        "MU",
+        "AMD",
+        "INTC",
+        "GOOG",
+        "NVDA",
+        "NBIS",
+        "CRWV",
+        "CRCL",
+        "MSTR",
+        "TSLA",
+        "XPEV",
+        "MRVL",
+        "NOK",
+        "COHR",
+        "QUBT",
+        "BE",
+        "TSM"
+      ],
+      "image": "images/daily_20261230_1930.png",
+      "has_stock": true,
+      "has_web3": true
+    },
     {
       "slug": "daily_20261229_1912",
       "date": "2026-12-29",
