@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-30T19:20:48",
+  "updated_at": "2026-12-31T19:25:46",
   "dailies": [
+    {
+      "slug": "daily_20261231_1915",
+      "date": "2026-12-31",
+      "generated_at": "2026-12-31 19:25",
+      "title": "📈 自选股盘前分析 + Web3日报 | 2026-12-31 19:25",
+      "summary": "GOOG 是今日唯一 Strong Buy（🟢技术错杀型、0项RedFlag、止损$258.92）；定投Buy 7只（MU/CRCL/COHR/TSM 常规，MRVL 砍半，NBIS/QUBT 压至0.3份）；CRWV/XPEV 因2项RedFlag 取消机械定投；全量净份额 +10.6 份。盘前 CRCL +4.22%、MSTR +7.35%，半导体 -1.58%、AI基建 -3.93% 普跌。",
+      "tickers": [
+        "MU",
+        "AMD",
+        "INTC",
+        "GOOG",
+        "NVDA",
+        "NBIS",
+        "CRWV",
+        "CRCL",
+        "MSTR",
+        "TSLA",
+        "XPEV",
+        "MRVL",
+        "NOK",
+        "COHR",
+        "QUBT",
+        "BE",
+        "TSM"
+      ],
+      "image": "images/daily_20261231_1915.png",
+      "has_stock": true,
+      "has_web3": true
+    },
     {
       "slug": "daily_20261230_1930",
       "date": "2026-12-30",
