@@ -1,10 +1,18 @@
 {
-  "updated_at": "2026-12-31 19:18:48",
+  "updated_at": "2027-01-01 19:45",
   "period": "2 trading days",
-  "filter": {
-    "min_market_cap_usd": 20000000000,
-    "min_pct_2d": 5.0,
-    "universe": "119 US large-cap stocks (S&P500+NDX100 core)"
-  },
-  "hotspots": []
+  "base_date": "2026-12-29",
+  "note": "预置117只美股大市值样本池（市值>$20B），门槛≥5%；本轮无标的达标（最高 NET +3.24%），Top10为相对领先",
+  "hotspots": [
+    {"symbol": "NET", "name": "科赋锐", "close": 410.41, "pct_2d": 3.24, "brief_reason": "12-30涨3.24%突破400美元创历史新高，Q3营收增39%，边缘计算绑定AI推理，机构买入占比升至77%"},
+    {"symbol": "SNOW", "name": "Snowflake", "close": 312.8, "pct_2d": 3.02, "brief_reason": "扩大与微软合作、承诺投入数十亿美元建设代理型企业平台，产品收入增长45%，AI带动平台用量提升"},
+    {"symbol": "DDOG", "name": "Datadog", "close": 200.73, "pct_2d": 2.92, "brief_reason": "年内逆势大涨43%的软件领军者，AI可观测性需求爆发，软件板块情绪修复"},
+    {"symbol": "ABT", "name": "雅培", "close": 110.01, "pct_2d": 2.83, "brief_reason": "医疗器械防御属性受资金青睐，结构性心脏病与电生理管线获重估"},
+    {"symbol": "ZS", "name": "Zscaler", "close": 301.12, "pct_2d": 2.52, "brief_reason": "突破52周新高，CrowdStrike 439亿美元收购案套利空间收窄，Q1营收增20%，AI安全预算落地"},
+    {"symbol": "CRWD", "name": "CrowdStrike", "close": 269.57, "pct_2d": 2.45, "brief_reason": "AI智能体安全并购Zscaler押注，AI辅助入侵事件增91倍推升网安需求，花旗看好2027网安"},
+    {"symbol": "MSTR", "name": "Strategy", "close": 64.1, "pct_2d": 2.38, "brief_reason": "加密概念股分化，Strategy盘前大涨7%，BTC空头回补带动高Beta修复"},
+    {"symbol": "NOW", "name": "ServiceNow", "close": 81.63, "pct_2d": 1.72, "brief_reason": "企业软件AI代理化预期升温，Wolfe 2027软件展望带动板块"},
+    {"symbol": "TSLA", "name": "特斯拉", "close": 389.99, "pct_2d": 1.5, "brief_reason": "泰国税率调整推高售价，市场关注Robotaxi与AI主线"},
+    {"symbol": "PANW", "name": "Palo Alto", "close": 514.17, "pct_2d": 1.27, "brief_reason": "网安板块整体走强，AI安全预算驱动"}
+  ]
 }

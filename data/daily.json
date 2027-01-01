@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-31T19:25:46",
+  "updated_at": "2027-01-01T19:42:57",
   "dailies": [
+    {
+      "slug": "daily_20270101_1950",
+      "date": "2027-01-01",
+      "generated_at": "2027-01-01 19:50",
+      "title": "📊 自选股盘前分析 | 2027-01-01",
+      "summary": "元旦休市日 17 只自选股全部无 Strong Buy（无人加倍下注）；定投Buy▲ 12 只中 8 只为🟢技术错杀型，INTC 因 PE 为负落🟡存疑型，NBIS/CRWV/QUBT 命中 2-3 项 RedFlag 份额压至 0.3，MSTR/XPEV 取消机械定投转观望；净份额 +10.4 份。板块 Crypto +1.94%、新能源车 +1.14% 收红，半导体 -1.75%、AI 基建 -3.37% 普跌。",
+      "tickers": [
+        "MU",
+        "AMD",
+        "INTC",
+        "GOOG",
+        "NVDA",
+        "NBIS",
+        "CRWV",
+        "CRCL",
+        "MSTR",
+        "TSLA",
+        "XPEV",
+        "MRVL",
+        "NOK",
+        "COHR",
+        "QUBT",
+        "BE",
+        "TSM"
+      ],
+      "image": "images/daily_20270101_1945.png",
+      "has_stock": true,
+      "has_web3": true
+    },
     {
       "slug": "daily_20261231_1915",
       "date": "2026-12-31",
